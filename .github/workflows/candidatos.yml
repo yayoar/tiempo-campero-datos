@@ -22,7 +22,7 @@ jobs:
         with:
           python-version: "3.12"
           cache: pip
-      - run: pip install -r requirements.txt
+      - run: pip install -r requirements.txt pillow   # colector.py importa PIL (sin esto falló el 25 y 26/11)
       - name: Medir
         run: python candidatos.py
       - name: Horarios
