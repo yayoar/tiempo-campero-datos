@@ -1,0 +1,716 @@
+{
+ "actualizado": "2026-11-29 10:59",
+ "desde": "2026-11-25",
+ "dias": 4,
+ "reglas": "2026-11-16 (iguales a las del APK 0.35)",
+ "candidatos": [
+  {
+   "fenomeno": "helada",
+   "estacion": "36",
+   "nombre": "Colonia Las Rosas",
+   "actual": 1.0,
+   "candidato": 1.2,
+   "prueba_jun_nov_2026": {
+    "actual": {
+     "aciertos": 63,
+     "falsas": 14,
+     "no_avisados": 6,
+     "efectividad": 0.759
+    },
+    "candidato": {
+     "aciertos": 64,
+     "falsas": 15,
+     "no_avisados": 5,
+     "efectividad": 0.762
+    }
+   },
+   "casos_nuevos": 0,
+   "actual_nuevos": {
+    "aciertos": 0,
+    "falsas": 0,
+    "no_avisados": 0,
+    "efectividad": null
+   },
+   "candidato_nuevos": {
+    "aciertos": 0,
+    "falsas": 0,
+    "no_avisados": 0,
+    "efectividad": null
+   },
+   "estado": "faltan casos"
+  },
+  {
+   "fenomeno": "helada",
+   "estacion": "44",
+   "nombre": "La Estacada",
+   "actual": 1.0,
+   "candidato": 1.4,
+   "prueba_jun_nov_2026": {
+    "actual": {
+     "aciertos": 69,
+     "falsas": 13,
+     "no_avisados": 5,
+     "efectividad": 0.793
+    },
+    "candidato": {
+     "aciertos": 71,
+     "falsas": 13,
+     "no_avisados": 3,
+     "efectividad": 0.816
+    }
+   },
+   "casos_nuevos": 0,
+   "actual_nuevos": {
+    "aciertos": 0,
+    "falsas": 0,
+    "no_avisados": 0,
+    "efectividad": null
+   },
+   "candidato_nuevos": {
+    "aciertos": 0,
+    "falsas": 0,
+    "no_avisados": 0,
+    "efectividad": null
+   },
+   "estado": "faltan casos"
+  },
+  {
+   "fenomeno": "lluvia",
+   "estacion": "57",
+   "nombre": "Chacayes Alpasión",
+   "actual": [
+    1.0,
+    0.8
+   ],
+   "candidato": [
+    5,
+    0.4
+   ],
+   "prueba_jun_nov_2026": {
+    "actual": {
+     "aciertos": 24,
+     "falsas": 7,
+     "no_avisados": 5,
+     "efectividad": 0.667
+    },
+    "candidato": {
+     "aciertos": 23,
+     "falsas": 5,
+     "no_avisados": 6,
+     "efectividad": 0.676
+    }
+   },
+   "casos_nuevos": 2,
+   "actual_nuevos": {
+    "aciertos": 0,
+    "falsas": 0,
+    "no_avisados": 2,
+    "efectividad": 0.0
+   },
+   "candidato_nuevos": {
+    "aciertos": 1,
+    "falsas": 0,
+    "no_avisados": 1,
+    "efectividad": 0.5
+   },
+   "estado": "faltan casos"
+  },
+  {
+   "fenomeno": "lluvia",
+   "estacion": "42",
+   "nombre": "Chacayes Piedra Negra",
+   "actual": [
+    1.0,
+    0.8
+   ],
+   "candidato": [
+    3,
+    0.5
+   ],
+   "prueba_jun_nov_2026": {
+    "actual": {
+     "aciertos": 24,
+     "falsas": 8,
+     "no_avisados": 8,
+     "efectividad": 0.6
+    },
+    "candidato": {
+     "aciertos": 25,
+     "falsas": 7,
+     "no_avisados": 7,
+     "efectividad": 0.641
+    }
+   },
+   "casos_nuevos": 0,
+   "actual_nuevos": {
+    "aciertos": 0,
+    "falsas": 1,
+    "no_avisados": 0,
+    "efectividad": 0.0
+   },
+   "candidato_nuevos": {
+    "aciertos": 0,
+    "falsas": 1,
+    "no_avisados": 0,
+    "efectividad": 0.0
+   },
+   "estado": "faltan casos"
+  },
+  {
+   "fenomeno": "lluvia",
+   "estacion": "61",
+   "nombre": "Cordón del Plata",
+   "actual": [
+    1.0,
+    0.8
+   ],
+   "candidato": [
+    1,
+    0.6
+   ],
+   "prueba_jun_nov_2026": {
+    "actual": {
+     "aciertos": 23,
+     "falsas": 7,
+     "no_avisados": 6,
+     "efectividad": 0.639
+    },
+    "candidato": {
+     "aciertos": 26,
+     "falsas": 10,
+     "no_avisados": 3,
+     "efectividad": 0.667
+    }
+   },
+   "casos_nuevos": 0,
+   "actual_nuevos": {
+    "aciertos": 0,
+    "falsas": 1,
+    "no_avisados": 0,
+    "efectividad": 0.0
+   },
+   "candidato_nuevos": {
+    "aciertos": 0,
+    "falsas": 1,
+    "no_avisados": 0,
+    "efectividad": 0.0
+   },
+   "estado": "faltan casos"
+  },
+  {
+   "fenomeno": "lluvia",
+   "estacion": "60",
+   "nombre": "Cruz Negra",
+   "actual": [
+    1.0,
+    0.8
+   ],
+   "candidato": [
+    0.5,
+    0.9
+   ],
+   "prueba_jun_nov_2026": {
+    "actual": {
+     "aciertos": 18,
+     "falsas": 7,
+     "no_avisados": 6,
+     "efectividad": 0.581
+    },
+    "candidato": {
+     "aciertos": 17,
+     "falsas": 5,
+     "no_avisados": 7,
+     "efectividad": 0.586
+    }
+   },
+   "casos_nuevos": 0,
+   "actual_nuevos": {
+    "aciertos": 0,
+    "falsas": 1,
+    "no_avisados": 0,
+    "efectividad": 0.0
+   },
+   "candidato_nuevos": {
+    "aciertos": 0,
+    "falsas": 0,
+    "no_avisados": 0,
+    "efectividad": null
+   },
+   "estado": "faltan casos"
+  },
+  {
+   "fenomeno": "lluvia",
+   "estacion": "11",
+   "nombre": "La Consulta",
+   "actual": [
+    1.0,
+    0.8
+   ],
+   "candidato": [
+    2,
+    0.6
+   ],
+   "prueba_jun_nov_2026": {
+    "actual": {
+     "aciertos": 18,
+     "falsas": 8,
+     "no_avisados": 8,
+     "efectividad": 0.529
+    },
+    "candidato": {
+     "aciertos": 18,
+     "falsas": 4,
+     "no_avisados": 8,
+     "efectividad": 0.6
+    }
+   },
+   "casos_nuevos": 0,
+   "actual_nuevos": {
+    "aciertos": 0,
+    "falsas": 1,
+    "no_avisados": 0,
+    "efectividad": 0.0
+   },
+   "candidato_nuevos": {
+    "aciertos": 0,
+    "falsas": 0,
+    "no_avisados": 0,
+    "efectividad": null
+   },
+   "estado": "faltan casos"
+  },
+  {
+   "fenomeno": "lluvia",
+   "estacion": "52",
+   "nombre": "Pareditas",
+   "actual": [
+    1.0,
+    0.8
+   ],
+   "candidato": [
+    3,
+    0.4
+   ],
+   "prueba_jun_nov_2026": {
+    "actual": {
+     "aciertos": 23,
+     "falsas": 6,
+     "no_avisados": 5,
+     "efectividad": 0.676
+    },
+    "candidato": {
+     "aciertos": 24,
+     "falsas": 7,
+     "no_avisados": 4,
+     "efectividad": 0.686
+    }
+   },
+   "casos_nuevos": 0,
+   "actual_nuevos": {
+    "aciertos": 0,
+    "falsas": 0,
+    "no_avisados": 0,
+    "efectividad": null
+   },
+   "candidato_nuevos": {
+    "aciertos": 0,
+    "falsas": 2,
+    "no_avisados": 0,
+    "efectividad": 0.0
+   },
+   "estado": "faltan casos"
+  }
+ ],
+ "por_estacion": {
+  "Agua Amarga": {
+   "helada": {
+    "aciertos": 0,
+    "falsas": 0,
+    "no_avisados": 0,
+    "efectividad": null
+   },
+   "lluvia": {
+    "aciertos": 0,
+    "falsas": 1,
+    "no_avisados": 0,
+    "efectividad": 0.0
+   },
+   "calor": {
+    "aciertos": 0,
+    "falsas": 0,
+    "no_avisados": 0,
+    "efectividad": null
+   },
+   "viento": {
+    "aciertos": 0,
+    "falsas": 0,
+    "no_avisados": 0,
+    "efectividad": null
+   }
+  },
+  "Casas Viejas": {
+   "helada": {
+    "aciertos": 0,
+    "falsas": 0,
+    "no_avisados": 0,
+    "efectividad": null
+   },
+   "lluvia": {
+    "aciertos": 0,
+    "falsas": 0,
+    "no_avisados": 0,
+    "efectividad": null
+   },
+   "calor": {
+    "aciertos": 0,
+    "falsas": 0,
+    "no_avisados": 0,
+    "efectividad": null
+   },
+   "viento": {
+    "aciertos": 2,
+    "falsas": 1,
+    "no_avisados": 0,
+    "efectividad": 0.667
+   }
+  },
+  "Chacayes Alpasión": {
+   "helada": {
+    "aciertos": 0,
+    "falsas": 0,
+    "no_avisados": 0,
+    "efectividad": null
+   },
+   "lluvia": {
+    "aciertos": 0,
+    "falsas": 0,
+    "no_avisados": 2,
+    "efectividad": 0.0
+   },
+   "calor": {
+    "aciertos": 0,
+    "falsas": 0,
+    "no_avisados": 0,
+    "efectividad": null
+   },
+   "viento": {
+    "aciertos": 0,
+    "falsas": 0,
+    "no_avisados": 1,
+    "efectividad": 0.0
+   }
+  },
+  "Chacayes El Carrizalejo": {
+   "helada": {
+    "aciertos": 0,
+    "falsas": 0,
+    "no_avisados": 0,
+    "efectividad": null
+   },
+   "lluvia": {
+    "aciertos": 1,
+    "falsas": 0,
+    "no_avisados": 1,
+    "efectividad": 0.5
+   },
+   "calor": {
+    "aciertos": 0,
+    "falsas": 0,
+    "no_avisados": 0,
+    "efectividad": null
+   },
+   "viento": {
+    "aciertos": 0,
+    "falsas": 0,
+    "no_avisados": 1,
+    "efectividad": 0.0
+   }
+  },
+  "Chacayes Piedra Negra": {
+   "helada": {
+    "aciertos": 0,
+    "falsas": 0,
+    "no_avisados": 0,
+    "efectividad": null
+   },
+   "lluvia": {
+    "aciertos": 0,
+    "falsas": 1,
+    "no_avisados": 0,
+    "efectividad": 0.0
+   },
+   "calor": {
+    "aciertos": 0,
+    "falsas": 0,
+    "no_avisados": 0,
+    "efectividad": null
+   },
+   "viento": {
+    "aciertos": 0,
+    "falsas": 0,
+    "no_avisados": 0,
+    "efectividad": null
+   }
+  },
+  "Colonia Las Rosas": {
+   "helada": {
+    "aciertos": 0,
+    "falsas": 0,
+    "no_avisados": 0,
+    "efectividad": null
+   },
+   "lluvia": {
+    "aciertos": 0,
+    "falsas": 2,
+    "no_avisados": 0,
+    "efectividad": 0.0
+   },
+   "calor": {
+    "aciertos": 0,
+    "falsas": 0,
+    "no_avisados": 0,
+    "efectividad": null
+   },
+   "viento": {
+    "aciertos": 0,
+    "falsas": 1,
+    "no_avisados": 0,
+    "efectividad": 0.0
+   }
+  },
+  "Cordón del Plata": {
+   "helada": {
+    "aciertos": 0,
+    "falsas": 0,
+    "no_avisados": 0,
+    "efectividad": null
+   },
+   "lluvia": {
+    "aciertos": 0,
+    "falsas": 1,
+    "no_avisados": 0,
+    "efectividad": 0.0
+   },
+   "calor": {
+    "aciertos": 0,
+    "falsas": 0,
+    "no_avisados": 1,
+    "efectividad": 0.0
+   },
+   "viento": {
+    "aciertos": 0,
+    "falsas": 0,
+    "no_avisados": 0,
+    "efectividad": null
+   }
+  },
+  "Cruz Negra": {
+   "helada": {
+    "aciertos": 0,
+    "falsas": 0,
+    "no_avisados": 0,
+    "efectividad": null
+   },
+   "lluvia": {
+    "aciertos": 0,
+    "falsas": 1,
+    "no_avisados": 0,
+    "efectividad": 0.0
+   },
+   "calor": {
+    "aciertos": 0,
+    "falsas": 1,
+    "no_avisados": 0,
+    "efectividad": 0.0
+   },
+   "viento": {
+    "aciertos": 0,
+    "falsas": 1,
+    "no_avisados": 0,
+    "efectividad": 0.0
+   }
+  },
+  "Dubois": {
+   "helada": {
+    "aciertos": 0,
+    "falsas": 0,
+    "no_avisados": 0,
+    "efectividad": null
+   },
+   "lluvia": {
+    "aciertos": 0,
+    "falsas": 1,
+    "no_avisados": 0,
+    "efectividad": 0.0
+   },
+   "calor": {
+    "aciertos": 0,
+    "falsas": 0,
+    "no_avisados": 1,
+    "efectividad": 0.0
+   },
+   "viento": {
+    "aciertos": 0,
+    "falsas": 1,
+    "no_avisados": 0,
+    "efectividad": 0.0
+   }
+  },
+  "El Cepillo": {
+   "helada": {
+    "aciertos": 0,
+    "falsas": 0,
+    "no_avisados": 0,
+    "efectividad": null
+   },
+   "lluvia": {
+    "aciertos": 0,
+    "falsas": 0,
+    "no_avisados": 0,
+    "efectividad": null
+   },
+   "calor": {
+    "aciertos": 0,
+    "falsas": 0,
+    "no_avisados": 0,
+    "efectividad": null
+   },
+   "viento": {
+    "aciertos": 0,
+    "falsas": 0,
+    "no_avisados": 0,
+    "efectividad": null
+   }
+  },
+  "El Peral": {
+   "helada": {
+    "aciertos": 0,
+    "falsas": 0,
+    "no_avisados": 0,
+    "efectividad": null
+   },
+   "lluvia": {
+    "aciertos": 0,
+    "falsas": 0,
+    "no_avisados": 0,
+    "efectividad": null
+   },
+   "calor": {
+    "aciertos": 0,
+    "falsas": 0,
+    "no_avisados": 0,
+    "efectividad": null
+   },
+   "viento": {
+    "aciertos": 0,
+    "falsas": 0,
+    "no_avisados": 0,
+    "efectividad": null
+   }
+  },
+  "La Consulta": {
+   "helada": {
+    "aciertos": 0,
+    "falsas": 0,
+    "no_avisados": 0,
+    "efectividad": null
+   },
+   "lluvia": {
+    "aciertos": 0,
+    "falsas": 1,
+    "no_avisados": 0,
+    "efectividad": 0.0
+   },
+   "calor": {
+    "aciertos": 0,
+    "falsas": 0,
+    "no_avisados": 0,
+    "efectividad": null
+   },
+   "viento": {
+    "aciertos": 0,
+    "falsas": 0,
+    "no_avisados": 0,
+    "efectividad": null
+   }
+  },
+  "La Estacada": {
+   "helada": {
+    "aciertos": 0,
+    "falsas": 0,
+    "no_avisados": 0,
+    "efectividad": null
+   },
+   "lluvia": {
+    "aciertos": 0,
+    "falsas": 1,
+    "no_avisados": 0,
+    "efectividad": 0.0
+   },
+   "calor": {
+    "aciertos": 0,
+    "falsas": 0,
+    "no_avisados": 0,
+    "efectividad": null
+   },
+   "viento": {
+    "aciertos": 0,
+    "falsas": 1,
+    "no_avisados": 0,
+    "efectividad": 0.0
+   }
+  },
+  "Pareditas": {
+   "helada": {
+    "aciertos": 0,
+    "falsas": 0,
+    "no_avisados": 0,
+    "efectividad": null
+   },
+   "lluvia": {
+    "aciertos": 0,
+    "falsas": 0,
+    "no_avisados": 0,
+    "efectividad": null
+   },
+   "calor": {
+    "aciertos": 0,
+    "falsas": 0,
+    "no_avisados": 0,
+    "efectividad": null
+   },
+   "viento": {
+    "aciertos": 1,
+    "falsas": 2,
+    "no_avisados": 0,
+    "efectividad": 0.333
+   }
+  },
+  "Tunuyán": {
+   "helada": {
+    "aciertos": 0,
+    "falsas": 0,
+    "no_avisados": 0,
+    "efectividad": null
+   },
+   "lluvia": {
+    "aciertos": 0,
+    "falsas": 1,
+    "no_avisados": 0,
+    "efectividad": 0.0
+   },
+   "calor": {
+    "aciertos": 0,
+    "falsas": 0,
+    "no_avisados": 1,
+    "efectividad": 0.0
+   },
+   "viento": {
+    "aciertos": 0,
+    "falsas": 0,
+    "no_avisados": 0,
+    "efectividad": null
+   }
+  }
+ }
+}
