@@ -1,4 +1,4 @@
-# Duelo de todas las fuentes — 25 días medidos (actualizado 01/12 05:32)
+# Duelo de todas las fuentes — 25 días medidos (actualizado 01/12 06:28)
 
 Efectividad = aciertos / (aciertos + falsas alarmas + no avisados). Entre paréntesis: aciertos / falsas alarmas / no avisados.
 
