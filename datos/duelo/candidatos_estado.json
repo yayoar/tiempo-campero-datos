@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-11-29 18:23",
+ "actualizado": "2026-12-01 00:59",
  "desde": "2026-11-25",
- "dias": 4,
+ "dias": 6,
  "reglas": "2026-11-16 (iguales a las del APK 0.35)",
  "candidatos": [
   {
@@ -103,15 +103,15 @@
    "casos_nuevos": 2,
    "actual_nuevos": {
     "aciertos": 0,
-    "falsas": 0,
+    "falsas": 1,
     "no_avisados": 2,
     "efectividad": 0.0
    },
    "candidato_nuevos": {
     "aciertos": 1,
-    "falsas": 0,
+    "falsas": 1,
     "no_avisados": 1,
-    "efectividad": 0.5
+    "efectividad": 0.333
    },
    "estado": "faltan casos"
   },
@@ -141,18 +141,18 @@
      "efectividad": 0.641
     }
    },
-   "casos_nuevos": 0,
+   "casos_nuevos": 1,
    "actual_nuevos": {
-    "aciertos": 0,
+    "aciertos": 1,
     "falsas": 1,
     "no_avisados": 0,
-    "efectividad": 0.0
+    "efectividad": 0.5
    },
    "candidato_nuevos": {
-    "aciertos": 0,
+    "aciertos": 1,
     "falsas": 1,
     "no_avisados": 0,
-    "efectividad": 0.0
+    "efectividad": 0.5
    },
    "estado": "faltan casos"
   },
@@ -185,13 +185,13 @@
    "casos_nuevos": 0,
    "actual_nuevos": {
     "aciertos": 0,
-    "falsas": 1,
+    "falsas": 2,
     "no_avisados": 0,
     "efectividad": 0.0
    },
    "candidato_nuevos": {
     "aciertos": 0,
-    "falsas": 1,
+    "falsas": 2,
     "no_avisados": 0,
     "efectividad": 0.0
    },
@@ -226,15 +226,15 @@
    "casos_nuevos": 0,
    "actual_nuevos": {
     "aciertos": 0,
-    "falsas": 1,
+    "falsas": 2,
     "no_avisados": 0,
     "efectividad": 0.0
    },
    "candidato_nuevos": {
     "aciertos": 0,
-    "falsas": 0,
+    "falsas": 1,
     "no_avisados": 0,
-    "efectividad": null
+    "efectividad": 0.0
    },
    "estado": "faltan casos"
   },
@@ -264,18 +264,18 @@
      "efectividad": 0.6
     }
    },
-   "casos_nuevos": 0,
+   "casos_nuevos": 1,
    "actual_nuevos": {
-    "aciertos": 0,
+    "aciertos": 1,
     "falsas": 1,
     "no_avisados": 0,
-    "efectividad": 0.0
+    "efectividad": 0.5
    },
    "candidato_nuevos": {
-    "aciertos": 0,
+    "aciertos": 1,
     "falsas": 0,
     "no_avisados": 0,
-    "efectividad": null
+    "efectividad": 1.0
    },
    "estado": "faltan casos"
   },
@@ -305,18 +305,18 @@
      "efectividad": 0.686
     }
    },
-   "casos_nuevos": 0,
+   "casos_nuevos": 1,
    "actual_nuevos": {
     "aciertos": 0,
     "falsas": 0,
-    "no_avisados": 0,
-    "efectividad": null
+    "no_avisados": 1,
+    "efectividad": 0.0
    },
    "candidato_nuevos": {
-    "aciertos": 0,
+    "aciertos": 1,
     "falsas": 2,
     "no_avisados": 0,
-    "efectividad": 0.0
+    "efectividad": 0.333
    },
    "estado": "faltan casos"
   }
@@ -331,7 +331,7 @@
    },
    "lluvia": {
     "aciertos": 0,
-    "falsas": 1,
+    "falsas": 2,
     "no_avisados": 0,
     "efectividad": 0.0
    },
@@ -343,9 +343,9 @@
    },
    "viento": {
     "aciertos": 0,
-    "falsas": 0,
+    "falsas": 1,
     "no_avisados": 0,
-    "efectividad": null
+    "efectividad": 0.0
    }
   },
   "Casas Viejas": {
@@ -356,10 +356,10 @@
     "efectividad": null
    },
    "lluvia": {
-    "aciertos": 0,
+    "aciertos": 1,
     "falsas": 0,
     "no_avisados": 0,
-    "efectividad": null
+    "efectividad": 1.0
    },
    "calor": {
     "aciertos": 0,
@@ -383,7 +383,7 @@
    },
    "lluvia": {
     "aciertos": 0,
-    "falsas": 0,
+    "falsas": 1,
     "no_avisados": 2,
     "efectividad": 0.0
    },
@@ -434,10 +434,10 @@
     "efectividad": null
    },
    "lluvia": {
-    "aciertos": 0,
+    "aciertos": 1,
     "falsas": 1,
     "no_avisados": 0,
-    "efectividad": 0.0
+    "efectividad": 0.5
    },
    "calor": {
     "aciertos": 0,
@@ -448,11 +448,37 @@
    "viento": {
     "aciertos": 0,
     "falsas": 0,
-    "no_avisados": 0,
-    "efectividad": null
+    "no_avisados": 1,
+    "efectividad": 0.0
    }
   },
   "Colonia Las Rosas": {
+   "helada": {
+    "aciertos": 0,
+    "falsas": 0,
+    "no_avisados": 0,
+    "efectividad": null
+   },
+   "lluvia": {
+    "aciertos": 0,
+    "falsas": 3,
+    "no_avisados": 0,
+    "efectividad": 0.0
+   },
+   "calor": {
+    "aciertos": 1,
+    "falsas": 0,
+    "no_avisados": 0,
+    "efectividad": 1.0
+   },
+   "viento": {
+    "aciertos": 0,
+    "falsas": 2,
+    "no_avisados": 0,
+    "efectividad": 0.0
+   }
+  },
+  "Cordón del Plata": {
    "helada": {
     "aciertos": 0,
     "falsas": 0,
@@ -468,33 +494,7 @@
    "calor": {
     "aciertos": 0,
     "falsas": 0,
-    "no_avisados": 0,
-    "efectividad": null
-   },
-   "viento": {
-    "aciertos": 0,
-    "falsas": 1,
-    "no_avisados": 0,
-    "efectividad": 0.0
-   }
-  },
-  "Cordón del Plata": {
-   "helada": {
-    "aciertos": 0,
-    "falsas": 0,
-    "no_avisados": 0,
-    "efectividad": null
-   },
-   "lluvia": {
-    "aciertos": 0,
-    "falsas": 1,
-    "no_avisados": 0,
-    "efectividad": 0.0
-   },
-   "calor": {
-    "aciertos": 0,
-    "falsas": 0,
-    "no_avisados": 1,
+    "no_avisados": 2,
     "efectividad": 0.0
    },
    "viento": {
@@ -513,19 +513,19 @@
    },
    "lluvia": {
     "aciertos": 0,
-    "falsas": 1,
+    "falsas": 2,
     "no_avisados": 0,
     "efectividad": 0.0
    },
    "calor": {
-    "aciertos": 0,
+    "aciertos": 1,
     "falsas": 1,
     "no_avisados": 0,
-    "efectividad": 0.0
+    "efectividad": 0.5
    },
    "viento": {
     "aciertos": 0,
-    "falsas": 1,
+    "falsas": 2,
     "no_avisados": 0,
     "efectividad": 0.0
    }
@@ -539,7 +539,7 @@
    },
    "lluvia": {
     "aciertos": 0,
-    "falsas": 1,
+    "falsas": 2,
     "no_avisados": 0,
     "efectividad": 0.0
    },
@@ -551,7 +551,7 @@
    },
    "viento": {
     "aciertos": 0,
-    "falsas": 1,
+    "falsas": 2,
     "no_avisados": 0,
     "efectividad": 0.0
    }
@@ -564,10 +564,10 @@
     "efectividad": null
    },
    "lluvia": {
-    "aciertos": 0,
+    "aciertos": 1,
     "falsas": 0,
     "no_avisados": 0,
-    "efectividad": null
+    "efectividad": 1.0
    },
    "calor": {
     "aciertos": 0,
@@ -577,9 +577,9 @@
    },
    "viento": {
     "aciertos": 0,
-    "falsas": 0,
+    "falsas": 2,
     "no_avisados": 0,
-    "efectividad": null
+    "efectividad": 0.0
    }
   },
   "El Peral": {
@@ -591,9 +591,9 @@
    },
    "lluvia": {
     "aciertos": 0,
-    "falsas": 0,
+    "falsas": 1,
     "no_avisados": 0,
-    "efectividad": null
+    "efectividad": 0.0
    },
    "calor": {
     "aciertos": 0,
@@ -616,10 +616,10 @@
     "efectividad": null
    },
    "lluvia": {
-    "aciertos": 0,
+    "aciertos": 1,
     "falsas": 1,
     "no_avisados": 0,
-    "efectividad": 0.0
+    "efectividad": 0.5
    },
    "calor": {
     "aciertos": 0,
@@ -629,9 +629,9 @@
    },
    "viento": {
     "aciertos": 0,
-    "falsas": 0,
+    "falsas": 2,
     "no_avisados": 0,
-    "efectividad": null
+    "efectividad": 0.0
    }
   },
   "La Estacada": {
@@ -643,19 +643,19 @@
    },
    "lluvia": {
     "aciertos": 0,
-    "falsas": 1,
+    "falsas": 2,
     "no_avisados": 0,
     "efectividad": 0.0
    },
    "calor": {
     "aciertos": 0,
     "falsas": 0,
-    "no_avisados": 0,
-    "efectividad": null
+    "no_avisados": 1,
+    "efectividad": 0.0
    },
    "viento": {
     "aciertos": 0,
-    "falsas": 1,
+    "falsas": 2,
     "no_avisados": 0,
     "efectividad": 0.0
    }
@@ -670,8 +670,8 @@
    "lluvia": {
     "aciertos": 0,
     "falsas": 0,
-    "no_avisados": 0,
-    "efectividad": null
+    "no_avisados": 1,
+    "efectividad": 0.0
    },
    "calor": {
     "aciertos": 0,
@@ -681,9 +681,9 @@
    },
    "viento": {
     "aciertos": 1,
-    "falsas": 2,
+    "falsas": 3,
     "no_avisados": 0,
-    "efectividad": 0.333
+    "efectividad": 0.25
    }
   },
   "Tunuyán": {
@@ -695,21 +695,21 @@
    },
    "lluvia": {
     "aciertos": 0,
-    "falsas": 1,
+    "falsas": 2,
     "no_avisados": 0,
     "efectividad": 0.0
    },
    "calor": {
-    "aciertos": 0,
+    "aciertos": 1,
     "falsas": 0,
     "no_avisados": 1,
-    "efectividad": 0.0
+    "efectividad": 0.5
    },
    "viento": {
     "aciertos": 0,
-    "falsas": 0,
-    "no_avisados": 0,
-    "efectividad": null
+    "falsas": 1,
+    "no_avisados": 1,
+    "efectividad": 0.0
    }
   }
  }
