@@ -1,4 +1,4 @@
-# Horarios de los avisos contra el dato cada 5 minutos (actualizado 2026-12-01 00:59)
+# Horarios de los avisos contra el dato cada 5 minutos (actualizado 2026-12-02 08:53)
 
 Desde el 23/11/2026. Reglas de la app: 2026-11-16 (iguales a las del APK 0.35). Desfase: minutos entre el comienzo de la franja que mostraría la app y el momento en que la estación lo midió por primera vez (positivo = llegó después de lo avisado).
 El viento medido es la velocidad media (el dato cada 5 minutos no trae ráfaga).
@@ -7,51 +7,51 @@ El viento medido es la velocidad media (el dato cada 5 minutos no trae ráfaga).
 
 | Estación | Fenómeno | Aciertos | Falsas | No avisados | Desfase mediano (min) |
 |---|---|---|---|---|---|
-| Agua Amarga | calor | 3 | 0 | 0 | +27 |
-| Agua Amarga | lluvia | 1 | 3 | 1 | +12 |
+| Agua Amarga | calor | 3 | 1 | 0 | +27 |
+| Agua Amarga | lluvia | 2 | 3 | 1 | +18 |
 | Casas Viejas | calor | 3 | 0 | 0 | +53 |
-| Casas Viejas | lluvia | 1 | 3 | 0 | -17 |
+| Casas Viejas | lluvia | 2 | 3 | 0 | -636 |
 | Casas Viejas | viento | 0 | 1 | 1 | — |
 | Chacayes Alpasión | calor | 2 | 0 | 0 | +70 |
-| Chacayes Alpasión | lluvia | 2 | 2 | 0 | +232 |
+| Chacayes Alpasión | lluvia | 3 | 2 | 0 | -55 |
 | Chacayes Alpasión | viento | 0 | 0 | 1 | — |
-| Chacayes El Carrizalejo | lluvia | 2 | 2 | 1 | +32 |
+| Chacayes El Carrizalejo | lluvia | 2 | 3 | 1 | +32 |
 | Chacayes El Carrizalejo | viento | 0 | 0 | 1 | — |
-| Chacayes Piedra Negra | calor | 3 | 0 | 0 | +26 |
-| Chacayes Piedra Negra | lluvia | 1 | 3 | 0 | +194 |
+| Chacayes Piedra Negra | calor | 3 | 1 | 0 | +26 |
+| Chacayes Piedra Negra | lluvia | 2 | 3 | 0 | -378 |
 | Chacayes Piedra Negra | viento | 0 | 0 | 1 | — |
 | Colonia Las Rosas | calor | 3 | 0 | 0 | -33 |
 | Colonia Las Rosas | lluvia | 1 | 3 | 0 | +24 |
 | Colonia Las Rosas | viento | 0 | 1 | 0 | — |
-| Cordón del Plata | calor | 3 | 0 | 0 | -47 |
+| Cordón del Plata | calor | 3 | 1 | 0 | -47 |
 | Cordón del Plata | calor_extremo | 0 | 0 | 2 | — |
-| Cordón del Plata | lluvia | 1 | 3 | 0 | +60 |
-| Cruz Negra | calor | 3 | 0 | 2 | -33 |
+| Cordón del Plata | lluvia | 2 | 3 | 0 | +48 |
+| Cruz Negra | calor | 4 | 0 | 2 | -66 |
 | Cruz Negra | calor_extremo | 1 | 0 | 0 | +27 |
-| Cruz Negra | lluvia | 2 | 2 | 0 | +21 |
-| Cruz Negra | viento | 0 | 1 | 0 | — |
+| Cruz Negra | lluvia | 3 | 2 | 0 | +38 |
+| Cruz Negra | viento | 0 | 2 | 0 | — |
 | Dubois | calor | 3 | 0 | 0 | -37 |
-| Dubois | lluvia | 0 | 4 | 0 | — |
-| Dubois | viento | 0 | 1 | 0 | — |
+| Dubois | lluvia | 1 | 4 | 0 | -187 |
+| Dubois | viento | 0 | 2 | 0 | — |
 | El Cepillo | calor | 3 | 0 | 0 | -26 |
-| El Cepillo | lluvia | 1 | 3 | 0 | +236 |
-| El Cepillo | viento | 0 | 1 | 0 | — |
+| El Cepillo | lluvia | 2 | 3 | 0 | -480 |
+| El Cepillo | viento | 0 | 1 | 1 | — |
 | El Peral | calor | 2 | 1 | 0 | +79 |
-| El Peral | lluvia | 0 | 3 | 0 | — |
+| El Peral | lluvia | 1 | 3 | 0 | -901 |
 | La Consulta | calor | 3 | 0 | 0 | +5 |
-| La Consulta | lluvia | 0 | 3 | 1 | — |
+| La Consulta | lluvia | 1 | 3 | 1 | -1256 |
 | La Consulta | viento | 0 | 1 | 0 | — |
-| La Estacada | calor | 3 | 0 | 0 | -42 |
+| La Estacada | calor | 4 | 0 | 0 | -61 |
 | La Estacada | calor_extremo | 0 | 1 | 0 | — |
-| La Estacada | lluvia | 0 | 3 | 0 | — |
-| La Estacada | viento | 0 | 1 | 0 | — |
+| La Estacada | lluvia | 0 | 4 | 0 | — |
+| La Estacada | viento | 0 | 2 | 0 | — |
 | Pareditas | calor | 3 | 0 | 0 | +12 |
 | Pareditas | lluvia | 0 | 3 | 2 | — |
 | Pareditas | viento | 0 | 1 | 2 | — |
-| Tunuyán | calor | 3 | 0 | 1 | -11 |
+| Tunuyán | calor | 4 | 0 | 1 | -40 |
 | Tunuyán | calor_extremo | 1 | 0 | 1 | -44 |
 | Tunuyán | lluvia | 0 | 3 | 0 | — |
-| Tunuyán | viento | 0 | 1 | 0 | — |
+| Tunuyán | viento | 0 | 2 | 0 | — |
 
 ## Temperatura hora por hora: error medio (pronóstico − medido, °C)
 
@@ -59,21 +59,21 @@ Por bloque de horas, el error con signo (+ = la app más caliente que lo medido)
 
 | Estación | 0–5 h | 6–11 h | 12–17 h | 18–23 h | Error sin signo | Horas |
 |---|---|---|---|---|---|---|
-| Agua Amarga | -0.2 | -2.3 | +0.2 | +1.3 | 1.7° | 158 |
-| Casas Viejas | -0.6 | -2.5 | +0.9 | +1.4 | 1.7° | 155 |
-| Chacayes Alpasión | -0.6 | -2.3 | +0.8 | +1.4 | 1.7° | 155 |
-| Chacayes El Carrizalejo | -0.5 | -2.2 | +1.5 | +1.7 | 1.9° | 146 |
-| Chacayes Piedra Negra | -0.2 | -2.5 | +0.1 | +1.2 | 1.5° | 151 |
+| Agua Amarga | -0.2 | -2.2 | +0.3 | +1.1 | 1.7° | 173 |
+| Casas Viejas | -0.5 | -2.3 | +0.8 | +1.2 | 1.7° | 170 |
+| Chacayes Alpasión | -0.4 | -2.3 | +0.7 | +1.2 | 1.7° | 168 |
+| Chacayes El Carrizalejo | -0.4 | -2.1 | +1.4 | +1.5 | 1.8° | 161 |
+| Chacayes Piedra Negra | +0.0 | -2.4 | +0.2 | +0.8 | 1.6° | 165 |
 | Colonia Las Rosas | -0.3 | -4.0 | +0.6 | +2.5 | 2.6° | 158 |
-| Cordón del Plata | -0.1 | -2.2 | +0.2 | +1.4 | 1.7° | 156 |
-| Cruz Negra | -0.6 | -2.1 | +1.0 | +1.6 | 1.7° | 158 |
-| Dubois | -0.4 | -2.7 | +0.3 | +1.3 | 1.7° | 157 |
-| El Cepillo | -0.7 | -2.7 | +1.1 | +1.6 | 1.9° | 155 |
-| El Peral | -0.3 | -2.6 | +1.2 | +2.8 | 2.1° | 157 |
-| La Consulta | -0.4 | -2.5 | +0.6 | +1.6 | 1.7° | 155 |
-| La Estacada | -1.5 | -3.8 | -0.6 | -0.6 | 2.0° | 158 |
-| Pareditas | -0.7 | -2.4 | +0.9 | +1.3 | 1.7° | 156 |
-| Tunuyán | +1.2 | -2.7 | +0.3 | +2.4 | 2.3° | 159 |
+| Cordón del Plata | -0.1 | -2.1 | +0.4 | +1.2 | 1.7° | 171 |
+| Cruz Negra | -0.6 | -2.0 | +1.2 | +1.4 | 1.8° | 173 |
+| Dubois | -0.4 | -2.6 | +0.6 | +1.1 | 1.7° | 172 |
+| El Cepillo | -0.6 | -2.7 | +1.1 | +1.3 | 1.9° | 170 |
+| El Peral | -0.3 | -2.5 | +1.3 | +2.6 | 2.1° | 172 |
+| La Consulta | -0.2 | -2.3 | +0.8 | +1.4 | 1.7° | 170 |
+| La Estacada | -1.6 | -3.8 | -0.5 | -0.9 | 2.1° | 173 |
+| Pareditas | -0.7 | -2.4 | +0.9 | +1.1 | 1.6° | 171 |
+| Tunuyán | +1.1 | -2.7 | +0.4 | +2.1 | 2.2° | 174 |
 
 ## Casos
 
@@ -230,3 +230,35 @@ Por bloque de horas, el error con signo (+ = la app más caliente que lo medido)
 | 2026-11-30 | Cordón del Plata | calor | 13–19 h | — | — | sin dato |
 | 2026-11-30 | Tunuyán | calor | 12–20 h | — | — | sin dato |
 | 2026-11-30 | La Estacada | calor | 12–20 h | — | — | sin dato |
+| 2026-12-01 | Chacayes El Carrizalejo | lluvia | 15–24 h | — | — | falsa alarma |
+| 2026-12-01 | Pareditas | lluvia | 21–24 h | — | — | sin dato |
+| 2026-12-01 | Pareditas | viento | 21–22 h | — | — | sin dato |
+| 2026-12-01 | Chacayes Alpasión | lluvia | 16–24 h | 00:28–00:28 | -932 | acierto |
+| 2026-12-01 | El Cepillo | lluvia | 20–24 h | 00:03–00:18 | -1197 | acierto |
+| 2026-12-01 | El Cepillo | viento | — | 00:08–00:08 | — | no avisado |
+| 2026-12-01 | El Cepillo | calor | 14–17 h | — | — | sin dato |
+| 2026-12-01 | Chacayes Piedra Negra | lluvia | 16–24 h | 00:09–16:39 | -951 | acierto |
+| 2026-12-01 | Chacayes Piedra Negra | calor | 15–17 h | — | — | falsa alarma |
+| 2026-12-01 | El Peral | lluvia | 16–24 h | 00:59–16:41 | -901 | acierto |
+| 2026-12-01 | El Peral | calor | 15–16 h | — | — | sin dato |
+| 2026-12-01 | Agua Amarga | lluvia | 16–24 h | 16:25–16:41 | 25 | acierto |
+| 2026-12-01 | Agua Amarga | calor | 16–17 h | — | — | falsa alarma |
+| 2026-12-01 | Cordón del Plata | lluvia | 16–24 h | 16:36–16:48 | 36 | acierto |
+| 2026-12-01 | Cordón del Plata | calor | 14–18 h | — | — | falsa alarma |
+| 2026-12-01 | Dubois | lluvia | 20–24 h | 16:53–17:03 | -187 | acierto |
+| 2026-12-01 | Dubois | viento | 18–19 h | — | — | falsa alarma |
+| 2026-12-01 | Dubois | calor | 13–18 h | — | — | sin dato |
+| 2026-12-01 | La Consulta | lluvia | 21–24 h | 00:04–16:27 | -1256 | acierto |
+| 2026-12-01 | La Consulta | calor | 13–18 h | — | — | sin dato |
+| 2026-12-01 | Casas Viejas | lluvia | 21–24 h | 00:04–00:34 | -1256 | acierto |
+| 2026-12-01 | Casas Viejas | viento | 21–23 h | — | — | sin dato |
+| 2026-12-01 | Casas Viejas | calor | 13–16 h | — | — | sin dato |
+| 2026-12-01 | Tunuyán | lluvia | 20–24 h | — | — | sin dato |
+| 2026-12-01 | Tunuyán | viento | 18–19 h | — | — | falsa alarma |
+| 2026-12-01 | Tunuyán | calor | 13–18 h | 11:40–11:46 | -80 | acierto |
+| 2026-12-01 | La Estacada | lluvia | 16–24 h | — | — | falsa alarma |
+| 2026-12-01 | La Estacada | viento | 18–19 h | — | — | falsa alarma |
+| 2026-12-01 | La Estacada | calor | 13–18 h | 11:28–11:50 | -92 | acierto |
+| 2026-12-01 | Cruz Negra | lluvia | 16–24 h | 16:44–17:03 | 44 | acierto |
+| 2026-12-01 | Cruz Negra | viento | 18–19 h | — | — | falsa alarma |
+| 2026-12-01 | Cruz Negra | calor | 13–18 h | 11:22–11:47 | -98 | acierto |
