@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03T10:02:17Z",
+ "actualizado": "2026-12-03T21:08:05Z",
  "version": 1,
  "dias": {
   "2026-12-02": {
@@ -23,6 +23,24 @@
   "2026-12-03": {
    "producto": "manana",
    "generado": "2026-12-03T10:02:17Z",
+   "zonas": {
+    "norte": {
+     "nivel": 0,
+     "puntaje": null
+    },
+    "sur": {
+     "nivel": 0,
+     "puntaje": null
+    },
+    "valle": {
+     "nivel": 0,
+     "puntaje": null
+    }
+   }
+  },
+  "2026-12-04": {
+   "producto": "noche",
+   "generado": "2026-12-03T21:08:05Z",
    "zonas": {
     "norte": {
      "nivel": 0,
