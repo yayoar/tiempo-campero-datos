@@ -1,4 +1,4 @@
-# Horarios de los avisos contra el dato cada 5 minutos (actualizado 2026-12-03 12:57)
+# Horarios de los avisos contra el dato cada 5 minutos (actualizado 2026-12-04 18:32)
 
 Desde el 23/11/2026. Reglas de la app: 2026-11-16 (iguales a las del APK 0.35). Desfase: minutos entre el comienzo de la franja que mostraría la app y el momento en que la estación lo midió por primera vez (positivo = llegó después de lo avisado).
 El viento medido es la velocidad media (el dato cada 5 minutos no trae ráfaga).
@@ -21,9 +21,9 @@ El viento medido es la velocidad media (el dato cada 5 minutos no trae ráfaga).
 | Chacayes Piedra Negra | lluvia | 3 | 3 | 0 | +194 |
 | Chacayes Piedra Negra | viento | 0 | 0 | 1 | — |
 | Colonia Las Rosas | calor | 3 | 0 | 0 | -33 |
-| Colonia Las Rosas | helada | 0 | 0 | 1 | — |
+| Colonia Las Rosas | helada | 0 | 0 | 2 | — |
 | Colonia Las Rosas | lluvia | 1 | 3 | 0 | +24 |
-| Colonia Las Rosas | riesgo_helada | 0 | 0 | 1 | — |
+| Colonia Las Rosas | riesgo_helada | 0 | 0 | 2 | — |
 | Colonia Las Rosas | viento | 0 | 1 | 0 | — |
 | Cordón del Plata | calor | 3 | 1 | 0 | -47 |
 | Cordón del Plata | calor_extremo | 0 | 0 | 2 | — |
@@ -63,21 +63,21 @@ Por bloque de horas, el error con signo (+ = la app más caliente que lo medido)
 
 | Estación | 0–5 h | 6–11 h | 12–17 h | 18–23 h | Error sin signo | Horas |
 |---|---|---|---|---|---|---|
-| Agua Amarga | -0.2 | -1.8 | +0.6 | +1.1 | 1.8° | 183 |
-| Casas Viejas | -0.5 | -2.3 | +1.1 | +1.2 | 1.7° | 177 |
-| Chacayes Alpasión | -0.4 | -2.0 | +0.8 | +1.2 | 1.7° | 177 |
-| Chacayes El Carrizalejo | -0.4 | -1.7 | +1.6 | +1.5 | 1.9° | 171 |
-| Chacayes Piedra Negra | +0.0 | -2.2 | +0.3 | +0.8 | 1.6° | 174 |
-| Colonia Las Rosas | -0.3 | -3.6 | +0.7 | +2.5 | 2.6° | 165 |
-| Cordón del Plata | -0.1 | -1.8 | +0.8 | +1.2 | 1.7° | 181 |
-| Cruz Negra | -0.6 | -1.7 | +1.6 | +1.4 | 1.9° | 183 |
-| Dubois | -0.4 | -2.3 | +1.0 | +1.1 | 1.8° | 182 |
-| El Cepillo | -0.6 | -2.6 | +1.2 | +1.3 | 1.9° | 177 |
-| El Peral | -0.3 | -2.2 | +1.4 | +2.6 | 2.1° | 182 |
-| La Consulta | -0.2 | -2.3 | +1.1 | +1.4 | 1.8° | 177 |
-| La Estacada | -1.6 | -3.5 | -0.1 | -0.9 | 2.1° | 183 |
-| Pareditas | -0.7 | -2.3 | +1.1 | +1.1 | 1.6° | 178 |
-| Tunuyán | +1.1 | -2.4 | +0.8 | +2.1 | 2.3° | 184 |
+| Agua Amarga | -0.2 | -1.8 | +0.8 | +1.3 | 1.8° | 193 |
+| Casas Viejas | -0.5 | -2.2 | +1.3 | +1.4 | 1.8° | 187 |
+| Chacayes Alpasión | -0.4 | -2.0 | +1.2 | +1.4 | 1.8° | 187 |
+| Chacayes El Carrizalejo | -0.4 | -1.6 | +2.1 | +1.8 | 2.1° | 181 |
+| Chacayes Piedra Negra | +0.0 | -2.1 | +0.6 | +1.1 | 1.6° | 184 |
+| Colonia Las Rosas | -0.3 | -3.6 | +0.8 | +3.0 | 2.7° | 175 |
+| Cordón del Plata | -0.1 | -1.7 | +1.0 | +1.5 | 1.8° | 189 |
+| Cruz Negra | -0.6 | -1.7 | +1.7 | +1.6 | 1.9° | 193 |
+| Dubois | -0.4 | -2.2 | +1.2 | +1.3 | 1.9° | 192 |
+| El Cepillo | -0.6 | -2.6 | +1.4 | +1.5 | 2.0° | 187 |
+| El Peral | -0.3 | -2.2 | +1.4 | +2.7 | 2.1° | 192 |
+| La Consulta | -0.2 | -2.2 | +1.3 | +1.6 | 1.8° | 187 |
+| La Estacada | -1.6 | -3.5 | -0.1 | -0.7 | 2.1° | 191 |
+| Pareditas | -0.7 | -2.3 | +1.3 | +1.3 | 1.7° | 188 |
+| Tunuyán | +1.1 | -2.4 | +0.9 | +2.2 | 2.3° | 194 |
 
 ## Casos
 
@@ -289,3 +289,5 @@ Por bloque de horas, el error con signo (+ = la app más caliente que lo medido)
 | 2026-12-02 | Colonia Las Rosas | helada | — | 11:07–11:53 | — | no avisado |
 | 2026-12-02 | Colonia Las Rosas | riesgo_helada | — | 11:07–11:53 | — | no avisado |
 | 2026-12-02 | Colonia Las Rosas | lluvia | 00–10 h | — | — | sin dato |
+| 2026-12-03 | Colonia Las Rosas | helada | — | 19:15–19:51 | — | no avisado |
+| 2026-12-03 | Colonia Las Rosas | riesgo_helada | — | 19:15–19:51 | — | no avisado |
