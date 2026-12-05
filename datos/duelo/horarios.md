@@ -1,4 +1,4 @@
-# Horarios de los avisos contra el dato cada 5 minutos (actualizado 2026-12-04 18:32)
+# Horarios de los avisos contra el dato cada 5 minutos (actualizado 2026-12-05 18:21)
 
 Desde el 23/11/2026. Reglas de la app: 2026-11-16 (iguales a las del APK 0.35). Desfase: minutos entre el comienzo de la franja que mostraría la app y el momento en que la estación lo midió por primera vez (positivo = llegó después de lo avisado).
 El viento medido es la velocidad media (el dato cada 5 minutos no trae ráfaga).
@@ -15,7 +15,7 @@ El viento medido es la velocidad media (el dato cada 5 minutos no trae ráfaga).
 | Chacayes Alpasión | calor | 2 | 0 | 0 | +70 |
 | Chacayes Alpasión | lluvia | 4 | 2 | 0 | +230 |
 | Chacayes Alpasión | viento | 0 | 0 | 1 | — |
-| Chacayes El Carrizalejo | lluvia | 3 | 3 | 1 | +49 |
+| Chacayes El Carrizalejo | lluvia | 3 | 4 | 1 | +49 |
 | Chacayes El Carrizalejo | viento | 0 | 0 | 1 | — |
 | Chacayes Piedra Negra | calor | 3 | 1 | 0 | +26 |
 | Chacayes Piedra Negra | lluvia | 3 | 3 | 0 | +194 |
@@ -30,10 +30,10 @@ El viento medido es la velocidad media (el dato cada 5 minutos no trae ráfaga).
 | Cordón del Plata | lluvia | 2 | 3 | 0 | +48 |
 | Cruz Negra | calor | 4 | 0 | 2 | -66 |
 | Cruz Negra | calor_extremo | 1 | 0 | 0 | +27 |
-| Cruz Negra | lluvia | 4 | 2 | 0 | +41 |
+| Cruz Negra | lluvia | 4 | 2 | 1 | +41 |
 | Cruz Negra | viento | 0 | 2 | 0 | — |
 | Dubois | calor | 3 | 0 | 0 | -37 |
-| Dubois | lluvia | 2 | 4 | 0 | +182 |
+| Dubois | lluvia | 2 | 4 | 1 | +182 |
 | Dubois | viento | 0 | 2 | 0 | — |
 | El Cepillo | calor | 3 | 0 | 0 | -26 |
 | El Cepillo | lluvia | 3 | 3 | 0 | +106 |
@@ -63,21 +63,21 @@ Por bloque de horas, el error con signo (+ = la app más caliente que lo medido)
 
 | Estación | 0–5 h | 6–11 h | 12–17 h | 18–23 h | Error sin signo | Horas |
 |---|---|---|---|---|---|---|
-| Agua Amarga | -0.2 | -1.8 | +0.8 | +1.3 | 1.8° | 193 |
-| Casas Viejas | -0.5 | -2.2 | +1.3 | +1.4 | 1.8° | 187 |
-| Chacayes Alpasión | -0.4 | -2.0 | +1.2 | +1.4 | 1.8° | 187 |
-| Chacayes El Carrizalejo | -0.4 | -1.6 | +2.1 | +1.8 | 2.1° | 181 |
-| Chacayes Piedra Negra | +0.0 | -2.1 | +0.6 | +1.1 | 1.6° | 184 |
-| Colonia Las Rosas | -0.3 | -3.6 | +0.8 | +3.0 | 2.7° | 175 |
-| Cordón del Plata | -0.1 | -1.7 | +1.0 | +1.5 | 1.8° | 189 |
-| Cruz Negra | -0.6 | -1.7 | +1.7 | +1.6 | 1.9° | 193 |
-| Dubois | -0.4 | -2.2 | +1.2 | +1.3 | 1.9° | 192 |
-| El Cepillo | -0.6 | -2.6 | +1.4 | +1.5 | 2.0° | 187 |
-| El Peral | -0.3 | -2.2 | +1.4 | +2.7 | 2.1° | 192 |
-| La Consulta | -0.2 | -2.2 | +1.3 | +1.6 | 1.8° | 187 |
-| La Estacada | -1.6 | -3.5 | -0.1 | -0.7 | 2.1° | 191 |
-| Pareditas | -0.7 | -2.3 | +1.3 | +1.3 | 1.7° | 188 |
-| Tunuyán | +1.1 | -2.4 | +0.9 | +2.2 | 2.3° | 194 |
+| Agua Amarga | -0.2 | -1.8 | +0.8 | +1.3 | 1.8° | 211 |
+| Casas Viejas | -0.5 | -2.2 | +1.3 | +1.4 | 1.8° | 205 |
+| Chacayes Alpasión | -0.4 | -1.9 | +1.3 | +1.4 | 1.8° | 205 |
+| Chacayes El Carrizalejo | -0.4 | -1.6 | +2.2 | +2.0 | 2.2° | 199 |
+| Chacayes Piedra Negra | +0.0 | -2.1 | +0.7 | +1.1 | 1.6° | 202 |
+| Colonia Las Rosas | -0.3 | -3.6 | +0.8 | +2.8 | 2.7° | 193 |
+| Cordón del Plata | -0.1 | -1.7 | +1.0 | +1.5 | 1.8° | 207 |
+| Cruz Negra | -0.6 | -1.7 | +1.7 | +1.5 | 1.9° | 211 |
+| Dubois | -0.4 | -2.2 | +1.2 | +1.3 | 1.9° | 210 |
+| El Cepillo | -0.6 | -2.5 | +1.5 | +1.6 | 2.0° | 205 |
+| El Peral | -0.3 | -2.3 | +1.2 | +2.7 | 2.1° | 210 |
+| La Consulta | -0.2 | -2.1 | +1.3 | +1.6 | 1.8° | 205 |
+| La Estacada | -1.6 | -3.5 | -0.1 | -0.7 | 2.1° | 209 |
+| Pareditas | -0.7 | -2.2 | +1.4 | +1.4 | 1.7° | 206 |
+| Tunuyán | +1.1 | -2.4 | +0.8 | +2.1 | 2.2° | 212 |
 
 ## Casos
 
@@ -291,3 +291,6 @@ Por bloque de horas, el error con signo (+ = la app más caliente que lo medido)
 | 2026-12-02 | Colonia Las Rosas | lluvia | 00–10 h | — | — | sin dato |
 | 2026-12-03 | Colonia Las Rosas | helada | — | 19:15–19:51 | — | no avisado |
 | 2026-12-03 | Colonia Las Rosas | riesgo_helada | — | 19:15–19:51 | — | no avisado |
+| 2026-12-04 | Cruz Negra | lluvia | — | 09:45–09:45 | — | no avisado |
+| 2026-12-04 | Dubois | lluvia | — | 10:14–10:14 | — | no avisado |
+| 2026-12-04 | Chacayes El Carrizalejo | lluvia | 17–19 h | — | — | falsa alarma |
