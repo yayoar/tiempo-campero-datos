@@ -1,11 +1,10 @@
-# Duelo en tu casa — actualizado 05/12 23:18
+# Duelo en tu casa — actualizado 06/12 00:14
 
-- **Tiempo Campero**: 24 días medidos; acertó si llovía o no 21 de 24; error medio mínima 1.8°, máxima 1.4°.
+- **Tiempo Campero**: 25 días medidos; acertó si llovía o no 22 de 25; error medio mínima 1.7°, máxima 1.4°.
 - **The Weather Channel**: 5 días medidos; acertó si llovía o no 5 de 5; error medio mínima 4.1°, máxima 2.7°.
 
 | Día | Fuente | ¿Llueve? | mm | Horas de lluvia | Mín | Máx |
 |---|---|---|---|---|---|---|
-| 22/11 | Tiempo Campero | no (llovió: no) | 0.9 (medido 0) | — (medidas —) | 10.5 (9.0) | 28.1 (28.8) |
 | 23/11 | Tiempo Campero | no (llovió: no) | 4.8 (medido 0) | — (medidas —) | 10.6 (6.2) | 28.8 (30.1) |
 | 24/11 | Tiempo Campero | no (llovió: no) | 3.7 (medido 0) | — (medidas —) | 11.4 (10.7) | 25.0 (27.9) |
 | 25/11 | Tiempo Campero | no (llovió: no) | 6.2 (medido 0) | — (medidas —) | 8.6 (5.7) | 29.2 (29.8) |
@@ -19,14 +18,15 @@
 | 03/12 | Tiempo Campero | no (llovió: no) | 0.0 (medido 0) | — (medidas —) | 7.6 (11.2) | 24.0 (23.0) |
 | 03/12 | The Weather Channel | no (llovió: no) | 0.0 (medido 0) | — (medidas —) | 10.6 (11.2) | 23.3 (23.0) |
 | 04/12 | Tiempo Campero | no (llovió: no) | 0.7 (medido 0) | — (medidas —) | 9.7 (8.5) | 26.6 (26.7) |
+| 05/12 | Tiempo Campero | no (llovió: no) | 2.6 (medido 0) | — (medidas —) | 10.8 (11.4) | 30.6 (33.4) |
 
 ## Lo que viene
 
 | Día | Fuente | ¿Llueve? | mm | Horas | Mín | Máx | Tormenta |
 |---|---|---|---|---|---|---|---|
-| 05/12 | Tiempo Campero | Posible lluvia | 2.9 | — | 10.4 | 31.8 |  |
 | 06/12 | Tiempo Campero | no | 0.6 | — | 11.9 | 32.4 |  |
 | 07/12 | Tiempo Campero | Posible lluvia | 5.9 | 20 h, 22-24 h | 13.8 | 32.5 | 1 |
 | 08/12 | Tiempo Campero | Llueve | 14.6 | 0-2 h, 4-6 h, 10-12 h, 16-24 h | 13.9 | 28.1 | 3 |
 | 09/12 | Tiempo Campero | Posible lluvia | 5.0 | — | 11.7 | 29.5 | 1 |
 | 10/12 | Tiempo Campero | Llueve | 16.7 | 0-24 h | 14.3 | 23.5 | 1 |
+| 11/12 | Tiempo Campero | Llueve | 10.3 | 0-24 h | 13.2 | 21.3 | 1 |
