@@ -1,6 +1,6 @@
-# Umbrales por estación — seguimiento (actualizado 2026-12-05 18:21)
+# Umbrales por estación — seguimiento (actualizado 2026-12-06 18:22)
 
-Días nuevos medidos desde el 25/11/2026: 10. Reglas de la app: 2026-11-16 (iguales a las del APK 0.35).
+Días nuevos medidos desde el 25/11/2026: 11. Reglas de la app: 2026-11-16 (iguales a las del APK 0.35).
 Efectividad = aciertos / (aciertos + falsas alarmas + no avisados). Confirmado: 10 casos o más, 5 puntos más de efectividad, no más no avisados y no más de un 5% de falsas alarmas extra (o 1 si son pocas). La app hoy no admite umbrales por estación: lo confirmado queda para un APK nuevo, y se decide con Yayo.
 
 ## Candidatos
@@ -14,7 +14,7 @@ Efectividad = aciertos / (aciertos + falsas alarmas + no avisados). Confirmado: 
 | lluvia | Cordón del Plata | [1.0, 0.8] → [1, 0.6] | 2 | 50% (2/2/0) | 50% (2/2/0) | faltan casos |
 | lluvia | Cruz Negra | [1.0, 0.8] → [0.5, 0.9] | 2 | 50% (2/2/0) | 67% (2/1/0) | faltan casos |
 | lluvia | La Consulta | [1.0, 0.8] → [2, 0.6] | 2 | 67% (2/1/0) | 100% (2/0/0) | faltan casos |
-| lluvia | Pareditas | [1.0, 0.8] → [3, 0.4] | 3 | 67% (2/0/1) | 60% (3/2/0) | faltan casos |
+| lluvia | Pareditas | [1.0, 0.8] → [3, 0.4] | 3 | 67% (2/0/1) | 50% (3/3/0) | faltan casos |
 
 ## Regla actual, estación por estación (días nuevos)
 

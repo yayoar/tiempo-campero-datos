@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-05 18:21",
+ "actualizado": "2026-12-06 18:22",
  "desde": "2026-11-25",
- "dias": 10,
+ "dias": 11,
  "reglas": "2026-11-16 (iguales a las del APK 0.35)",
  "candidatos": [
   {
@@ -314,9 +314,9 @@
    },
    "candidato_nuevos": {
     "aciertos": 3,
-    "falsas": 2,
+    "falsas": 3,
     "no_avisados": 0,
-    "efectividad": 0.6
+    "efectividad": 0.5
    },
    "estado": "faltan casos"
   }
