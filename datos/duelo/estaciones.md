@@ -1,4 +1,4 @@
-# Duelo por estación — Valle de Uco (actualizado 07/12 05:53)
+# Duelo por estación — Valle de Uco (actualizado 07/12 05:58)
 
 Pronóstico de la mañana del día anterior contra lo medido en cada estación de Contingencias, hora por hora.
 Puesto: por error medio de temperatura (menos es mejor). Lluvia y fenómenos: efectividad = aciertos / (aciertos + falsas alarmas + no avisados);
@@ -9,16 +9,16 @@ entre paréntesis, aciertos / falsas alarmas / no avisados.
 | Puesto | Pronóstico | Horas medidas | Error medio de temperatura | Lluvia hora a hora | Fenómenos del día |
 |---|---|---|---|---|---|
 | 1 | The Weather Channel | 718 | 1.9° | 0% (0/40/0) | 5% (1/14/5) |
-| 2 | Reino Unido | 7932 | 2.0° | 15% (167/918/37) | 23% (102/238/99) |
-| 3 | **Tiempo Campero** | 7932 | 2.0° | 23% (156/478/48) | 29% (100/139/101) |
-| 4 | Canadá | 7572 | 2.2° | 11% (161/1283/35) | 11% (39/155/155) |
-| 5 | SMN (4 km) | 9013 | 2.2° | 16% (68/224/136) | 22% (84/155/144) |
-| 6 | MET Norway | 7932 | 2.3° | 18% (124/496/80) | 13% (41/121/160) |
-| 7 | Alemania | 7932 | 2.3° | 16% (138/636/66) | 24% (86/164/115) |
-| 8 | Centro Europeo | 7932 | 2.3° | 14% (148/826/56) | 11% (38/134/163) |
-| 9 | Estados Unidos | 7932 | 2.7° | 7% (160/1951/44) | 15% (60/192/141) |
-| 10 | Francia | 7932 | 2.8° | 18% (147/626/57) | 18% (62/143/139) |
-| 11 | Japón | 7932 | 3.5° | 23% (105/262/99) | 15% (42/84/159) |
+| 2 | Reino Unido | 7934 | 2.0° | 15% (167/918/37) | 23% (102/238/99) |
+| 3 | **Tiempo Campero** | 7934 | 2.0° | 23% (156/478/48) | 29% (100/139/101) |
+| 4 | Canadá | 7574 | 2.2° | 11% (161/1283/35) | 11% (39/155/155) |
+| 5 | SMN (4 km) | 9015 | 2.2° | 16% (68/224/136) | 22% (84/155/144) |
+| 6 | MET Norway | 7934 | 2.3° | 18% (124/496/80) | 13% (41/121/160) |
+| 7 | Alemania | 7934 | 2.3° | 16% (138/636/66) | 24% (86/164/115) |
+| 8 | Centro Europeo | 7934 | 2.3° | 14% (148/826/56) | 11% (38/134/163) |
+| 9 | Estados Unidos | 7934 | 2.7° | 7% (160/1953/44) | 15% (60/192/141) |
+| 10 | Francia | 7934 | 2.8° | 18% (147/626/57) | 18% (62/143/139) |
+| 11 | Japón | 7934 | 3.5° | 23% (105/262/99) | 15% (42/84/159) |
 
 ## El Peral
 
@@ -89,16 +89,16 @@ entre paréntesis, aciertos / falsas alarmas / no avisados.
 | Puesto | Pronóstico | Horas medidas | Error medio de temperatura | Lluvia hora a hora | Fenómenos del día |
 |---|---|---|---|---|---|
 | 1 | The Weather Channel | 48 | 2.0° | 0% (0/1/0) | 0% (0/1/0) |
-| 2 | SMN (4 km) | 605 | 2.3° | 12% (3/15/7) | 14% (3/10/9) |
-| 3 | **Tiempo Campero** | 533 | 2.4° | 22% (9/31/1) | 30% (6/11/3) |
-| 4 | Canadá | 509 | 2.6° | 10% (10/91/0) | 5% (1/12/8) |
-| 5 | Reino Unido | 533 | 2.6° | 13% (9/61/1) | 19% (5/18/4) |
-| 6 | Centro Europeo | 533 | 2.7° | 15% (9/49/1) | 5% (1/11/8) |
-| 7 | MET Norway | 533 | 2.8° | 12% (6/38/4) | 5% (1/11/8) |
-| 8 | Alemania | 533 | 2.8° | 15% (8/43/2) | 25% (6/15/3) |
-| 9 | Estados Unidos | 533 | 3.4° | 6% (8/114/2) | 4% (1/17/8) |
-| 10 | Francia | 533 | 3.5° | 17% (8/36/2) | 10% (2/11/7) |
-| 11 | Japón | 533 | 4.4° | 27% (8/20/2) | 6% (1/8/8) |
+| 2 | SMN (4 km) | 606 | 2.3° | 12% (3/15/7) | 14% (3/10/9) |
+| 3 | **Tiempo Campero** | 534 | 2.4° | 22% (9/31/1) | 30% (6/11/3) |
+| 4 | Canadá | 510 | 2.6° | 10% (10/91/0) | 5% (1/12/8) |
+| 5 | Reino Unido | 534 | 2.6° | 13% (9/61/1) | 19% (5/18/4) |
+| 6 | Centro Europeo | 534 | 2.7° | 15% (9/49/1) | 5% (1/11/8) |
+| 7 | MET Norway | 534 | 2.8° | 12% (6/38/4) | 5% (1/11/8) |
+| 8 | Alemania | 534 | 2.8° | 15% (8/43/2) | 25% (6/15/3) |
+| 9 | Estados Unidos | 534 | 3.4° | 6% (8/115/2) | 4% (1/17/8) |
+| 10 | Francia | 534 | 3.5° | 17% (8/36/2) | 10% (2/11/7) |
+| 11 | Japón | 534 | 4.4° | 27% (8/20/2) | 6% (1/8/8) |
 
 ## Agua Amarga
 
@@ -121,16 +121,16 @@ entre paréntesis, aciertos / falsas alarmas / no avisados.
 | Puesto | Pronóstico | Horas medidas | Error medio de temperatura | Lluvia hora a hora | Fenómenos del día |
 |---|---|---|---|---|---|
 | 1 | The Weather Channel | 47 | 2.0° | 0% (0/1/0) | — |
-| 2 | SMN (4 km) | 567 | 2.4° | 0% (0/11/0) | 11% (2/9/8) |
-| 3 | **Tiempo Campero** | 495 | 2.6° | 0% (0/23/0) | 24% (4/10/3) |
-| 4 | Centro Europeo | 495 | 2.6° | 0% (0/43/0) | 0% (0/9/7) |
-| 5 | MET Norway | 495 | 2.7° | 0% (0/22/0) | 0% (0/7/7) |
-| 6 | Alemania | 495 | 2.7° | 0% (0/40/0) | 18% (4/15/3) |
-| 7 | Reino Unido | 495 | 2.8° | 0% (0/64/0) | 20% (5/18/2) |
-| 8 | Canadá | 471 | 3.0° | 0% (0/89/0) | 0% (0/14/7) |
-| 9 | Estados Unidos | 495 | 3.1° | 0% (0/102/0) | 4% (1/16/6) |
-| 10 | Francia | 495 | 3.5° | 0% (0/29/0) | 6% (1/10/6) |
-| 11 | Japón | 495 | 4.3° | 0% (0/18/0) | 0% (0/7/7) |
+| 2 | SMN (4 km) | 568 | 2.4° | 0% (0/11/0) | 11% (2/9/8) |
+| 3 | **Tiempo Campero** | 496 | 2.6° | 0% (0/23/0) | 24% (4/10/3) |
+| 4 | Centro Europeo | 496 | 2.6° | 0% (0/43/0) | 0% (0/9/7) |
+| 5 | MET Norway | 496 | 2.7° | 0% (0/22/0) | 0% (0/7/7) |
+| 6 | Alemania | 496 | 2.7° | 0% (0/40/0) | 18% (4/15/3) |
+| 7 | Reino Unido | 496 | 2.8° | 0% (0/64/0) | 20% (5/18/2) |
+| 8 | Canadá | 472 | 3.0° | 0% (0/89/0) | 0% (0/14/7) |
+| 9 | Estados Unidos | 496 | 3.1° | 0% (0/103/0) | 4% (1/16/6) |
+| 10 | Francia | 496 | 3.5° | 0% (0/29/0) | 6% (1/10/6) |
+| 11 | Japón | 496 | 4.3° | 0% (0/18/0) | 0% (0/7/7) |
 
 ## La Estacada
 
