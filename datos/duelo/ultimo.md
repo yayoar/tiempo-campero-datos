@@ -1,11 +1,10 @@
-# Duelo en tu casa — actualizado 07/12 23:20
+# Duelo en tu casa — actualizado 08/12 00:17
 
-- **Tiempo Campero**: 26 días medidos; acertó si llovía o no 23 de 26; error medio mínima 1.7°, máxima 1.4°.
+- **Tiempo Campero**: 27 días medidos; acertó si llovía o no 24 de 27; error medio mínima 1.7°, máxima 1.4°.
 - **The Weather Channel**: 5 días medidos; acertó si llovía o no 5 de 5; error medio mínima 4.1°, máxima 2.7°.
 
 | Día | Fuente | ¿Llueve? | mm | Horas de lluvia | Mín | Máx |
 |---|---|---|---|---|---|---|
-| 24/11 | Tiempo Campero | no (llovió: no) | 3.7 (medido 0) | — (medidas —) | 11.4 (10.7) | 25.0 (27.9) |
 | 25/11 | Tiempo Campero | no (llovió: no) | 6.2 (medido 0) | — (medidas —) | 8.6 (5.7) | 29.2 (29.8) |
 | 26/11 | Tiempo Campero | no (llovió: no) | 4.4 (medido 0) | 0-2 h (medidas —) | 12.2 (11.1) | 28.6 (30.3) |
 | 27/11 | Tiempo Campero | no (llovió: no) | 0.2 (medido 0) | — (medidas —) | 10.2 (9.4) | 34.4 (35.6) |
@@ -19,14 +18,15 @@
 | 04/12 | Tiempo Campero | no (llovió: no) | 0.7 (medido 0) | — (medidas —) | 9.7 (8.5) | 26.6 (26.7) |
 | 05/12 | Tiempo Campero | no (llovió: no) | 2.6 (medido 0) | — (medidas —) | 10.8 (11.4) | 30.6 (33.4) |
 | 06/12 | Tiempo Campero | no (llovió: no) | 0.8 (medido 0) | — (medidas —) | 12.2 (11.5) | 32.7 (32.0) |
+| 07/12 | Tiempo Campero | no (llovió: no) | 9.2 (medido 0.2) | 20-24 h (medidas 23 h) | 13.9 (13.1) | 32.9 (34.7) |
 
 ## Lo que viene
 
 | Día | Fuente | ¿Llueve? | mm | Horas | Mín | Máx | Tormenta |
 |---|---|---|---|---|---|---|---|
-| 07/12 | Tiempo Campero | Llueve | 12.5 | 17-20 h, 21-24 h | 13.8 | 31.6 | 2 |
 | 08/12 | Tiempo Campero | Llueve | 11.5 | 0-3 h, 16-24 h | 13.7 | 27.7 | 2 |
 | 09/12 | Tiempo Campero | Posible lluvia | 5.9 | — | 11.8 | 29.2 | 2 |
 | 10/12 | Tiempo Campero | Llueve | 14.6 | 4-24 h | 14.1 | 22.6 | 2 |
 | 11/12 | Tiempo Campero | Llueve | 20.3 | 0-16 h, 17-24 h | 13.2 | 22.3 | 3 |
 | 12/12 | Tiempo Campero | Llueve | 13.1 | 0-24 h | 11.9 | 22.6 | 1 |
+| 13/12 | Tiempo Campero | Llueve | 12.1 | 0-19 h | 10.3 | 22.4 | 1 |
