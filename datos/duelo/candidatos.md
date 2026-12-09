@@ -1,4 +1,4 @@
-# Umbrales por estación — seguimiento (actualizado 2026-12-08 00:03)
+# Umbrales por estación — seguimiento (actualizado 2026-12-08 21:11)
 
 Días nuevos medidos desde el 25/11/2026: 13. Reglas de la app: 2026-11-16 (iguales a las del APK 0.35).
 Efectividad = aciertos / (aciertos + falsas alarmas + no avisados). Confirmado: 10 casos o más, 5 puntos más de efectividad, no más no avisados y no más de un 5% de falsas alarmas extra (o 1 si son pocas). La app hoy no admite umbrales por estación: lo confirmado queda para un APK nuevo, y se decide con Yayo.
@@ -20,7 +20,7 @@ Efectividad = aciertos / (aciertos + falsas alarmas + no avisados). Confirmado: 
 
 | Estación | Helada | Lluvia | Calor | Viento fuerte |
 |---|---|---|---|---|
-| Agua Amarga | — | 40% (2/3/0) | — | 0% (0/2/0) |
+| Agua Amarga | — | 60% (3/2/0) | — | 0% (0/2/0) |
 | Casas Viejas | — | 75% (3/1/0) | — | 40% (2/3/0) |
 | Chacayes Alpasión | — | 50% (3/1/2) | — | 0% (0/0/1) |
 | Chacayes El Carrizalejo | — | 75% (3/0/1) | — | 0% (0/0/1) |

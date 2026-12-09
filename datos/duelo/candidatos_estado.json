@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08 00:03",
+ "actualizado": "2026-12-08 21:11",
  "desde": "2026-11-25",
  "dias": 13,
  "reglas": "2026-11-16 (iguales a las del APK 0.35)",
@@ -330,10 +330,10 @@
     "efectividad": null
    },
    "lluvia": {
-    "aciertos": 2,
-    "falsas": 3,
+    "aciertos": 3,
+    "falsas": 2,
     "no_avisados": 0,
-    "efectividad": 0.4
+    "efectividad": 0.6
    },
    "calor": {
     "aciertos": 0,

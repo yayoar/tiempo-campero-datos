@@ -1,4 +1,4 @@
-# Horarios de los avisos contra el dato cada 5 minutos (actualizado 2026-12-08 00:03)
+# Horarios de los avisos contra el dato cada 5 minutos (actualizado 2026-12-08 21:11)
 
 Desde el 23/11/2026. Reglas de la app: 2026-11-16 (iguales a las del APK 0.35). Desfase: minutos entre el comienzo de la franja que mostraría la app y el momento en que la estación lo midió por primera vez (positivo = llegó después de lo avisado).
 El viento medido es la velocidad media (el dato cada 5 minutos no trae ráfaga).
@@ -54,7 +54,7 @@ El viento medido es la velocidad media (el dato cada 5 minutos no trae ráfaga).
 | Pareditas | viento | 0 | 1 | 3 | — |
 | Tunuyán | calor | 7 | 0 | 1 | -64 |
 | Tunuyán | calor_extremo | 1 | 0 | 1 | -44 |
-| Tunuyán | lluvia | 1 | 4 | 0 | +502 |
+| Tunuyán | lluvia | 2 | 3 | 0 | +360 |
 | Tunuyán | viento | 0 | 2 | 0 | — |
 
 ## Temperatura hora por hora: error medio (pronóstico − medido, °C)
@@ -73,11 +73,11 @@ Por bloque de horas, el error con signo (+ = la app más caliente que lo medido)
 | Cruz Negra | -0.7 | -2.0 | +1.3 | +1.2 | 1.9° | 275 |
 | Dubois | -0.7 | -2.4 | +1.0 | +1.1 | 1.9° | 274 |
 | El Cepillo | -0.8 | -2.6 | +1.4 | +1.3 | 2.0° | 269 |
-| El Peral | -0.4 | -2.5 | +0.9 | +2.3 | 2.0° | 273 |
+| El Peral | -0.4 | -2.5 | +0.9 | +2.2 | 2.0° | 274 |
 | La Consulta | -0.5 | -2.2 | +1.2 | +1.5 | 1.9° | 269 |
-| La Estacada | -1.9 | -3.8 | -0.3 | -0.9 | 2.3° | 272 |
+| La Estacada | -1.9 | -3.8 | -0.3 | -0.9 | 2.3° | 273 |
 | Pareditas | -0.8 | -2.4 | +1.4 | +1.3 | 1.8° | 270 |
-| Tunuyán | +0.6 | -2.6 | +0.5 | +1.8 | 2.3° | 275 |
+| Tunuyán | +0.6 | -2.6 | +0.5 | +1.8 | 2.2° | 276 |
 
 ## Casos
 
@@ -324,14 +324,14 @@ Por bloque de horas, el error con signo (+ = la app más caliente que lo medido)
 | 2026-12-07 | Pareditas | viento | — | 20:24–20:24 | — | no avisado |
 | 2026-12-07 | Pareditas | calor | 15–19 h | — | — | sin dato |
 | 2026-12-07 | Chacayes El Carrizalejo | lluvia | 16–18 h | — | — | sin dato |
-| 2026-12-07 | El Cepillo | lluvia | 18–24 h | 21:09–21:18 | 189 | acierto |
+| 2026-12-07 | El Cepillo | lluvia | 18–24 h | 21:09–23:56 | 189 | acierto |
 | 2026-12-07 | El Cepillo | calor | 15–19 h | — | — | sin dato |
 | 2026-12-07 | Chacayes Piedra Negra | lluvia | 17–24 h | 20:29–20:29 | 209 | acierto |
 | 2026-12-07 | Chacayes Piedra Negra | calor | 15–18 h | — | — | sin dato |
 | 2026-12-07 | Chacayes Alpasión | lluvia | 16–24 h | 20:29–20:29 | 269 | acierto |
 | 2026-12-07 | Colonia Las Rosas | lluvia | 19–24 h | 20:19–20:19 | 79 | acierto |
 | 2026-12-07 | Colonia Las Rosas | calor | 15–19 h | 14:32–15:46 | -28 | acierto |
-| 2026-12-07 | Agua Amarga | lluvia | 19–24 h | 23:08–23:17 | 248 | acierto |
+| 2026-12-07 | Agua Amarga | lluvia | 19–24 h | 23:08–23:43 | 248 | acierto |
 | 2026-12-07 | Agua Amarga | calor | 16–18 h | — | — | sin dato |
 | 2026-12-07 | El Peral | lluvia | 19–24 h | — | — | falsa alarma |
 | 2026-12-07 | El Peral | calor | — | 15:47–15:47 | — | no avisado |
@@ -341,9 +341,9 @@ Por bloque de horas, el error con signo (+ = la app más caliente que lo medido)
 | 2026-12-07 | Cordón del Plata | calor | 15–19 h | 13:42–15:35 | -78 | acierto |
 | 2026-12-07 | La Consulta | lluvia | 18–24 h | 20:22–22:24 | 142 | acierto |
 | 2026-12-07 | La Consulta | calor | 14–20 h | 13:59–15:50 | -1 | acierto |
-| 2026-12-07 | Tunuyán | lluvia | 20–24 h | — | — | falsa alarma |
+| 2026-12-07 | Tunuyán | lluvia | 20–24 h | 23:39–23:39 | 219 | acierto |
 | 2026-12-07 | Tunuyán | calor | 14–21 h | 12:56–15:43 | -64 | acierto |
-| 2026-12-07 | La Estacada | lluvia | 20–24 h | 20:24–20:24 | 24 | acierto |
+| 2026-12-07 | La Estacada | lluvia | 20–24 h | 20:24–23:57 | 24 | acierto |
 | 2026-12-07 | La Estacada | calor | 14–21 h | 12:36–15:45 | -84 | acierto |
 | 2026-12-07 | Cruz Negra | lluvia | 20–24 h | — | — | falsa alarma |
 | 2026-12-07 | Cruz Negra | calor | 14–21 h | 11:40–15:44 | -140 | acierto |
