@@ -1,4 +1,4 @@
-# Duelo en tu casa — actualizado 09/12 13:07
+# Duelo en tu casa — actualizado 09/12 18:57
 
 - **Tiempo Campero**: 28 días medidos; acertó si llovía o no 25 de 28; error medio mínima 1.7°, máxima 1.4°.
 - **The Weather Channel**: 5 días medidos; acertó si llovía o no 5 de 5; error medio mínima 4.1°, máxima 2.7°.
@@ -24,9 +24,9 @@
 
 | Día | Fuente | ¿Llueve? | mm | Horas | Mín | Máx | Tormenta |
 |---|---|---|---|---|---|---|---|
-| 09/12 | Tiempo Campero | Llueve | 2.9 | 0-3 h | 11.7 | 28.6 | 1 |
-| 10/12 | Tiempo Campero | Llueve | 20.5 | 5 h, 7-11 h, 12-24 h | 14.1 | 23.3 | 1 |
-| 11/12 | Tiempo Campero | Llueve | 9.6 | 0-11 h, 12-24 h | 13.1 | 23.0 | 1 |
-| 12/12 | Tiempo Campero | Llueve | 3.6 | 0-3 h, 23 h | 12.0 | 26.2 | 1 |
-| 13/12 | Tiempo Campero | Llueve | 5.3 | 0-3 h, 4-7 h, 15-24 h | 11.4 | 25.1 | 1 |
-| 14/12 | Tiempo Campero | no | 1.4 | — | 8.7 | 24.6 |  |
+| 09/12 | Tiempo Campero | Llueve | 3.1 | 0-3 h | 11.4 | 28.8 | 1 |
+| 10/12 | Tiempo Campero | Llueve | 14.0 | 8-10 h, 12-19 h, 20-24 h | 13.7 | 23.0 |  |
+| 11/12 | Tiempo Campero | Llueve | 7.7 | 0-7 h, 8-11 h, 18-24 h | 12.6 | 22.7 | 1 |
+| 12/12 | Tiempo Campero | Posible lluvia | 2.6 | 0 h, 23 h | 11.9 | 27.8 | 1 |
+| 13/12 | Tiempo Campero | Llueve | 7.8 | 0-3 h, 4-9 h, 13-24 h | 12.2 | 23.7 | 1 |
+| 14/12 | Tiempo Campero | no | 1.4 | — | 8.4 | 25.0 |  |
