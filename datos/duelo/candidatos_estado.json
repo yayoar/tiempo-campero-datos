@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-08 21:11",
+ "actualizado": "2026-12-10 01:19",
  "desde": "2026-11-25",
- "dias": 13,
+ "dias": 15,
  "reglas": "2026-11-16 (iguales a las del APK 0.35)",
  "candidatos": [
   {
@@ -100,18 +100,18 @@
      "efectividad": 0.676
     }
    },
-   "casos_nuevos": 5,
+   "casos_nuevos": 6,
    "actual_nuevos": {
-    "aciertos": 3,
-    "falsas": 1,
+    "aciertos": 4,
+    "falsas": 2,
     "no_avisados": 2,
     "efectividad": 0.5
    },
    "candidato_nuevos": {
-    "aciertos": 4,
-    "falsas": 1,
+    "aciertos": 5,
+    "falsas": 2,
     "no_avisados": 1,
-    "efectividad": 0.667
+    "efectividad": 0.625
    },
    "estado": "faltan casos"
   },
@@ -141,18 +141,18 @@
      "efectividad": 0.641
     }
    },
-   "casos_nuevos": 4,
+   "casos_nuevos": 6,
    "actual_nuevos": {
-    "aciertos": 4,
+    "aciertos": 5,
     "falsas": 1,
-    "no_avisados": 0,
-    "efectividad": 0.8
+    "no_avisados": 1,
+    "efectividad": 0.714
    },
    "candidato_nuevos": {
-    "aciertos": 4,
+    "aciertos": 5,
     "falsas": 1,
-    "no_avisados": 0,
-    "efectividad": 0.8
+    "no_avisados": 1,
+    "efectividad": 0.714
    },
    "estado": "faltan casos"
   },
@@ -182,18 +182,18 @@
      "efectividad": 0.667
     }
    },
-   "casos_nuevos": 2,
+   "casos_nuevos": 3,
    "actual_nuevos": {
-    "aciertos": 2,
+    "aciertos": 3,
     "falsas": 3,
     "no_avisados": 0,
-    "efectividad": 0.4
+    "efectividad": 0.5
    },
    "candidato_nuevos": {
-    "aciertos": 2,
+    "aciertos": 3,
     "falsas": 3,
     "no_avisados": 0,
-    "efectividad": 0.4
+    "efectividad": 0.5
    },
    "estado": "faltan casos"
   },
@@ -223,18 +223,18 @@
      "efectividad": 0.586
     }
    },
-   "casos_nuevos": 2,
+   "casos_nuevos": 3,
    "actual_nuevos": {
-    "aciertos": 2,
+    "aciertos": 3,
     "falsas": 3,
     "no_avisados": 0,
-    "efectividad": 0.4
+    "efectividad": 0.5
    },
    "candidato_nuevos": {
-    "aciertos": 2,
+    "aciertos": 3,
     "falsas": 1,
     "no_avisados": 0,
-    "efectividad": 0.667
+    "efectividad": 0.75
    },
    "estado": "faltan casos"
   },
@@ -264,18 +264,18 @@
      "efectividad": 0.6
     }
    },
-   "casos_nuevos": 3,
+   "casos_nuevos": 5,
    "actual_nuevos": {
-    "aciertos": 3,
+    "aciertos": 4,
     "falsas": 1,
-    "no_avisados": 0,
-    "efectividad": 0.75
+    "no_avisados": 1,
+    "efectividad": 0.667
    },
    "candidato_nuevos": {
-    "aciertos": 3,
+    "aciertos": 4,
     "falsas": 0,
-    "no_avisados": 0,
-    "efectividad": 1.0
+    "no_avisados": 1,
+    "efectividad": 0.8
    },
    "estado": "faltan casos"
   },
@@ -305,18 +305,18 @@
      "efectividad": 0.686
     }
    },
-   "casos_nuevos": 4,
+   "casos_nuevos": 5,
    "actual_nuevos": {
-    "aciertos": 3,
+    "aciertos": 4,
     "falsas": 0,
     "no_avisados": 1,
-    "efectividad": 0.75
+    "efectividad": 0.8
    },
    "candidato_nuevos": {
-    "aciertos": 4,
+    "aciertos": 5,
     "falsas": 3,
     "no_avisados": 0,
-    "efectividad": 0.571
+    "efectividad": 0.625
    },
    "estado": "faltan casos"
   }
@@ -330,10 +330,10 @@
     "efectividad": null
    },
    "lluvia": {
-    "aciertos": 3,
+    "aciertos": 4,
     "falsas": 2,
-    "no_avisados": 0,
-    "efectividad": 0.6
+    "no_avisados": 1,
+    "efectividad": 0.571
    },
    "calor": {
     "aciertos": 0,
@@ -356,10 +356,10 @@
     "efectividad": null
    },
    "lluvia": {
-    "aciertos": 3,
-    "falsas": 1,
+    "aciertos": 4,
+    "falsas": 2,
     "no_avisados": 0,
-    "efectividad": 0.75
+    "efectividad": 0.667
    },
    "calor": {
     "aciertos": 0,
@@ -370,8 +370,8 @@
    "viento": {
     "aciertos": 2,
     "falsas": 3,
-    "no_avisados": 0,
-    "efectividad": 0.4
+    "no_avisados": 1,
+    "efectividad": 0.333
    }
   },
   "Chacayes Alpasión": {
@@ -382,8 +382,8 @@
     "efectividad": null
    },
    "lluvia": {
-    "aciertos": 3,
-    "falsas": 1,
+    "aciertos": 4,
+    "falsas": 2,
     "no_avisados": 2,
     "efectividad": 0.5
    },
@@ -408,10 +408,10 @@
     "efectividad": null
    },
    "lluvia": {
-    "aciertos": 3,
-    "falsas": 0,
+    "aciertos": 4,
+    "falsas": 1,
     "no_avisados": 1,
-    "efectividad": 0.75
+    "efectividad": 0.667
    },
    "calor": {
     "aciertos": 0,
@@ -434,10 +434,10 @@
     "efectividad": null
    },
    "lluvia": {
-    "aciertos": 4,
+    "aciertos": 5,
     "falsas": 1,
-    "no_avisados": 0,
-    "efectividad": 0.8
+    "no_avisados": 1,
+    "efectividad": 0.714
    },
    "calor": {
     "aciertos": 0,
@@ -460,10 +460,10 @@
     "efectividad": null
    },
    "lluvia": {
-    "aciertos": 0,
+    "aciertos": 1,
     "falsas": 4,
-    "no_avisados": 0,
-    "efectividad": 0.0
+    "no_avisados": 1,
+    "efectividad": 0.167
    },
    "calor": {
     "aciertos": 1,
@@ -486,10 +486,10 @@
     "efectividad": null
    },
    "lluvia": {
-    "aciertos": 2,
+    "aciertos": 3,
     "falsas": 3,
     "no_avisados": 0,
-    "efectividad": 0.4
+    "efectividad": 0.5
    },
    "calor": {
     "aciertos": 0,
@@ -512,10 +512,10 @@
     "efectividad": null
    },
    "lluvia": {
-    "aciertos": 2,
+    "aciertos": 3,
     "falsas": 3,
     "no_avisados": 0,
-    "efectividad": 0.4
+    "efectividad": 0.5
    },
    "calor": {
     "aciertos": 1,
@@ -538,10 +538,10 @@
     "efectividad": null
    },
    "lluvia": {
-    "aciertos": 2,
+    "aciertos": 3,
     "falsas": 3,
-    "no_avisados": 0,
-    "efectividad": 0.4
+    "no_avisados": 1,
+    "efectividad": 0.429
    },
    "calor": {
     "aciertos": 0,
@@ -564,10 +564,10 @@
     "efectividad": null
    },
    "lluvia": {
-    "aciertos": 4,
-    "falsas": 0,
+    "aciertos": 5,
+    "falsas": 1,
     "no_avisados": 0,
-    "efectividad": 1.0
+    "efectividad": 0.833
    },
    "calor": {
     "aciertos": 0,
@@ -590,10 +590,10 @@
     "efectividad": null
    },
    "lluvia": {
-    "aciertos": 1,
+    "aciertos": 2,
     "falsas": 3,
     "no_avisados": 0,
-    "efectividad": 0.25
+    "efectividad": 0.4
    },
    "calor": {
     "aciertos": 0,
@@ -616,10 +616,10 @@
     "efectividad": null
    },
    "lluvia": {
-    "aciertos": 3,
+    "aciertos": 4,
     "falsas": 1,
-    "no_avisados": 0,
-    "efectividad": 0.75
+    "no_avisados": 1,
+    "efectividad": 0.667
    },
    "calor": {
     "aciertos": 0,
@@ -642,10 +642,10 @@
     "efectividad": null
    },
    "lluvia": {
-    "aciertos": 2,
+    "aciertos": 3,
     "falsas": 3,
     "no_avisados": 0,
-    "efectividad": 0.4
+    "efectividad": 0.5
    },
    "calor": {
     "aciertos": 0,
@@ -668,10 +668,10 @@
     "efectividad": null
    },
    "lluvia": {
-    "aciertos": 3,
+    "aciertos": 4,
     "falsas": 0,
     "no_avisados": 1,
-    "efectividad": 0.75
+    "efectividad": 0.8
    },
    "calor": {
     "aciertos": 0,
@@ -694,10 +694,10 @@
     "efectividad": null
    },
    "lluvia": {
-    "aciertos": 1,
+    "aciertos": 2,
     "falsas": 4,
     "no_avisados": 0,
-    "efectividad": 0.2
+    "efectividad": 0.333
    },
    "calor": {
     "aciertos": 1,
