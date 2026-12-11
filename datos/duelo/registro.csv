@@ -34,3 +34,4 @@ dia,fuente,dijo_llueve,llovio,acierto_lluvia,mm_pron,mm_medido,horas_pron,horas_
 2026-12-08,Tiempo Campero,True,True,True,17.7,2.8,"0-2 h, 17-23 h","14-16 h, 21 h, 23 h",1,13.9,12.7,27.8,28.9,1.2,-1.1,2026-11-16 (iguales a las del APK 0.35)
 2026-12-09,Tiempo Campero,False,False,True,2.6,0.8,—,0-2 h,0,11.5,13.0,29.1,30.3,-1.5,-1.2,2026-11-16 (iguales a las del APK 0.35)
 2026-12-09,The Weather Channel,True,False,False,4.3,0.8,"0-3 h, 21-24 h",0-2 h,2,14.4,13.0,26.1,30.3,1.4,-4.2,
+2026-12-10,Tiempo Campero,True,False,False,20.5,0.8,"5 h, 7-11 h, 12-24 h","5 h, 7 h",2,14.1,12.6,23.3,24.0,1.5,-0.7,2026-11-16 (iguales a las del APK 0.35)
