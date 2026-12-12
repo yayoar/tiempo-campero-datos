@@ -44780,3 +44780,1027 @@ dia,depto,fuente,fenomeno,aviso,paso
 2026-12-10,General Alvear,SMN (WRF),nieve,0,0
 2026-12-10,Malargüe,SMN (WRF),tormenta,0,0
 2026-12-10,Malargüe,SMN (WRF),granizo,0,0
+2026-12-11,Capital,Open-Meteo gem,tormenta,0,1
+2026-12-11,Capital,Open-Meteo gem,granizo,0,0
+2026-12-11,Godoy Cruz,Open-Meteo gem,tormenta,0,1
+2026-12-11,Godoy Cruz,Open-Meteo gem,granizo,0,0
+2026-12-11,Guaymallén,Open-Meteo gem,tormenta,0,1
+2026-12-11,Guaymallén,Open-Meteo gem,granizo,0,0
+2026-12-11,Las Heras,Open-Meteo gem,tormenta,0,1
+2026-12-11,Las Heras,Open-Meteo gem,granizo,0,0
+2026-12-11,Luján de Cuyo,Open-Meteo gem,tormenta,0,1
+2026-12-11,Luján de Cuyo,Open-Meteo gem,granizo,0,0
+2026-12-11,Maipú,Open-Meteo gem,helada,0,0
+2026-12-11,Maipú,Open-Meteo gem,calor,0,0
+2026-12-11,Maipú,Open-Meteo gem,lluvia,1,0
+2026-12-11,Maipú,Open-Meteo gem,lluvia_intensa,0,0
+2026-12-11,Maipú,Open-Meteo gem,tormenta,0,1
+2026-12-11,Maipú,Open-Meteo gem,granizo,0,0
+2026-12-11,Maipú,Open-Meteo gem,zonda,0,0
+2026-12-11,Maipú,Open-Meteo gem,viento_fuerte,0,0
+2026-12-11,Maipú,Open-Meteo gem,nieve,0,0
+2026-12-11,Lavalle,Open-Meteo gem,tormenta,0,0
+2026-12-11,Lavalle,Open-Meteo gem,granizo,0,0
+2026-12-11,San Martín,Open-Meteo gem,tormenta,0,0
+2026-12-11,San Martín,Open-Meteo gem,granizo,0,0
+2026-12-11,Junín,Open-Meteo gem,tormenta,0,0
+2026-12-11,Junín,Open-Meteo gem,granizo,0,0
+2026-12-11,Rivadavia,Open-Meteo gem,tormenta,0,1
+2026-12-11,Rivadavia,Open-Meteo gem,granizo,0,0
+2026-12-11,Santa Rosa,Open-Meteo gem,tormenta,0,0
+2026-12-11,Santa Rosa,Open-Meteo gem,granizo,0,0
+2026-12-11,La Paz,Open-Meteo gem,tormenta,0,1
+2026-12-11,La Paz,Open-Meteo gem,granizo,0,0
+2026-12-11,Tupungato,Open-Meteo gem,helada,0,0
+2026-12-11,Tupungato,Open-Meteo gem,calor,0,0
+2026-12-11,Tupungato,Open-Meteo gem,lluvia,1,1
+2026-12-11,Tupungato,Open-Meteo gem,lluvia_intensa,0,0
+2026-12-11,Tupungato,Open-Meteo gem,tormenta,0,0
+2026-12-11,Tupungato,Open-Meteo gem,granizo,0,0
+2026-12-11,Tupungato,Open-Meteo gem,zonda,0,0
+2026-12-11,Tupungato,Open-Meteo gem,viento_fuerte,0,0
+2026-12-11,Tupungato,Open-Meteo gem,nieve,0,0
+2026-12-11,Tunuyán,Open-Meteo gem,helada,0,0
+2026-12-11,Tunuyán,Open-Meteo gem,calor,0,0
+2026-12-11,Tunuyán,Open-Meteo gem,lluvia,1,0
+2026-12-11,Tunuyán,Open-Meteo gem,lluvia_intensa,0,0
+2026-12-11,Tunuyán,Open-Meteo gem,tormenta,0,0
+2026-12-11,Tunuyán,Open-Meteo gem,granizo,0,0
+2026-12-11,Tunuyán,Open-Meteo gem,zonda,0,0
+2026-12-11,Tunuyán,Open-Meteo gem,viento_fuerte,0,0
+2026-12-11,Tunuyán,Open-Meteo gem,nieve,0,0
+2026-12-11,San Carlos,Open-Meteo gem,helada,0,0
+2026-12-11,San Carlos,Open-Meteo gem,calor,0,0
+2026-12-11,San Carlos,Open-Meteo gem,lluvia,1,0
+2026-12-11,San Carlos,Open-Meteo gem,lluvia_intensa,0,0
+2026-12-11,San Carlos,Open-Meteo gem,tormenta,0,0
+2026-12-11,San Carlos,Open-Meteo gem,granizo,0,0
+2026-12-11,San Carlos,Open-Meteo gem,zonda,0,0
+2026-12-11,San Carlos,Open-Meteo gem,viento_fuerte,0,0
+2026-12-11,San Carlos,Open-Meteo gem,nieve,0,0
+2026-12-11,San Rafael,Open-Meteo gem,tormenta,0,0
+2026-12-11,San Rafael,Open-Meteo gem,granizo,0,0
+2026-12-11,General Alvear,Open-Meteo gem,tormenta,0,1
+2026-12-11,General Alvear,Open-Meteo gem,granizo,0,0
+2026-12-11,Malargüe,Open-Meteo gem,tormenta,0,0
+2026-12-11,Malargüe,Open-Meteo gem,granizo,0,0
+2026-12-11,Capital,Open-Meteo icon,tormenta,0,1
+2026-12-11,Capital,Open-Meteo icon,granizo,0,0
+2026-12-11,Godoy Cruz,Open-Meteo icon,tormenta,1,1
+2026-12-11,Godoy Cruz,Open-Meteo icon,granizo,0,0
+2026-12-11,Guaymallén,Open-Meteo icon,tormenta,0,1
+2026-12-11,Guaymallén,Open-Meteo icon,granizo,0,0
+2026-12-11,Las Heras,Open-Meteo icon,tormenta,1,1
+2026-12-11,Las Heras,Open-Meteo icon,granizo,0,0
+2026-12-11,Luján de Cuyo,Open-Meteo icon,tormenta,1,1
+2026-12-11,Luján de Cuyo,Open-Meteo icon,granizo,0,0
+2026-12-11,Maipú,Open-Meteo icon,helada,0,0
+2026-12-11,Maipú,Open-Meteo icon,calor,0,0
+2026-12-11,Maipú,Open-Meteo icon,lluvia,1,0
+2026-12-11,Maipú,Open-Meteo icon,lluvia_intensa,0,0
+2026-12-11,Maipú,Open-Meteo icon,tormenta,0,1
+2026-12-11,Maipú,Open-Meteo icon,granizo,0,0
+2026-12-11,Maipú,Open-Meteo icon,zonda,0,0
+2026-12-11,Maipú,Open-Meteo icon,viento_fuerte,0,0
+2026-12-11,Maipú,Open-Meteo icon,nieve,0,0
+2026-12-11,Lavalle,Open-Meteo icon,tormenta,0,0
+2026-12-11,Lavalle,Open-Meteo icon,granizo,0,0
+2026-12-11,San Martín,Open-Meteo icon,tormenta,1,0
+2026-12-11,San Martín,Open-Meteo icon,granizo,0,0
+2026-12-11,Junín,Open-Meteo icon,tormenta,1,0
+2026-12-11,Junín,Open-Meteo icon,granizo,0,0
+2026-12-11,Rivadavia,Open-Meteo icon,tormenta,0,1
+2026-12-11,Rivadavia,Open-Meteo icon,granizo,0,0
+2026-12-11,Santa Rosa,Open-Meteo icon,tormenta,0,0
+2026-12-11,Santa Rosa,Open-Meteo icon,granizo,0,0
+2026-12-11,La Paz,Open-Meteo icon,tormenta,1,1
+2026-12-11,La Paz,Open-Meteo icon,granizo,0,0
+2026-12-11,Tupungato,Open-Meteo icon,helada,0,0
+2026-12-11,Tupungato,Open-Meteo icon,calor,0,0
+2026-12-11,Tupungato,Open-Meteo icon,lluvia,1,1
+2026-12-11,Tupungato,Open-Meteo icon,lluvia_intensa,0,0
+2026-12-11,Tupungato,Open-Meteo icon,tormenta,0,0
+2026-12-11,Tupungato,Open-Meteo icon,granizo,0,0
+2026-12-11,Tupungato,Open-Meteo icon,zonda,0,0
+2026-12-11,Tupungato,Open-Meteo icon,viento_fuerte,0,0
+2026-12-11,Tupungato,Open-Meteo icon,nieve,0,0
+2026-12-11,Tunuyán,Open-Meteo icon,helada,0,0
+2026-12-11,Tunuyán,Open-Meteo icon,calor,0,0
+2026-12-11,Tunuyán,Open-Meteo icon,lluvia,1,0
+2026-12-11,Tunuyán,Open-Meteo icon,lluvia_intensa,0,0
+2026-12-11,Tunuyán,Open-Meteo icon,tormenta,0,0
+2026-12-11,Tunuyán,Open-Meteo icon,granizo,0,0
+2026-12-11,Tunuyán,Open-Meteo icon,zonda,0,0
+2026-12-11,Tunuyán,Open-Meteo icon,viento_fuerte,0,0
+2026-12-11,Tunuyán,Open-Meteo icon,nieve,0,0
+2026-12-11,San Carlos,Open-Meteo icon,helada,0,0
+2026-12-11,San Carlos,Open-Meteo icon,calor,0,0
+2026-12-11,San Carlos,Open-Meteo icon,lluvia,1,0
+2026-12-11,San Carlos,Open-Meteo icon,lluvia_intensa,0,0
+2026-12-11,San Carlos,Open-Meteo icon,tormenta,0,0
+2026-12-11,San Carlos,Open-Meteo icon,granizo,0,0
+2026-12-11,San Carlos,Open-Meteo icon,zonda,0,0
+2026-12-11,San Carlos,Open-Meteo icon,viento_fuerte,0,0
+2026-12-11,San Carlos,Open-Meteo icon,nieve,0,0
+2026-12-11,San Rafael,Open-Meteo icon,tormenta,0,0
+2026-12-11,San Rafael,Open-Meteo icon,granizo,0,0
+2026-12-11,General Alvear,Open-Meteo icon,tormenta,0,1
+2026-12-11,General Alvear,Open-Meteo icon,granizo,0,0
+2026-12-11,Malargüe,Open-Meteo icon,tormenta,1,0
+2026-12-11,Malargüe,Open-Meteo icon,granizo,0,0
+2026-12-11,Capital,Open-Meteo ukmo,tormenta,0,1
+2026-12-11,Capital,Open-Meteo ukmo,granizo,0,0
+2026-12-11,Godoy Cruz,Open-Meteo ukmo,tormenta,0,1
+2026-12-11,Godoy Cruz,Open-Meteo ukmo,granizo,0,0
+2026-12-11,Guaymallén,Open-Meteo ukmo,tormenta,0,1
+2026-12-11,Guaymallén,Open-Meteo ukmo,granizo,0,0
+2026-12-11,Las Heras,Open-Meteo ukmo,tormenta,0,1
+2026-12-11,Las Heras,Open-Meteo ukmo,granizo,0,0
+2026-12-11,Luján de Cuyo,Open-Meteo ukmo,tormenta,0,1
+2026-12-11,Luján de Cuyo,Open-Meteo ukmo,granizo,0,0
+2026-12-11,Maipú,Open-Meteo ukmo,helada,0,0
+2026-12-11,Maipú,Open-Meteo ukmo,calor,0,0
+2026-12-11,Maipú,Open-Meteo ukmo,lluvia,1,0
+2026-12-11,Maipú,Open-Meteo ukmo,lluvia_intensa,0,0
+2026-12-11,Maipú,Open-Meteo ukmo,tormenta,0,1
+2026-12-11,Maipú,Open-Meteo ukmo,granizo,0,0
+2026-12-11,Maipú,Open-Meteo ukmo,zonda,0,0
+2026-12-11,Maipú,Open-Meteo ukmo,viento_fuerte,0,0
+2026-12-11,Maipú,Open-Meteo ukmo,nieve,0,0
+2026-12-11,Lavalle,Open-Meteo ukmo,tormenta,0,0
+2026-12-11,Lavalle,Open-Meteo ukmo,granizo,0,0
+2026-12-11,San Martín,Open-Meteo ukmo,tormenta,0,0
+2026-12-11,San Martín,Open-Meteo ukmo,granizo,0,0
+2026-12-11,Junín,Open-Meteo ukmo,tormenta,0,0
+2026-12-11,Junín,Open-Meteo ukmo,granizo,0,0
+2026-12-11,Rivadavia,Open-Meteo ukmo,tormenta,0,1
+2026-12-11,Rivadavia,Open-Meteo ukmo,granizo,0,0
+2026-12-11,Santa Rosa,Open-Meteo ukmo,tormenta,0,0
+2026-12-11,Santa Rosa,Open-Meteo ukmo,granizo,0,0
+2026-12-11,La Paz,Open-Meteo ukmo,tormenta,0,1
+2026-12-11,La Paz,Open-Meteo ukmo,granizo,0,0
+2026-12-11,Tupungato,Open-Meteo ukmo,helada,0,0
+2026-12-11,Tupungato,Open-Meteo ukmo,calor,0,0
+2026-12-11,Tupungato,Open-Meteo ukmo,lluvia,1,1
+2026-12-11,Tupungato,Open-Meteo ukmo,lluvia_intensa,0,0
+2026-12-11,Tupungato,Open-Meteo ukmo,tormenta,0,0
+2026-12-11,Tupungato,Open-Meteo ukmo,granizo,0,0
+2026-12-11,Tupungato,Open-Meteo ukmo,zonda,0,0
+2026-12-11,Tupungato,Open-Meteo ukmo,viento_fuerte,0,0
+2026-12-11,Tupungato,Open-Meteo ukmo,nieve,0,0
+2026-12-11,Tunuyán,Open-Meteo ukmo,helada,0,0
+2026-12-11,Tunuyán,Open-Meteo ukmo,calor,0,0
+2026-12-11,Tunuyán,Open-Meteo ukmo,lluvia,1,0
+2026-12-11,Tunuyán,Open-Meteo ukmo,lluvia_intensa,0,0
+2026-12-11,Tunuyán,Open-Meteo ukmo,tormenta,0,0
+2026-12-11,Tunuyán,Open-Meteo ukmo,granizo,0,0
+2026-12-11,Tunuyán,Open-Meteo ukmo,zonda,0,0
+2026-12-11,Tunuyán,Open-Meteo ukmo,viento_fuerte,0,0
+2026-12-11,Tunuyán,Open-Meteo ukmo,nieve,0,0
+2026-12-11,San Carlos,Open-Meteo ukmo,helada,0,0
+2026-12-11,San Carlos,Open-Meteo ukmo,calor,0,0
+2026-12-11,San Carlos,Open-Meteo ukmo,lluvia,1,0
+2026-12-11,San Carlos,Open-Meteo ukmo,lluvia_intensa,0,0
+2026-12-11,San Carlos,Open-Meteo ukmo,tormenta,0,0
+2026-12-11,San Carlos,Open-Meteo ukmo,granizo,0,0
+2026-12-11,San Carlos,Open-Meteo ukmo,zonda,0,0
+2026-12-11,San Carlos,Open-Meteo ukmo,viento_fuerte,0,0
+2026-12-11,San Carlos,Open-Meteo ukmo,nieve,0,0
+2026-12-11,San Rafael,Open-Meteo ukmo,tormenta,0,0
+2026-12-11,San Rafael,Open-Meteo ukmo,granizo,0,0
+2026-12-11,General Alvear,Open-Meteo ukmo,tormenta,0,1
+2026-12-11,General Alvear,Open-Meteo ukmo,granizo,0,0
+2026-12-11,Malargüe,Open-Meteo ukmo,tormenta,0,0
+2026-12-11,Malargüe,Open-Meteo ukmo,granizo,0,0
+2026-12-11,Capital,Open-Meteo ecmwf_ifs025,tormenta,0,1
+2026-12-11,Capital,Open-Meteo ecmwf_ifs025,granizo,0,0
+2026-12-11,Godoy Cruz,Open-Meteo ecmwf_ifs025,tormenta,0,1
+2026-12-11,Godoy Cruz,Open-Meteo ecmwf_ifs025,granizo,0,0
+2026-12-11,Guaymallén,Open-Meteo ecmwf_ifs025,tormenta,0,1
+2026-12-11,Guaymallén,Open-Meteo ecmwf_ifs025,granizo,0,0
+2026-12-11,Las Heras,Open-Meteo ecmwf_ifs025,tormenta,0,1
+2026-12-11,Las Heras,Open-Meteo ecmwf_ifs025,granizo,0,0
+2026-12-11,Luján de Cuyo,Open-Meteo ecmwf_ifs025,tormenta,0,1
+2026-12-11,Luján de Cuyo,Open-Meteo ecmwf_ifs025,granizo,0,0
+2026-12-11,Maipú,Open-Meteo ecmwf_ifs025,helada,0,0
+2026-12-11,Maipú,Open-Meteo ecmwf_ifs025,calor,0,0
+2026-12-11,Maipú,Open-Meteo ecmwf_ifs025,lluvia,1,0
+2026-12-11,Maipú,Open-Meteo ecmwf_ifs025,lluvia_intensa,0,0
+2026-12-11,Maipú,Open-Meteo ecmwf_ifs025,tormenta,0,1
+2026-12-11,Maipú,Open-Meteo ecmwf_ifs025,granizo,0,0
+2026-12-11,Maipú,Open-Meteo ecmwf_ifs025,zonda,0,0
+2026-12-11,Maipú,Open-Meteo ecmwf_ifs025,viento_fuerte,0,0
+2026-12-11,Maipú,Open-Meteo ecmwf_ifs025,nieve,0,0
+2026-12-11,Lavalle,Open-Meteo ecmwf_ifs025,tormenta,0,0
+2026-12-11,Lavalle,Open-Meteo ecmwf_ifs025,granizo,0,0
+2026-12-11,San Martín,Open-Meteo ecmwf_ifs025,tormenta,0,0
+2026-12-11,San Martín,Open-Meteo ecmwf_ifs025,granizo,0,0
+2026-12-11,Junín,Open-Meteo ecmwf_ifs025,tormenta,0,0
+2026-12-11,Junín,Open-Meteo ecmwf_ifs025,granizo,0,0
+2026-12-11,Rivadavia,Open-Meteo ecmwf_ifs025,tormenta,0,1
+2026-12-11,Rivadavia,Open-Meteo ecmwf_ifs025,granizo,0,0
+2026-12-11,Santa Rosa,Open-Meteo ecmwf_ifs025,tormenta,0,0
+2026-12-11,Santa Rosa,Open-Meteo ecmwf_ifs025,granizo,0,0
+2026-12-11,La Paz,Open-Meteo ecmwf_ifs025,tormenta,0,1
+2026-12-11,La Paz,Open-Meteo ecmwf_ifs025,granizo,0,0
+2026-12-11,Tupungato,Open-Meteo ecmwf_ifs025,helada,0,0
+2026-12-11,Tupungato,Open-Meteo ecmwf_ifs025,calor,0,0
+2026-12-11,Tupungato,Open-Meteo ecmwf_ifs025,lluvia,1,1
+2026-12-11,Tupungato,Open-Meteo ecmwf_ifs025,lluvia_intensa,0,0
+2026-12-11,Tupungato,Open-Meteo ecmwf_ifs025,tormenta,0,0
+2026-12-11,Tupungato,Open-Meteo ecmwf_ifs025,granizo,0,0
+2026-12-11,Tupungato,Open-Meteo ecmwf_ifs025,zonda,0,0
+2026-12-11,Tupungato,Open-Meteo ecmwf_ifs025,viento_fuerte,0,0
+2026-12-11,Tupungato,Open-Meteo ecmwf_ifs025,nieve,0,0
+2026-12-11,Tunuyán,Open-Meteo ecmwf_ifs025,helada,0,0
+2026-12-11,Tunuyán,Open-Meteo ecmwf_ifs025,calor,0,0
+2026-12-11,Tunuyán,Open-Meteo ecmwf_ifs025,lluvia,1,0
+2026-12-11,Tunuyán,Open-Meteo ecmwf_ifs025,lluvia_intensa,0,0
+2026-12-11,Tunuyán,Open-Meteo ecmwf_ifs025,tormenta,0,0
+2026-12-11,Tunuyán,Open-Meteo ecmwf_ifs025,granizo,0,0
+2026-12-11,Tunuyán,Open-Meteo ecmwf_ifs025,zonda,0,0
+2026-12-11,Tunuyán,Open-Meteo ecmwf_ifs025,viento_fuerte,0,0
+2026-12-11,Tunuyán,Open-Meteo ecmwf_ifs025,nieve,0,0
+2026-12-11,San Carlos,Open-Meteo ecmwf_ifs025,helada,0,0
+2026-12-11,San Carlos,Open-Meteo ecmwf_ifs025,calor,0,0
+2026-12-11,San Carlos,Open-Meteo ecmwf_ifs025,lluvia,1,0
+2026-12-11,San Carlos,Open-Meteo ecmwf_ifs025,lluvia_intensa,1,0
+2026-12-11,San Carlos,Open-Meteo ecmwf_ifs025,tormenta,0,0
+2026-12-11,San Carlos,Open-Meteo ecmwf_ifs025,granizo,0,0
+2026-12-11,San Carlos,Open-Meteo ecmwf_ifs025,zonda,0,0
+2026-12-11,San Carlos,Open-Meteo ecmwf_ifs025,viento_fuerte,0,0
+2026-12-11,San Carlos,Open-Meteo ecmwf_ifs025,nieve,0,0
+2026-12-11,San Rafael,Open-Meteo ecmwf_ifs025,tormenta,0,0
+2026-12-11,San Rafael,Open-Meteo ecmwf_ifs025,granizo,0,0
+2026-12-11,General Alvear,Open-Meteo ecmwf_ifs025,tormenta,0,1
+2026-12-11,General Alvear,Open-Meteo ecmwf_ifs025,granizo,0,0
+2026-12-11,Malargüe,Open-Meteo ecmwf_ifs025,tormenta,0,0
+2026-12-11,Malargüe,Open-Meteo ecmwf_ifs025,granizo,0,0
+2026-12-11,Capital,Open-Meteo meteofrance,tormenta,0,1
+2026-12-11,Capital,Open-Meteo meteofrance,granizo,0,0
+2026-12-11,Godoy Cruz,Open-Meteo meteofrance,tormenta,0,1
+2026-12-11,Godoy Cruz,Open-Meteo meteofrance,granizo,0,0
+2026-12-11,Guaymallén,Open-Meteo meteofrance,tormenta,0,1
+2026-12-11,Guaymallén,Open-Meteo meteofrance,granizo,0,0
+2026-12-11,Las Heras,Open-Meteo meteofrance,tormenta,0,1
+2026-12-11,Las Heras,Open-Meteo meteofrance,granizo,0,0
+2026-12-11,Luján de Cuyo,Open-Meteo meteofrance,tormenta,0,1
+2026-12-11,Luján de Cuyo,Open-Meteo meteofrance,granizo,0,0
+2026-12-11,Maipú,Open-Meteo meteofrance,helada,0,0
+2026-12-11,Maipú,Open-Meteo meteofrance,calor,0,0
+2026-12-11,Maipú,Open-Meteo meteofrance,lluvia,0,0
+2026-12-11,Maipú,Open-Meteo meteofrance,lluvia_intensa,0,0
+2026-12-11,Maipú,Open-Meteo meteofrance,tormenta,0,1
+2026-12-11,Maipú,Open-Meteo meteofrance,granizo,0,0
+2026-12-11,Maipú,Open-Meteo meteofrance,zonda,0,0
+2026-12-11,Maipú,Open-Meteo meteofrance,viento_fuerte,0,0
+2026-12-11,Maipú,Open-Meteo meteofrance,nieve,0,0
+2026-12-11,Lavalle,Open-Meteo meteofrance,tormenta,0,0
+2026-12-11,Lavalle,Open-Meteo meteofrance,granizo,0,0
+2026-12-11,San Martín,Open-Meteo meteofrance,tormenta,0,0
+2026-12-11,San Martín,Open-Meteo meteofrance,granizo,0,0
+2026-12-11,Junín,Open-Meteo meteofrance,tormenta,0,0
+2026-12-11,Junín,Open-Meteo meteofrance,granizo,0,0
+2026-12-11,Rivadavia,Open-Meteo meteofrance,tormenta,0,1
+2026-12-11,Rivadavia,Open-Meteo meteofrance,granizo,0,0
+2026-12-11,Santa Rosa,Open-Meteo meteofrance,tormenta,0,0
+2026-12-11,Santa Rosa,Open-Meteo meteofrance,granizo,0,0
+2026-12-11,La Paz,Open-Meteo meteofrance,tormenta,0,1
+2026-12-11,La Paz,Open-Meteo meteofrance,granizo,0,0
+2026-12-11,Tupungato,Open-Meteo meteofrance,helada,0,0
+2026-12-11,Tupungato,Open-Meteo meteofrance,calor,0,0
+2026-12-11,Tupungato,Open-Meteo meteofrance,lluvia,1,1
+2026-12-11,Tupungato,Open-Meteo meteofrance,lluvia_intensa,0,0
+2026-12-11,Tupungato,Open-Meteo meteofrance,tormenta,0,0
+2026-12-11,Tupungato,Open-Meteo meteofrance,granizo,0,0
+2026-12-11,Tupungato,Open-Meteo meteofrance,zonda,0,0
+2026-12-11,Tupungato,Open-Meteo meteofrance,viento_fuerte,0,0
+2026-12-11,Tupungato,Open-Meteo meteofrance,nieve,0,0
+2026-12-11,Tunuyán,Open-Meteo meteofrance,helada,0,0
+2026-12-11,Tunuyán,Open-Meteo meteofrance,calor,0,0
+2026-12-11,Tunuyán,Open-Meteo meteofrance,lluvia,1,0
+2026-12-11,Tunuyán,Open-Meteo meteofrance,lluvia_intensa,0,0
+2026-12-11,Tunuyán,Open-Meteo meteofrance,tormenta,0,0
+2026-12-11,Tunuyán,Open-Meteo meteofrance,granizo,0,0
+2026-12-11,Tunuyán,Open-Meteo meteofrance,zonda,0,0
+2026-12-11,Tunuyán,Open-Meteo meteofrance,viento_fuerte,0,0
+2026-12-11,Tunuyán,Open-Meteo meteofrance,nieve,0,0
+2026-12-11,San Carlos,Open-Meteo meteofrance,helada,0,0
+2026-12-11,San Carlos,Open-Meteo meteofrance,calor,0,0
+2026-12-11,San Carlos,Open-Meteo meteofrance,lluvia,1,0
+2026-12-11,San Carlos,Open-Meteo meteofrance,lluvia_intensa,0,0
+2026-12-11,San Carlos,Open-Meteo meteofrance,tormenta,0,0
+2026-12-11,San Carlos,Open-Meteo meteofrance,granizo,0,0
+2026-12-11,San Carlos,Open-Meteo meteofrance,zonda,0,0
+2026-12-11,San Carlos,Open-Meteo meteofrance,viento_fuerte,0,0
+2026-12-11,San Carlos,Open-Meteo meteofrance,nieve,0,0
+2026-12-11,San Rafael,Open-Meteo meteofrance,tormenta,0,0
+2026-12-11,San Rafael,Open-Meteo meteofrance,granizo,0,0
+2026-12-11,General Alvear,Open-Meteo meteofrance,tormenta,0,1
+2026-12-11,General Alvear,Open-Meteo meteofrance,granizo,0,0
+2026-12-11,Malargüe,Open-Meteo meteofrance,tormenta,0,0
+2026-12-11,Malargüe,Open-Meteo meteofrance,granizo,0,0
+2026-12-11,Capital,Open-Meteo gfs,tormenta,0,1
+2026-12-11,Capital,Open-Meteo gfs,granizo,0,0
+2026-12-11,Godoy Cruz,Open-Meteo gfs,tormenta,0,1
+2026-12-11,Godoy Cruz,Open-Meteo gfs,granizo,0,0
+2026-12-11,Guaymallén,Open-Meteo gfs,tormenta,0,1
+2026-12-11,Guaymallén,Open-Meteo gfs,granizo,0,0
+2026-12-11,Las Heras,Open-Meteo gfs,tormenta,0,1
+2026-12-11,Las Heras,Open-Meteo gfs,granizo,0,0
+2026-12-11,Luján de Cuyo,Open-Meteo gfs,tormenta,0,1
+2026-12-11,Luján de Cuyo,Open-Meteo gfs,granizo,0,0
+2026-12-11,Maipú,Open-Meteo gfs,helada,0,0
+2026-12-11,Maipú,Open-Meteo gfs,calor,0,0
+2026-12-11,Maipú,Open-Meteo gfs,lluvia,1,0
+2026-12-11,Maipú,Open-Meteo gfs,lluvia_intensa,0,0
+2026-12-11,Maipú,Open-Meteo gfs,tormenta,0,1
+2026-12-11,Maipú,Open-Meteo gfs,granizo,0,0
+2026-12-11,Maipú,Open-Meteo gfs,zonda,0,0
+2026-12-11,Maipú,Open-Meteo gfs,viento_fuerte,0,0
+2026-12-11,Maipú,Open-Meteo gfs,nieve,0,0
+2026-12-11,Lavalle,Open-Meteo gfs,tormenta,0,0
+2026-12-11,Lavalle,Open-Meteo gfs,granizo,0,0
+2026-12-11,San Martín,Open-Meteo gfs,tormenta,0,0
+2026-12-11,San Martín,Open-Meteo gfs,granizo,0,0
+2026-12-11,Junín,Open-Meteo gfs,tormenta,0,0
+2026-12-11,Junín,Open-Meteo gfs,granizo,0,0
+2026-12-11,Rivadavia,Open-Meteo gfs,tormenta,0,1
+2026-12-11,Rivadavia,Open-Meteo gfs,granizo,0,0
+2026-12-11,Santa Rosa,Open-Meteo gfs,tormenta,0,0
+2026-12-11,Santa Rosa,Open-Meteo gfs,granizo,0,0
+2026-12-11,La Paz,Open-Meteo gfs,tormenta,0,1
+2026-12-11,La Paz,Open-Meteo gfs,granizo,0,0
+2026-12-11,Tupungato,Open-Meteo gfs,helada,0,0
+2026-12-11,Tupungato,Open-Meteo gfs,calor,0,0
+2026-12-11,Tupungato,Open-Meteo gfs,lluvia,1,1
+2026-12-11,Tupungato,Open-Meteo gfs,lluvia_intensa,0,0
+2026-12-11,Tupungato,Open-Meteo gfs,tormenta,0,0
+2026-12-11,Tupungato,Open-Meteo gfs,granizo,0,0
+2026-12-11,Tupungato,Open-Meteo gfs,zonda,0,0
+2026-12-11,Tupungato,Open-Meteo gfs,viento_fuerte,0,0
+2026-12-11,Tupungato,Open-Meteo gfs,nieve,0,0
+2026-12-11,Tunuyán,Open-Meteo gfs,helada,0,0
+2026-12-11,Tunuyán,Open-Meteo gfs,calor,0,0
+2026-12-11,Tunuyán,Open-Meteo gfs,lluvia,1,0
+2026-12-11,Tunuyán,Open-Meteo gfs,lluvia_intensa,0,0
+2026-12-11,Tunuyán,Open-Meteo gfs,tormenta,0,0
+2026-12-11,Tunuyán,Open-Meteo gfs,granizo,0,0
+2026-12-11,Tunuyán,Open-Meteo gfs,zonda,0,0
+2026-12-11,Tunuyán,Open-Meteo gfs,viento_fuerte,0,0
+2026-12-11,Tunuyán,Open-Meteo gfs,nieve,0,0
+2026-12-11,San Carlos,Open-Meteo gfs,helada,0,0
+2026-12-11,San Carlos,Open-Meteo gfs,calor,0,0
+2026-12-11,San Carlos,Open-Meteo gfs,lluvia,1,0
+2026-12-11,San Carlos,Open-Meteo gfs,lluvia_intensa,0,0
+2026-12-11,San Carlos,Open-Meteo gfs,tormenta,0,0
+2026-12-11,San Carlos,Open-Meteo gfs,granizo,0,0
+2026-12-11,San Carlos,Open-Meteo gfs,zonda,0,0
+2026-12-11,San Carlos,Open-Meteo gfs,viento_fuerte,0,0
+2026-12-11,San Carlos,Open-Meteo gfs,nieve,0,0
+2026-12-11,San Rafael,Open-Meteo gfs,tormenta,0,0
+2026-12-11,San Rafael,Open-Meteo gfs,granizo,0,0
+2026-12-11,General Alvear,Open-Meteo gfs,tormenta,0,1
+2026-12-11,General Alvear,Open-Meteo gfs,granizo,0,0
+2026-12-11,Malargüe,Open-Meteo gfs,tormenta,0,0
+2026-12-11,Malargüe,Open-Meteo gfs,granizo,0,0
+2026-12-11,Capital,Open-Meteo jma,tormenta,0,1
+2026-12-11,Capital,Open-Meteo jma,granizo,0,0
+2026-12-11,Godoy Cruz,Open-Meteo jma,tormenta,0,1
+2026-12-11,Godoy Cruz,Open-Meteo jma,granizo,0,0
+2026-12-11,Guaymallén,Open-Meteo jma,tormenta,0,1
+2026-12-11,Guaymallén,Open-Meteo jma,granizo,0,0
+2026-12-11,Las Heras,Open-Meteo jma,tormenta,0,1
+2026-12-11,Las Heras,Open-Meteo jma,granizo,0,0
+2026-12-11,Luján de Cuyo,Open-Meteo jma,tormenta,0,1
+2026-12-11,Luján de Cuyo,Open-Meteo jma,granizo,0,0
+2026-12-11,Maipú,Open-Meteo jma,helada,0,0
+2026-12-11,Maipú,Open-Meteo jma,calor,0,0
+2026-12-11,Maipú,Open-Meteo jma,lluvia,1,0
+2026-12-11,Maipú,Open-Meteo jma,lluvia_intensa,0,0
+2026-12-11,Maipú,Open-Meteo jma,tormenta,0,1
+2026-12-11,Maipú,Open-Meteo jma,granizo,0,0
+2026-12-11,Maipú,Open-Meteo jma,zonda,0,0
+2026-12-11,Maipú,Open-Meteo jma,viento_fuerte,0,0
+2026-12-11,Maipú,Open-Meteo jma,nieve,0,0
+2026-12-11,Lavalle,Open-Meteo jma,tormenta,0,0
+2026-12-11,Lavalle,Open-Meteo jma,granizo,0,0
+2026-12-11,San Martín,Open-Meteo jma,tormenta,0,0
+2026-12-11,San Martín,Open-Meteo jma,granizo,0,0
+2026-12-11,Junín,Open-Meteo jma,tormenta,0,0
+2026-12-11,Junín,Open-Meteo jma,granizo,0,0
+2026-12-11,Rivadavia,Open-Meteo jma,tormenta,0,1
+2026-12-11,Rivadavia,Open-Meteo jma,granizo,0,0
+2026-12-11,Santa Rosa,Open-Meteo jma,tormenta,0,0
+2026-12-11,Santa Rosa,Open-Meteo jma,granizo,0,0
+2026-12-11,La Paz,Open-Meteo jma,tormenta,0,1
+2026-12-11,La Paz,Open-Meteo jma,granizo,0,0
+2026-12-11,Tupungato,Open-Meteo jma,helada,0,0
+2026-12-11,Tupungato,Open-Meteo jma,calor,0,0
+2026-12-11,Tupungato,Open-Meteo jma,lluvia,1,1
+2026-12-11,Tupungato,Open-Meteo jma,lluvia_intensa,1,0
+2026-12-11,Tupungato,Open-Meteo jma,tormenta,0,0
+2026-12-11,Tupungato,Open-Meteo jma,granizo,0,0
+2026-12-11,Tupungato,Open-Meteo jma,zonda,0,0
+2026-12-11,Tupungato,Open-Meteo jma,viento_fuerte,0,0
+2026-12-11,Tupungato,Open-Meteo jma,nieve,0,0
+2026-12-11,Tunuyán,Open-Meteo jma,helada,0,0
+2026-12-11,Tunuyán,Open-Meteo jma,calor,0,0
+2026-12-11,Tunuyán,Open-Meteo jma,lluvia,1,0
+2026-12-11,Tunuyán,Open-Meteo jma,lluvia_intensa,1,0
+2026-12-11,Tunuyán,Open-Meteo jma,tormenta,0,0
+2026-12-11,Tunuyán,Open-Meteo jma,granizo,0,0
+2026-12-11,Tunuyán,Open-Meteo jma,zonda,0,0
+2026-12-11,Tunuyán,Open-Meteo jma,viento_fuerte,0,0
+2026-12-11,Tunuyán,Open-Meteo jma,nieve,0,0
+2026-12-11,San Carlos,Open-Meteo jma,helada,0,0
+2026-12-11,San Carlos,Open-Meteo jma,calor,0,0
+2026-12-11,San Carlos,Open-Meteo jma,lluvia,1,0
+2026-12-11,San Carlos,Open-Meteo jma,lluvia_intensa,0,0
+2026-12-11,San Carlos,Open-Meteo jma,tormenta,0,0
+2026-12-11,San Carlos,Open-Meteo jma,granizo,0,0
+2026-12-11,San Carlos,Open-Meteo jma,zonda,0,0
+2026-12-11,San Carlos,Open-Meteo jma,viento_fuerte,0,0
+2026-12-11,San Carlos,Open-Meteo jma,nieve,0,0
+2026-12-11,San Rafael,Open-Meteo jma,tormenta,0,0
+2026-12-11,San Rafael,Open-Meteo jma,granizo,0,0
+2026-12-11,General Alvear,Open-Meteo jma,tormenta,0,1
+2026-12-11,General Alvear,Open-Meteo jma,granizo,0,0
+2026-12-11,Malargüe,Open-Meteo jma,tormenta,0,0
+2026-12-11,Malargüe,Open-Meteo jma,granizo,0,0
+2026-12-11,Capital,Open-Meteo ecmwf_aifs025_single,tormenta,0,1
+2026-12-11,Capital,Open-Meteo ecmwf_aifs025_single,granizo,0,0
+2026-12-11,Godoy Cruz,Open-Meteo ecmwf_aifs025_single,tormenta,0,1
+2026-12-11,Godoy Cruz,Open-Meteo ecmwf_aifs025_single,granizo,0,0
+2026-12-11,Guaymallén,Open-Meteo ecmwf_aifs025_single,tormenta,0,1
+2026-12-11,Guaymallén,Open-Meteo ecmwf_aifs025_single,granizo,0,0
+2026-12-11,Las Heras,Open-Meteo ecmwf_aifs025_single,tormenta,0,1
+2026-12-11,Las Heras,Open-Meteo ecmwf_aifs025_single,granizo,0,0
+2026-12-11,Luján de Cuyo,Open-Meteo ecmwf_aifs025_single,tormenta,0,1
+2026-12-11,Luján de Cuyo,Open-Meteo ecmwf_aifs025_single,granizo,0,0
+2026-12-11,Maipú,Open-Meteo ecmwf_aifs025_single,helada,0,0
+2026-12-11,Maipú,Open-Meteo ecmwf_aifs025_single,calor,0,0
+2026-12-11,Maipú,Open-Meteo ecmwf_aifs025_single,lluvia,1,0
+2026-12-11,Maipú,Open-Meteo ecmwf_aifs025_single,lluvia_intensa,0,0
+2026-12-11,Maipú,Open-Meteo ecmwf_aifs025_single,tormenta,0,1
+2026-12-11,Maipú,Open-Meteo ecmwf_aifs025_single,granizo,0,0
+2026-12-11,Maipú,Open-Meteo ecmwf_aifs025_single,zonda,0,0
+2026-12-11,Maipú,Open-Meteo ecmwf_aifs025_single,viento_fuerte,0,0
+2026-12-11,Maipú,Open-Meteo ecmwf_aifs025_single,nieve,0,0
+2026-12-11,Lavalle,Open-Meteo ecmwf_aifs025_single,tormenta,0,0
+2026-12-11,Lavalle,Open-Meteo ecmwf_aifs025_single,granizo,0,0
+2026-12-11,San Martín,Open-Meteo ecmwf_aifs025_single,tormenta,0,0
+2026-12-11,San Martín,Open-Meteo ecmwf_aifs025_single,granizo,0,0
+2026-12-11,Junín,Open-Meteo ecmwf_aifs025_single,tormenta,0,0
+2026-12-11,Junín,Open-Meteo ecmwf_aifs025_single,granizo,0,0
+2026-12-11,Rivadavia,Open-Meteo ecmwf_aifs025_single,tormenta,0,1
+2026-12-11,Rivadavia,Open-Meteo ecmwf_aifs025_single,granizo,0,0
+2026-12-11,Santa Rosa,Open-Meteo ecmwf_aifs025_single,tormenta,0,0
+2026-12-11,Santa Rosa,Open-Meteo ecmwf_aifs025_single,granizo,0,0
+2026-12-11,La Paz,Open-Meteo ecmwf_aifs025_single,tormenta,0,1
+2026-12-11,La Paz,Open-Meteo ecmwf_aifs025_single,granizo,0,0
+2026-12-11,Tupungato,Open-Meteo ecmwf_aifs025_single,helada,0,0
+2026-12-11,Tupungato,Open-Meteo ecmwf_aifs025_single,calor,0,0
+2026-12-11,Tupungato,Open-Meteo ecmwf_aifs025_single,lluvia,1,1
+2026-12-11,Tupungato,Open-Meteo ecmwf_aifs025_single,lluvia_intensa,0,0
+2026-12-11,Tupungato,Open-Meteo ecmwf_aifs025_single,tormenta,0,0
+2026-12-11,Tupungato,Open-Meteo ecmwf_aifs025_single,granizo,0,0
+2026-12-11,Tupungato,Open-Meteo ecmwf_aifs025_single,zonda,0,0
+2026-12-11,Tupungato,Open-Meteo ecmwf_aifs025_single,viento_fuerte,0,0
+2026-12-11,Tupungato,Open-Meteo ecmwf_aifs025_single,nieve,0,0
+2026-12-11,Tunuyán,Open-Meteo ecmwf_aifs025_single,helada,0,0
+2026-12-11,Tunuyán,Open-Meteo ecmwf_aifs025_single,calor,0,0
+2026-12-11,Tunuyán,Open-Meteo ecmwf_aifs025_single,lluvia,1,0
+2026-12-11,Tunuyán,Open-Meteo ecmwf_aifs025_single,lluvia_intensa,0,0
+2026-12-11,Tunuyán,Open-Meteo ecmwf_aifs025_single,tormenta,0,0
+2026-12-11,Tunuyán,Open-Meteo ecmwf_aifs025_single,granizo,0,0
+2026-12-11,Tunuyán,Open-Meteo ecmwf_aifs025_single,zonda,0,0
+2026-12-11,Tunuyán,Open-Meteo ecmwf_aifs025_single,viento_fuerte,0,0
+2026-12-11,Tunuyán,Open-Meteo ecmwf_aifs025_single,nieve,0,0
+2026-12-11,San Carlos,Open-Meteo ecmwf_aifs025_single,helada,0,0
+2026-12-11,San Carlos,Open-Meteo ecmwf_aifs025_single,calor,0,0
+2026-12-11,San Carlos,Open-Meteo ecmwf_aifs025_single,lluvia,1,0
+2026-12-11,San Carlos,Open-Meteo ecmwf_aifs025_single,lluvia_intensa,0,0
+2026-12-11,San Carlos,Open-Meteo ecmwf_aifs025_single,tormenta,0,0
+2026-12-11,San Carlos,Open-Meteo ecmwf_aifs025_single,granizo,0,0
+2026-12-11,San Carlos,Open-Meteo ecmwf_aifs025_single,zonda,0,0
+2026-12-11,San Carlos,Open-Meteo ecmwf_aifs025_single,viento_fuerte,0,0
+2026-12-11,San Carlos,Open-Meteo ecmwf_aifs025_single,nieve,0,0
+2026-12-11,San Rafael,Open-Meteo ecmwf_aifs025_single,tormenta,0,0
+2026-12-11,San Rafael,Open-Meteo ecmwf_aifs025_single,granizo,0,0
+2026-12-11,General Alvear,Open-Meteo ecmwf_aifs025_single,tormenta,0,1
+2026-12-11,General Alvear,Open-Meteo ecmwf_aifs025_single,granizo,0,0
+2026-12-11,Malargüe,Open-Meteo ecmwf_aifs025_single,tormenta,0,0
+2026-12-11,Malargüe,Open-Meteo ecmwf_aifs025_single,granizo,0,0
+2026-12-11,Capital,Open-Meteo cma_grapes_global,tormenta,0,1
+2026-12-11,Capital,Open-Meteo cma_grapes_global,granizo,0,0
+2026-12-11,Godoy Cruz,Open-Meteo cma_grapes_global,tormenta,0,1
+2026-12-11,Godoy Cruz,Open-Meteo cma_grapes_global,granizo,0,0
+2026-12-11,Guaymallén,Open-Meteo cma_grapes_global,tormenta,0,1
+2026-12-11,Guaymallén,Open-Meteo cma_grapes_global,granizo,0,0
+2026-12-11,Las Heras,Open-Meteo cma_grapes_global,tormenta,0,1
+2026-12-11,Las Heras,Open-Meteo cma_grapes_global,granizo,0,0
+2026-12-11,Luján de Cuyo,Open-Meteo cma_grapes_global,tormenta,0,1
+2026-12-11,Luján de Cuyo,Open-Meteo cma_grapes_global,granizo,0,0
+2026-12-11,Maipú,Open-Meteo cma_grapes_global,helada,0,0
+2026-12-11,Maipú,Open-Meteo cma_grapes_global,calor,0,0
+2026-12-11,Maipú,Open-Meteo cma_grapes_global,lluvia,1,0
+2026-12-11,Maipú,Open-Meteo cma_grapes_global,lluvia_intensa,0,0
+2026-12-11,Maipú,Open-Meteo cma_grapes_global,tormenta,0,1
+2026-12-11,Maipú,Open-Meteo cma_grapes_global,granizo,0,0
+2026-12-11,Maipú,Open-Meteo cma_grapes_global,zonda,0,0
+2026-12-11,Maipú,Open-Meteo cma_grapes_global,viento_fuerte,0,0
+2026-12-11,Maipú,Open-Meteo cma_grapes_global,nieve,0,0
+2026-12-11,Lavalle,Open-Meteo cma_grapes_global,tormenta,0,0
+2026-12-11,Lavalle,Open-Meteo cma_grapes_global,granizo,0,0
+2026-12-11,San Martín,Open-Meteo cma_grapes_global,tormenta,0,0
+2026-12-11,San Martín,Open-Meteo cma_grapes_global,granizo,0,0
+2026-12-11,Junín,Open-Meteo cma_grapes_global,tormenta,0,0
+2026-12-11,Junín,Open-Meteo cma_grapes_global,granizo,0,0
+2026-12-11,Rivadavia,Open-Meteo cma_grapes_global,tormenta,0,1
+2026-12-11,Rivadavia,Open-Meteo cma_grapes_global,granizo,0,0
+2026-12-11,Santa Rosa,Open-Meteo cma_grapes_global,tormenta,0,0
+2026-12-11,Santa Rosa,Open-Meteo cma_grapes_global,granizo,0,0
+2026-12-11,La Paz,Open-Meteo cma_grapes_global,tormenta,0,1
+2026-12-11,La Paz,Open-Meteo cma_grapes_global,granizo,0,0
+2026-12-11,Tupungato,Open-Meteo cma_grapes_global,helada,0,0
+2026-12-11,Tupungato,Open-Meteo cma_grapes_global,calor,0,0
+2026-12-11,Tupungato,Open-Meteo cma_grapes_global,lluvia,1,1
+2026-12-11,Tupungato,Open-Meteo cma_grapes_global,lluvia_intensa,0,0
+2026-12-11,Tupungato,Open-Meteo cma_grapes_global,tormenta,0,0
+2026-12-11,Tupungato,Open-Meteo cma_grapes_global,granizo,0,0
+2026-12-11,Tupungato,Open-Meteo cma_grapes_global,zonda,0,0
+2026-12-11,Tupungato,Open-Meteo cma_grapes_global,viento_fuerte,0,0
+2026-12-11,Tupungato,Open-Meteo cma_grapes_global,nieve,0,0
+2026-12-11,Tunuyán,Open-Meteo cma_grapes_global,helada,0,0
+2026-12-11,Tunuyán,Open-Meteo cma_grapes_global,calor,0,0
+2026-12-11,Tunuyán,Open-Meteo cma_grapes_global,lluvia,1,0
+2026-12-11,Tunuyán,Open-Meteo cma_grapes_global,lluvia_intensa,0,0
+2026-12-11,Tunuyán,Open-Meteo cma_grapes_global,tormenta,0,0
+2026-12-11,Tunuyán,Open-Meteo cma_grapes_global,granizo,0,0
+2026-12-11,Tunuyán,Open-Meteo cma_grapes_global,zonda,0,0
+2026-12-11,Tunuyán,Open-Meteo cma_grapes_global,viento_fuerte,0,0
+2026-12-11,Tunuyán,Open-Meteo cma_grapes_global,nieve,0,0
+2026-12-11,San Carlos,Open-Meteo cma_grapes_global,helada,0,0
+2026-12-11,San Carlos,Open-Meteo cma_grapes_global,calor,0,0
+2026-12-11,San Carlos,Open-Meteo cma_grapes_global,lluvia,1,0
+2026-12-11,San Carlos,Open-Meteo cma_grapes_global,lluvia_intensa,0,0
+2026-12-11,San Carlos,Open-Meteo cma_grapes_global,tormenta,0,0
+2026-12-11,San Carlos,Open-Meteo cma_grapes_global,granizo,0,0
+2026-12-11,San Carlos,Open-Meteo cma_grapes_global,zonda,0,0
+2026-12-11,San Carlos,Open-Meteo cma_grapes_global,viento_fuerte,0,0
+2026-12-11,San Carlos,Open-Meteo cma_grapes_global,nieve,0,0
+2026-12-11,San Rafael,Open-Meteo cma_grapes_global,tormenta,0,0
+2026-12-11,San Rafael,Open-Meteo cma_grapes_global,granizo,0,0
+2026-12-11,General Alvear,Open-Meteo cma_grapes_global,tormenta,0,1
+2026-12-11,General Alvear,Open-Meteo cma_grapes_global,granizo,0,0
+2026-12-11,Malargüe,Open-Meteo cma_grapes_global,tormenta,0,0
+2026-12-11,Malargüe,Open-Meteo cma_grapes_global,granizo,0,0
+2026-12-11,Capital,Open-Meteo ukmo_global_deterministic_10km,tormenta,0,1
+2026-12-11,Capital,Open-Meteo ukmo_global_deterministic_10km,granizo,0,0
+2026-12-11,Godoy Cruz,Open-Meteo ukmo_global_deterministic_10km,tormenta,0,1
+2026-12-11,Godoy Cruz,Open-Meteo ukmo_global_deterministic_10km,granizo,0,0
+2026-12-11,Guaymallén,Open-Meteo ukmo_global_deterministic_10km,tormenta,0,1
+2026-12-11,Guaymallén,Open-Meteo ukmo_global_deterministic_10km,granizo,0,0
+2026-12-11,Las Heras,Open-Meteo ukmo_global_deterministic_10km,tormenta,0,1
+2026-12-11,Las Heras,Open-Meteo ukmo_global_deterministic_10km,granizo,0,0
+2026-12-11,Luján de Cuyo,Open-Meteo ukmo_global_deterministic_10km,tormenta,0,1
+2026-12-11,Luján de Cuyo,Open-Meteo ukmo_global_deterministic_10km,granizo,0,0
+2026-12-11,Maipú,Open-Meteo ukmo_global_deterministic_10km,helada,0,0
+2026-12-11,Maipú,Open-Meteo ukmo_global_deterministic_10km,calor,0,0
+2026-12-11,Maipú,Open-Meteo ukmo_global_deterministic_10km,lluvia,1,0
+2026-12-11,Maipú,Open-Meteo ukmo_global_deterministic_10km,lluvia_intensa,0,0
+2026-12-11,Maipú,Open-Meteo ukmo_global_deterministic_10km,tormenta,0,1
+2026-12-11,Maipú,Open-Meteo ukmo_global_deterministic_10km,granizo,0,0
+2026-12-11,Maipú,Open-Meteo ukmo_global_deterministic_10km,zonda,0,0
+2026-12-11,Maipú,Open-Meteo ukmo_global_deterministic_10km,viento_fuerte,0,0
+2026-12-11,Maipú,Open-Meteo ukmo_global_deterministic_10km,nieve,0,0
+2026-12-11,Lavalle,Open-Meteo ukmo_global_deterministic_10km,tormenta,0,0
+2026-12-11,Lavalle,Open-Meteo ukmo_global_deterministic_10km,granizo,0,0
+2026-12-11,San Martín,Open-Meteo ukmo_global_deterministic_10km,tormenta,0,0
+2026-12-11,San Martín,Open-Meteo ukmo_global_deterministic_10km,granizo,0,0
+2026-12-11,Junín,Open-Meteo ukmo_global_deterministic_10km,tormenta,0,0
+2026-12-11,Junín,Open-Meteo ukmo_global_deterministic_10km,granizo,0,0
+2026-12-11,Rivadavia,Open-Meteo ukmo_global_deterministic_10km,tormenta,0,1
+2026-12-11,Rivadavia,Open-Meteo ukmo_global_deterministic_10km,granizo,0,0
+2026-12-11,Santa Rosa,Open-Meteo ukmo_global_deterministic_10km,tormenta,0,0
+2026-12-11,Santa Rosa,Open-Meteo ukmo_global_deterministic_10km,granizo,0,0
+2026-12-11,La Paz,Open-Meteo ukmo_global_deterministic_10km,tormenta,0,1
+2026-12-11,La Paz,Open-Meteo ukmo_global_deterministic_10km,granizo,0,0
+2026-12-11,Tupungato,Open-Meteo ukmo_global_deterministic_10km,helada,0,0
+2026-12-11,Tupungato,Open-Meteo ukmo_global_deterministic_10km,calor,0,0
+2026-12-11,Tupungato,Open-Meteo ukmo_global_deterministic_10km,lluvia,1,1
+2026-12-11,Tupungato,Open-Meteo ukmo_global_deterministic_10km,lluvia_intensa,0,0
+2026-12-11,Tupungato,Open-Meteo ukmo_global_deterministic_10km,tormenta,0,0
+2026-12-11,Tupungato,Open-Meteo ukmo_global_deterministic_10km,granizo,0,0
+2026-12-11,Tupungato,Open-Meteo ukmo_global_deterministic_10km,zonda,0,0
+2026-12-11,Tupungato,Open-Meteo ukmo_global_deterministic_10km,viento_fuerte,0,0
+2026-12-11,Tupungato,Open-Meteo ukmo_global_deterministic_10km,nieve,0,0
+2026-12-11,Tunuyán,Open-Meteo ukmo_global_deterministic_10km,helada,0,0
+2026-12-11,Tunuyán,Open-Meteo ukmo_global_deterministic_10km,calor,0,0
+2026-12-11,Tunuyán,Open-Meteo ukmo_global_deterministic_10km,lluvia,1,0
+2026-12-11,Tunuyán,Open-Meteo ukmo_global_deterministic_10km,lluvia_intensa,0,0
+2026-12-11,Tunuyán,Open-Meteo ukmo_global_deterministic_10km,tormenta,0,0
+2026-12-11,Tunuyán,Open-Meteo ukmo_global_deterministic_10km,granizo,0,0
+2026-12-11,Tunuyán,Open-Meteo ukmo_global_deterministic_10km,zonda,0,0
+2026-12-11,Tunuyán,Open-Meteo ukmo_global_deterministic_10km,viento_fuerte,0,0
+2026-12-11,Tunuyán,Open-Meteo ukmo_global_deterministic_10km,nieve,0,0
+2026-12-11,San Carlos,Open-Meteo ukmo_global_deterministic_10km,helada,0,0
+2026-12-11,San Carlos,Open-Meteo ukmo_global_deterministic_10km,calor,0,0
+2026-12-11,San Carlos,Open-Meteo ukmo_global_deterministic_10km,lluvia,1,0
+2026-12-11,San Carlos,Open-Meteo ukmo_global_deterministic_10km,lluvia_intensa,0,0
+2026-12-11,San Carlos,Open-Meteo ukmo_global_deterministic_10km,tormenta,0,0
+2026-12-11,San Carlos,Open-Meteo ukmo_global_deterministic_10km,granizo,0,0
+2026-12-11,San Carlos,Open-Meteo ukmo_global_deterministic_10km,zonda,0,0
+2026-12-11,San Carlos,Open-Meteo ukmo_global_deterministic_10km,viento_fuerte,0,0
+2026-12-11,San Carlos,Open-Meteo ukmo_global_deterministic_10km,nieve,0,0
+2026-12-11,San Rafael,Open-Meteo ukmo_global_deterministic_10km,tormenta,0,0
+2026-12-11,San Rafael,Open-Meteo ukmo_global_deterministic_10km,granizo,0,0
+2026-12-11,General Alvear,Open-Meteo ukmo_global_deterministic_10km,tormenta,0,1
+2026-12-11,General Alvear,Open-Meteo ukmo_global_deterministic_10km,granizo,0,0
+2026-12-11,Malargüe,Open-Meteo ukmo_global_deterministic_10km,tormenta,0,0
+2026-12-11,Malargüe,Open-Meteo ukmo_global_deterministic_10km,granizo,0,0
+2026-12-11,Capital,Open-Meteo knmi,tormenta,0,1
+2026-12-11,Capital,Open-Meteo knmi,granizo,0,0
+2026-12-11,Godoy Cruz,Open-Meteo knmi,tormenta,0,1
+2026-12-11,Godoy Cruz,Open-Meteo knmi,granizo,0,0
+2026-12-11,Guaymallén,Open-Meteo knmi,tormenta,1,1
+2026-12-11,Guaymallén,Open-Meteo knmi,granizo,0,0
+2026-12-11,Las Heras,Open-Meteo knmi,tormenta,0,1
+2026-12-11,Las Heras,Open-Meteo knmi,granizo,0,0
+2026-12-11,Luján de Cuyo,Open-Meteo knmi,tormenta,0,1
+2026-12-11,Luján de Cuyo,Open-Meteo knmi,granizo,0,0
+2026-12-11,Maipú,Open-Meteo knmi,helada,0,0
+2026-12-11,Maipú,Open-Meteo knmi,calor,0,0
+2026-12-11,Maipú,Open-Meteo knmi,lluvia,1,0
+2026-12-11,Maipú,Open-Meteo knmi,lluvia_intensa,0,0
+2026-12-11,Maipú,Open-Meteo knmi,tormenta,0,1
+2026-12-11,Maipú,Open-Meteo knmi,granizo,0,0
+2026-12-11,Maipú,Open-Meteo knmi,zonda,0,0
+2026-12-11,Maipú,Open-Meteo knmi,viento_fuerte,0,0
+2026-12-11,Maipú,Open-Meteo knmi,nieve,0,0
+2026-12-11,Lavalle,Open-Meteo knmi,tormenta,0,0
+2026-12-11,Lavalle,Open-Meteo knmi,granizo,0,0
+2026-12-11,San Martín,Open-Meteo knmi,tormenta,0,0
+2026-12-11,San Martín,Open-Meteo knmi,granizo,0,0
+2026-12-11,Junín,Open-Meteo knmi,tormenta,0,0
+2026-12-11,Junín,Open-Meteo knmi,granizo,0,0
+2026-12-11,Rivadavia,Open-Meteo knmi,tormenta,0,1
+2026-12-11,Rivadavia,Open-Meteo knmi,granizo,0,0
+2026-12-11,Santa Rosa,Open-Meteo knmi,tormenta,0,0
+2026-12-11,Santa Rosa,Open-Meteo knmi,granizo,0,0
+2026-12-11,La Paz,Open-Meteo knmi,tormenta,1,1
+2026-12-11,La Paz,Open-Meteo knmi,granizo,0,0
+2026-12-11,Tupungato,Open-Meteo knmi,helada,0,0
+2026-12-11,Tupungato,Open-Meteo knmi,calor,0,0
+2026-12-11,Tupungato,Open-Meteo knmi,lluvia,1,1
+2026-12-11,Tupungato,Open-Meteo knmi,lluvia_intensa,1,0
+2026-12-11,Tupungato,Open-Meteo knmi,tormenta,0,0
+2026-12-11,Tupungato,Open-Meteo knmi,granizo,0,0
+2026-12-11,Tupungato,Open-Meteo knmi,zonda,0,0
+2026-12-11,Tupungato,Open-Meteo knmi,viento_fuerte,0,0
+2026-12-11,Tupungato,Open-Meteo knmi,nieve,0,0
+2026-12-11,Tunuyán,Open-Meteo knmi,helada,0,0
+2026-12-11,Tunuyán,Open-Meteo knmi,calor,0,0
+2026-12-11,Tunuyán,Open-Meteo knmi,lluvia,1,0
+2026-12-11,Tunuyán,Open-Meteo knmi,lluvia_intensa,0,0
+2026-12-11,Tunuyán,Open-Meteo knmi,tormenta,0,0
+2026-12-11,Tunuyán,Open-Meteo knmi,granizo,0,0
+2026-12-11,Tunuyán,Open-Meteo knmi,zonda,0,0
+2026-12-11,Tunuyán,Open-Meteo knmi,viento_fuerte,0,0
+2026-12-11,Tunuyán,Open-Meteo knmi,nieve,0,0
+2026-12-11,San Carlos,Open-Meteo knmi,helada,0,0
+2026-12-11,San Carlos,Open-Meteo knmi,calor,0,0
+2026-12-11,San Carlos,Open-Meteo knmi,lluvia,1,0
+2026-12-11,San Carlos,Open-Meteo knmi,lluvia_intensa,1,0
+2026-12-11,San Carlos,Open-Meteo knmi,tormenta,1,0
+2026-12-11,San Carlos,Open-Meteo knmi,granizo,0,0
+2026-12-11,San Carlos,Open-Meteo knmi,zonda,0,0
+2026-12-11,San Carlos,Open-Meteo knmi,viento_fuerte,0,0
+2026-12-11,San Carlos,Open-Meteo knmi,nieve,0,0
+2026-12-11,San Rafael,Open-Meteo knmi,tormenta,0,0
+2026-12-11,San Rafael,Open-Meteo knmi,granizo,0,0
+2026-12-11,General Alvear,Open-Meteo knmi,tormenta,0,1
+2026-12-11,General Alvear,Open-Meteo knmi,granizo,0,0
+2026-12-11,Malargüe,Open-Meteo knmi,tormenta,1,0
+2026-12-11,Malargüe,Open-Meteo knmi,granizo,0,0
+2026-12-11,Capital,Open-Meteo dmi,tormenta,0,1
+2026-12-11,Capital,Open-Meteo dmi,granizo,0,0
+2026-12-11,Godoy Cruz,Open-Meteo dmi,tormenta,0,1
+2026-12-11,Godoy Cruz,Open-Meteo dmi,granizo,0,0
+2026-12-11,Guaymallén,Open-Meteo dmi,tormenta,1,1
+2026-12-11,Guaymallén,Open-Meteo dmi,granizo,0,0
+2026-12-11,Las Heras,Open-Meteo dmi,tormenta,0,1
+2026-12-11,Las Heras,Open-Meteo dmi,granizo,0,0
+2026-12-11,Luján de Cuyo,Open-Meteo dmi,tormenta,0,1
+2026-12-11,Luján de Cuyo,Open-Meteo dmi,granizo,0,0
+2026-12-11,Maipú,Open-Meteo dmi,helada,0,0
+2026-12-11,Maipú,Open-Meteo dmi,calor,0,0
+2026-12-11,Maipú,Open-Meteo dmi,lluvia,1,0
+2026-12-11,Maipú,Open-Meteo dmi,lluvia_intensa,0,0
+2026-12-11,Maipú,Open-Meteo dmi,tormenta,0,1
+2026-12-11,Maipú,Open-Meteo dmi,granizo,0,0
+2026-12-11,Maipú,Open-Meteo dmi,zonda,0,0
+2026-12-11,Maipú,Open-Meteo dmi,viento_fuerte,0,0
+2026-12-11,Maipú,Open-Meteo dmi,nieve,0,0
+2026-12-11,Lavalle,Open-Meteo dmi,tormenta,0,0
+2026-12-11,Lavalle,Open-Meteo dmi,granizo,0,0
+2026-12-11,San Martín,Open-Meteo dmi,tormenta,0,0
+2026-12-11,San Martín,Open-Meteo dmi,granizo,0,0
+2026-12-11,Junín,Open-Meteo dmi,tormenta,0,0
+2026-12-11,Junín,Open-Meteo dmi,granizo,0,0
+2026-12-11,Rivadavia,Open-Meteo dmi,tormenta,0,1
+2026-12-11,Rivadavia,Open-Meteo dmi,granizo,0,0
+2026-12-11,Santa Rosa,Open-Meteo dmi,tormenta,0,0
+2026-12-11,Santa Rosa,Open-Meteo dmi,granizo,0,0
+2026-12-11,La Paz,Open-Meteo dmi,tormenta,1,1
+2026-12-11,La Paz,Open-Meteo dmi,granizo,0,0
+2026-12-11,Tupungato,Open-Meteo dmi,helada,0,0
+2026-12-11,Tupungato,Open-Meteo dmi,calor,0,0
+2026-12-11,Tupungato,Open-Meteo dmi,lluvia,1,1
+2026-12-11,Tupungato,Open-Meteo dmi,lluvia_intensa,1,0
+2026-12-11,Tupungato,Open-Meteo dmi,tormenta,0,0
+2026-12-11,Tupungato,Open-Meteo dmi,granizo,0,0
+2026-12-11,Tupungato,Open-Meteo dmi,zonda,0,0
+2026-12-11,Tupungato,Open-Meteo dmi,viento_fuerte,0,0
+2026-12-11,Tupungato,Open-Meteo dmi,nieve,0,0
+2026-12-11,Tunuyán,Open-Meteo dmi,helada,0,0
+2026-12-11,Tunuyán,Open-Meteo dmi,calor,0,0
+2026-12-11,Tunuyán,Open-Meteo dmi,lluvia,1,0
+2026-12-11,Tunuyán,Open-Meteo dmi,lluvia_intensa,0,0
+2026-12-11,Tunuyán,Open-Meteo dmi,tormenta,0,0
+2026-12-11,Tunuyán,Open-Meteo dmi,granizo,0,0
+2026-12-11,Tunuyán,Open-Meteo dmi,zonda,0,0
+2026-12-11,Tunuyán,Open-Meteo dmi,viento_fuerte,0,0
+2026-12-11,Tunuyán,Open-Meteo dmi,nieve,0,0
+2026-12-11,San Carlos,Open-Meteo dmi,helada,0,0
+2026-12-11,San Carlos,Open-Meteo dmi,calor,0,0
+2026-12-11,San Carlos,Open-Meteo dmi,lluvia,1,0
+2026-12-11,San Carlos,Open-Meteo dmi,lluvia_intensa,1,0
+2026-12-11,San Carlos,Open-Meteo dmi,tormenta,1,0
+2026-12-11,San Carlos,Open-Meteo dmi,granizo,0,0
+2026-12-11,San Carlos,Open-Meteo dmi,zonda,0,0
+2026-12-11,San Carlos,Open-Meteo dmi,viento_fuerte,0,0
+2026-12-11,San Carlos,Open-Meteo dmi,nieve,0,0
+2026-12-11,San Rafael,Open-Meteo dmi,tormenta,0,0
+2026-12-11,San Rafael,Open-Meteo dmi,granizo,0,0
+2026-12-11,General Alvear,Open-Meteo dmi,tormenta,0,1
+2026-12-11,General Alvear,Open-Meteo dmi,granizo,0,0
+2026-12-11,Malargüe,Open-Meteo dmi,tormenta,1,0
+2026-12-11,Malargüe,Open-Meteo dmi,granizo,0,0
+2026-12-11,Capital,Open-Meteo metno,tormenta,0,1
+2026-12-11,Capital,Open-Meteo metno,granizo,0,0
+2026-12-11,Godoy Cruz,Open-Meteo metno,tormenta,0,1
+2026-12-11,Godoy Cruz,Open-Meteo metno,granizo,0,0
+2026-12-11,Guaymallén,Open-Meteo metno,tormenta,1,1
+2026-12-11,Guaymallén,Open-Meteo metno,granizo,0,0
+2026-12-11,Las Heras,Open-Meteo metno,tormenta,0,1
+2026-12-11,Las Heras,Open-Meteo metno,granizo,0,0
+2026-12-11,Luján de Cuyo,Open-Meteo metno,tormenta,0,1
+2026-12-11,Luján de Cuyo,Open-Meteo metno,granizo,0,0
+2026-12-11,Maipú,Open-Meteo metno,helada,0,0
+2026-12-11,Maipú,Open-Meteo metno,calor,0,0
+2026-12-11,Maipú,Open-Meteo metno,lluvia,1,0
+2026-12-11,Maipú,Open-Meteo metno,lluvia_intensa,0,0
+2026-12-11,Maipú,Open-Meteo metno,tormenta,0,1
+2026-12-11,Maipú,Open-Meteo metno,granizo,0,0
+2026-12-11,Maipú,Open-Meteo metno,zonda,0,0
+2026-12-11,Maipú,Open-Meteo metno,viento_fuerte,0,0
+2026-12-11,Maipú,Open-Meteo metno,nieve,0,0
+2026-12-11,Lavalle,Open-Meteo metno,tormenta,0,0
+2026-12-11,Lavalle,Open-Meteo metno,granizo,0,0
+2026-12-11,San Martín,Open-Meteo metno,tormenta,0,0
+2026-12-11,San Martín,Open-Meteo metno,granizo,0,0
+2026-12-11,Junín,Open-Meteo metno,tormenta,0,0
+2026-12-11,Junín,Open-Meteo metno,granizo,0,0
+2026-12-11,Rivadavia,Open-Meteo metno,tormenta,0,1
+2026-12-11,Rivadavia,Open-Meteo metno,granizo,0,0
+2026-12-11,Santa Rosa,Open-Meteo metno,tormenta,0,0
+2026-12-11,Santa Rosa,Open-Meteo metno,granizo,0,0
+2026-12-11,La Paz,Open-Meteo metno,tormenta,1,1
+2026-12-11,La Paz,Open-Meteo metno,granizo,0,0
+2026-12-11,Tupungato,Open-Meteo metno,helada,0,0
+2026-12-11,Tupungato,Open-Meteo metno,calor,0,0
+2026-12-11,Tupungato,Open-Meteo metno,lluvia,1,1
+2026-12-11,Tupungato,Open-Meteo metno,lluvia_intensa,1,0
+2026-12-11,Tupungato,Open-Meteo metno,tormenta,0,0
+2026-12-11,Tupungato,Open-Meteo metno,granizo,0,0
+2026-12-11,Tupungato,Open-Meteo metno,zonda,0,0
+2026-12-11,Tupungato,Open-Meteo metno,viento_fuerte,0,0
+2026-12-11,Tupungato,Open-Meteo metno,nieve,0,0
+2026-12-11,Tunuyán,Open-Meteo metno,helada,0,0
+2026-12-11,Tunuyán,Open-Meteo metno,calor,0,0
+2026-12-11,Tunuyán,Open-Meteo metno,lluvia,1,0
+2026-12-11,Tunuyán,Open-Meteo metno,lluvia_intensa,0,0
+2026-12-11,Tunuyán,Open-Meteo metno,tormenta,0,0
+2026-12-11,Tunuyán,Open-Meteo metno,granizo,0,0
+2026-12-11,Tunuyán,Open-Meteo metno,zonda,0,0
+2026-12-11,Tunuyán,Open-Meteo metno,viento_fuerte,0,0
+2026-12-11,Tunuyán,Open-Meteo metno,nieve,0,0
+2026-12-11,San Carlos,Open-Meteo metno,helada,0,0
+2026-12-11,San Carlos,Open-Meteo metno,calor,0,0
+2026-12-11,San Carlos,Open-Meteo metno,lluvia,1,0
+2026-12-11,San Carlos,Open-Meteo metno,lluvia_intensa,1,0
+2026-12-11,San Carlos,Open-Meteo metno,tormenta,1,0
+2026-12-11,San Carlos,Open-Meteo metno,granizo,0,0
+2026-12-11,San Carlos,Open-Meteo metno,zonda,0,0
+2026-12-11,San Carlos,Open-Meteo metno,viento_fuerte,0,0
+2026-12-11,San Carlos,Open-Meteo metno,nieve,0,0
+2026-12-11,San Rafael,Open-Meteo metno,tormenta,0,0
+2026-12-11,San Rafael,Open-Meteo metno,granizo,0,0
+2026-12-11,General Alvear,Open-Meteo metno,tormenta,0,1
+2026-12-11,General Alvear,Open-Meteo metno,granizo,0,0
+2026-12-11,Malargüe,Open-Meteo metno,tormenta,1,0
+2026-12-11,Malargüe,Open-Meteo metno,granizo,0,0
+2026-12-11,Capital,Tiempo Campero,tormenta,0,1
+2026-12-11,Capital,Tiempo Campero,granizo,0,0
+2026-12-11,Godoy Cruz,Tiempo Campero,tormenta,0,1
+2026-12-11,Godoy Cruz,Tiempo Campero,granizo,0,0
+2026-12-11,Guaymallén,Tiempo Campero,tormenta,0,1
+2026-12-11,Guaymallén,Tiempo Campero,granizo,0,0
+2026-12-11,Las Heras,Tiempo Campero,tormenta,0,1
+2026-12-11,Las Heras,Tiempo Campero,granizo,0,0
+2026-12-11,Luján de Cuyo,Tiempo Campero,tormenta,0,1
+2026-12-11,Luján de Cuyo,Tiempo Campero,granizo,0,0
+2026-12-11,Maipú,Tiempo Campero,helada,0,0
+2026-12-11,Maipú,Tiempo Campero,calor,0,0
+2026-12-11,Maipú,Tiempo Campero,lluvia,0,0
+2026-12-11,Maipú,Tiempo Campero,lluvia_intensa,0,0
+2026-12-11,Maipú,Tiempo Campero,tormenta,0,1
+2026-12-11,Maipú,Tiempo Campero,granizo,0,0
+2026-12-11,Maipú,Tiempo Campero,zonda,0,0
+2026-12-11,Maipú,Tiempo Campero,viento_fuerte,0,0
+2026-12-11,Maipú,Tiempo Campero,nieve,0,0
+2026-12-11,Lavalle,Tiempo Campero,tormenta,0,0
+2026-12-11,Lavalle,Tiempo Campero,granizo,0,0
+2026-12-11,San Martín,Tiempo Campero,tormenta,0,0
+2026-12-11,San Martín,Tiempo Campero,granizo,0,0
+2026-12-11,Junín,Tiempo Campero,tormenta,0,0
+2026-12-11,Junín,Tiempo Campero,granizo,0,0
+2026-12-11,Rivadavia,Tiempo Campero,tormenta,0,1
+2026-12-11,Rivadavia,Tiempo Campero,granizo,0,0
+2026-12-11,Santa Rosa,Tiempo Campero,tormenta,0,0
+2026-12-11,Santa Rosa,Tiempo Campero,granizo,0,0
+2026-12-11,La Paz,Tiempo Campero,tormenta,0,1
+2026-12-11,La Paz,Tiempo Campero,granizo,0,0
+2026-12-11,Tupungato,Tiempo Campero,helada,0,0
+2026-12-11,Tupungato,Tiempo Campero,calor,0,0
+2026-12-11,Tupungato,Tiempo Campero,lluvia,1,1
+2026-12-11,Tupungato,Tiempo Campero,lluvia_intensa,0,0
+2026-12-11,Tupungato,Tiempo Campero,tormenta,0,0
+2026-12-11,Tupungato,Tiempo Campero,granizo,0,0
+2026-12-11,Tupungato,Tiempo Campero,zonda,0,0
+2026-12-11,Tupungato,Tiempo Campero,viento_fuerte,0,0
+2026-12-11,Tupungato,Tiempo Campero,nieve,0,0
+2026-12-11,Tunuyán,Tiempo Campero,helada,0,0
+2026-12-11,Tunuyán,Tiempo Campero,calor,0,0
+2026-12-11,Tunuyán,Tiempo Campero,lluvia,1,0
+2026-12-11,Tunuyán,Tiempo Campero,lluvia_intensa,0,0
+2026-12-11,Tunuyán,Tiempo Campero,tormenta,0,0
+2026-12-11,Tunuyán,Tiempo Campero,granizo,0,0
+2026-12-11,Tunuyán,Tiempo Campero,zonda,0,0
+2026-12-11,Tunuyán,Tiempo Campero,viento_fuerte,0,0
+2026-12-11,Tunuyán,Tiempo Campero,nieve,0,0
+2026-12-11,San Carlos,Tiempo Campero,helada,0,0
+2026-12-11,San Carlos,Tiempo Campero,calor,0,0
+2026-12-11,San Carlos,Tiempo Campero,lluvia,0,0
+2026-12-11,San Carlos,Tiempo Campero,lluvia_intensa,0,0
+2026-12-11,San Carlos,Tiempo Campero,tormenta,0,0
+2026-12-11,San Carlos,Tiempo Campero,granizo,0,0
+2026-12-11,San Carlos,Tiempo Campero,zonda,0,0
+2026-12-11,San Carlos,Tiempo Campero,viento_fuerte,0,0
+2026-12-11,San Carlos,Tiempo Campero,nieve,0,0
+2026-12-11,San Rafael,Tiempo Campero,tormenta,0,0
+2026-12-11,San Rafael,Tiempo Campero,granizo,0,0
+2026-12-11,General Alvear,Tiempo Campero,tormenta,0,1
+2026-12-11,General Alvear,Tiempo Campero,granizo,0,0
+2026-12-11,Malargüe,Tiempo Campero,tormenta,0,0
+2026-12-11,Malargüe,Tiempo Campero,granizo,0,0
+2026-12-11,Capital,MET Norway,tormenta,0,1
+2026-12-11,Capital,MET Norway,granizo,0,0
+2026-12-11,Godoy Cruz,MET Norway,tormenta,0,1
+2026-12-11,Godoy Cruz,MET Norway,granizo,0,0
+2026-12-11,Guaymallén,MET Norway,tormenta,0,1
+2026-12-11,Guaymallén,MET Norway,granizo,0,0
+2026-12-11,Las Heras,MET Norway,tormenta,0,1
+2026-12-11,Las Heras,MET Norway,granizo,0,0
+2026-12-11,Luján de Cuyo,MET Norway,tormenta,0,1
+2026-12-11,Luján de Cuyo,MET Norway,granizo,0,0
+2026-12-11,Maipú,MET Norway,helada,0,0
+2026-12-11,Maipú,MET Norway,calor,0,0
+2026-12-11,Maipú,MET Norway,lluvia,1,0
+2026-12-11,Maipú,MET Norway,lluvia_intensa,0,0
+2026-12-11,Maipú,MET Norway,tormenta,0,1
+2026-12-11,Maipú,MET Norway,granizo,0,0
+2026-12-11,Maipú,MET Norway,zonda,0,0
+2026-12-11,Maipú,MET Norway,viento_fuerte,0,0
+2026-12-11,Maipú,MET Norway,nieve,0,0
+2026-12-11,Lavalle,MET Norway,tormenta,0,0
+2026-12-11,Lavalle,MET Norway,granizo,0,0
+2026-12-11,San Martín,MET Norway,tormenta,0,0
+2026-12-11,San Martín,MET Norway,granizo,0,0
+2026-12-11,Junín,MET Norway,tormenta,0,0
+2026-12-11,Junín,MET Norway,granizo,0,0
+2026-12-11,Rivadavia,MET Norway,tormenta,0,1
+2026-12-11,Rivadavia,MET Norway,granizo,0,0
+2026-12-11,Santa Rosa,MET Norway,tormenta,0,0
+2026-12-11,Santa Rosa,MET Norway,granizo,0,0
+2026-12-11,La Paz,MET Norway,tormenta,0,1
+2026-12-11,La Paz,MET Norway,granizo,0,0
+2026-12-11,Tupungato,MET Norway,helada,0,0
+2026-12-11,Tupungato,MET Norway,calor,0,0
+2026-12-11,Tupungato,MET Norway,lluvia,1,1
+2026-12-11,Tupungato,MET Norway,lluvia_intensa,1,0
+2026-12-11,Tupungato,MET Norway,tormenta,0,0
+2026-12-11,Tupungato,MET Norway,granizo,0,0
+2026-12-11,Tupungato,MET Norway,zonda,0,0
+2026-12-11,Tupungato,MET Norway,viento_fuerte,0,0
+2026-12-11,Tupungato,MET Norway,nieve,0,0
+2026-12-11,Tunuyán,MET Norway,helada,0,0
+2026-12-11,Tunuyán,MET Norway,calor,0,0
+2026-12-11,Tunuyán,MET Norway,lluvia,1,0
+2026-12-11,Tunuyán,MET Norway,lluvia_intensa,1,0
+2026-12-11,Tunuyán,MET Norway,tormenta,0,0
+2026-12-11,Tunuyán,MET Norway,granizo,0,0
+2026-12-11,Tunuyán,MET Norway,zonda,0,0
+2026-12-11,Tunuyán,MET Norway,viento_fuerte,0,0
+2026-12-11,Tunuyán,MET Norway,nieve,0,0
+2026-12-11,San Carlos,MET Norway,helada,0,0
+2026-12-11,San Carlos,MET Norway,calor,0,0
+2026-12-11,San Carlos,MET Norway,lluvia,1,0
+2026-12-11,San Carlos,MET Norway,lluvia_intensa,0,0
+2026-12-11,San Carlos,MET Norway,tormenta,0,0
+2026-12-11,San Carlos,MET Norway,granizo,0,0
+2026-12-11,San Carlos,MET Norway,zonda,0,0
+2026-12-11,San Carlos,MET Norway,viento_fuerte,0,0
+2026-12-11,San Carlos,MET Norway,nieve,0,0
+2026-12-11,San Rafael,MET Norway,tormenta,0,0
+2026-12-11,San Rafael,MET Norway,granizo,0,0
+2026-12-11,General Alvear,MET Norway,tormenta,0,1
+2026-12-11,General Alvear,MET Norway,granizo,0,0
+2026-12-11,Malargüe,MET Norway,tormenta,0,0
+2026-12-11,Malargüe,MET Norway,granizo,0,0
+2026-12-11,Capital,SMN (WRF),tormenta,0,1
+2026-12-11,Capital,SMN (WRF),granizo,0,0
+2026-12-11,Godoy Cruz,SMN (WRF),tormenta,0,1
+2026-12-11,Godoy Cruz,SMN (WRF),granizo,0,0
+2026-12-11,Guaymallén,SMN (WRF),tormenta,0,1
+2026-12-11,Guaymallén,SMN (WRF),granizo,0,0
+2026-12-11,Las Heras,SMN (WRF),tormenta,0,1
+2026-12-11,Las Heras,SMN (WRF),granizo,0,0
+2026-12-11,Luján de Cuyo,SMN (WRF),tormenta,0,1
+2026-12-11,Luján de Cuyo,SMN (WRF),granizo,0,0
+2026-12-11,Maipú,SMN (WRF),helada,0,0
+2026-12-11,Maipú,SMN (WRF),calor,0,0
+2026-12-11,Maipú,SMN (WRF),lluvia,1,0
+2026-12-11,Maipú,SMN (WRF),lluvia_intensa,0,0
+2026-12-11,Maipú,SMN (WRF),tormenta,0,1
+2026-12-11,Maipú,SMN (WRF),granizo,0,0
+2026-12-11,Maipú,SMN (WRF),zonda,0,0
+2026-12-11,Maipú,SMN (WRF),viento_fuerte,0,0
+2026-12-11,Maipú,SMN (WRF),nieve,0,0
+2026-12-11,Lavalle,SMN (WRF),tormenta,0,0
+2026-12-11,Lavalle,SMN (WRF),granizo,0,0
+2026-12-11,San Martín,SMN (WRF),tormenta,0,0
+2026-12-11,San Martín,SMN (WRF),granizo,0,0
+2026-12-11,Junín,SMN (WRF),tormenta,0,0
+2026-12-11,Junín,SMN (WRF),granizo,0,0
+2026-12-11,Rivadavia,SMN (WRF),tormenta,0,1
+2026-12-11,Rivadavia,SMN (WRF),granizo,0,0
+2026-12-11,Santa Rosa,SMN (WRF),tormenta,0,0
+2026-12-11,Santa Rosa,SMN (WRF),granizo,0,0
+2026-12-11,La Paz,SMN (WRF),tormenta,0,1
+2026-12-11,La Paz,SMN (WRF),granizo,0,0
+2026-12-11,Tupungato,SMN (WRF),helada,0,0
+2026-12-11,Tupungato,SMN (WRF),calor,0,0
+2026-12-11,Tupungato,SMN (WRF),lluvia,1,1
+2026-12-11,Tupungato,SMN (WRF),lluvia_intensa,0,0
+2026-12-11,Tupungato,SMN (WRF),tormenta,1,0
+2026-12-11,Tupungato,SMN (WRF),granizo,0,0
+2026-12-11,Tupungato,SMN (WRF),zonda,0,0
+2026-12-11,Tupungato,SMN (WRF),viento_fuerte,0,0
+2026-12-11,Tupungato,SMN (WRF),nieve,0,0
+2026-12-11,Tunuyán,SMN (WRF),helada,0,0
+2026-12-11,Tunuyán,SMN (WRF),calor,0,0
+2026-12-11,Tunuyán,SMN (WRF),lluvia,1,0
+2026-12-11,Tunuyán,SMN (WRF),lluvia_intensa,1,0
+2026-12-11,Tunuyán,SMN (WRF),tormenta,1,0
+2026-12-11,Tunuyán,SMN (WRF),granizo,0,0
+2026-12-11,Tunuyán,SMN (WRF),zonda,0,0
+2026-12-11,Tunuyán,SMN (WRF),viento_fuerte,0,0
+2026-12-11,Tunuyán,SMN (WRF),nieve,0,0
+2026-12-11,San Carlos,SMN (WRF),helada,0,0
+2026-12-11,San Carlos,SMN (WRF),calor,0,0
+2026-12-11,San Carlos,SMN (WRF),lluvia,1,0
+2026-12-11,San Carlos,SMN (WRF),lluvia_intensa,0,0
+2026-12-11,San Carlos,SMN (WRF),tormenta,0,0
+2026-12-11,San Carlos,SMN (WRF),granizo,0,0
+2026-12-11,San Carlos,SMN (WRF),zonda,0,0
+2026-12-11,San Carlos,SMN (WRF),viento_fuerte,0,0
+2026-12-11,San Carlos,SMN (WRF),nieve,0,0
+2026-12-11,San Rafael,SMN (WRF),tormenta,1,0
+2026-12-11,San Rafael,SMN (WRF),granizo,0,0
+2026-12-11,General Alvear,SMN (WRF),tormenta,1,1
+2026-12-11,General Alvear,SMN (WRF),granizo,0,0
+2026-12-11,Malargüe,SMN (WRF),tormenta,0,0
+2026-12-11,Malargüe,SMN (WRF),granizo,0,0

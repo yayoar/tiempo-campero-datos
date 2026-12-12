@@ -1,11 +1,10 @@
-# Duelo en tu casa — actualizado 11/12 23:25
+# Duelo en tu casa — actualizado 12/12 00:21
 
-- **Tiempo Campero**: 30 días medidos; acertó si llovía o no 26 de 30; error medio mínima 1.6°, máxima 1.4°.
+- **Tiempo Campero**: 31 días medidos; acertó si llovía o no 26 de 31; error medio mínima 1.6°, máxima 1.5°.
 - **The Weather Channel**: 6 días medidos; acertó si llovía o no 5 de 6; error medio mínima 3.7°, máxima 3.0°.
 
 | Día | Fuente | ¿Llueve? | mm | Horas de lluvia | Mín | Máx |
 |---|---|---|---|---|---|---|
-| 29/11 | Tiempo Campero | no (llovió: no) | 0.7 (medido 0) | — (medidas —) | 13.1 (10.5) | 35.1 (35.4) |
 | 30/11 | Tiempo Campero | no (llovió: no) | 4.2 (medido 0) | — (medidas —) | 15.2 (13.4) | 33.2 (33.9) |
 | 01/12 | Tiempo Campero | sí (llovió: no) | 11.5 (medido 0.5) | 20-24 h (medidas 23 h) | 14.8 (14.2) | 32.0 (33.1) |
 | 02/12 | Tiempo Campero | sí (llovió: sí) | 16.1 (medido 9.8) | 0-10 h (medidas 0-7 h, 8 h, 10 h) | 10.5 (8.8) | 22.1 (17.1) |
@@ -19,14 +18,15 @@
 | 09/12 | Tiempo Campero | no (llovió: no) | 2.6 (medido 0.8) | — (medidas 0-2 h) | 11.5 (13.0) | 29.1 (30.3) |
 | 09/12 | The Weather Channel | sí (llovió: no) | 4.3 (medido 0.8) | 0-3 h, 21-24 h (medidas 0-2 h) | 14.4 (13.0) | 26.1 (30.3) |
 | 10/12 | Tiempo Campero | sí (llovió: no) | 20.5 (medido 0.8) | 5 h, 7-11 h, 12-24 h (medidas 5 h, 7 h) | 14.1 (12.6) | 23.3 (24.0) |
+| 11/12 | Tiempo Campero | sí (llovió: no) | 7.6 (medido 0) | 0-3 h, 4 h, 7 h, 9-12 h, 19-22 h (medidas —) | 13.1 (12.4) | 22.9 (26.9) |
 
 ## Lo que viene
 
 | Día | Fuente | ¿Llueve? | mm | Horas | Mín | Máx | Tormenta |
 |---|---|---|---|---|---|---|---|
-| 11/12 | Tiempo Campero | Llueve | 4.2 | 0-10 h | 12.1 | 24.2 | 1 |
 | 12/12 | Tiempo Campero | Posible lluvia | 10.5 | 0-3 h, 4 h | 12.3 | 26.8 | 2 |
 | 13/12 | Tiempo Campero | Posible lluvia | 3.7 | — | 12.5 | 24.0 |  |
 | 14/12 | Tiempo Campero | no | 0.4 | — | 10.7 | 26.1 |  |
 | 15/12 | Tiempo Campero | no | 0.0 | — | 9.4 | 31.6 |  |
 | 16/12 | Tiempo Campero | no | 0.9 | — | 12.9 | 33.5 | 1 |
+| 17/12 | Tiempo Campero | no | 1.8 | — | 15.3 | 30.0 | 1 |
