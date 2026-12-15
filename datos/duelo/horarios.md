@@ -1,4 +1,4 @@
-# Horarios de los avisos contra el dato cada 5 minutos (actualizado 2026-12-14 01:28)
+# Horarios de los avisos contra el dato cada 5 minutos (actualizado 2026-12-15 07:54)
 
 Desde el 23/11/2026. Reglas de la app: 2026-11-16 (iguales a las del APK 0.35). Desfase: minutos entre el comienzo de la franja que mostraría la app y el momento en que la estación lo midió por primera vez (positivo = llegó después de lo avisado).
 El viento medido es la velocidad media (el dato cada 5 minutos no trae ráfaga).
@@ -10,7 +10,7 @@ El viento medido es la velocidad media (el dato cada 5 minutos no trae ráfaga).
 | Agua Amarga | calor | 3 | 1 | 0 | +27 |
 | Agua Amarga | lluvia | 7 | 6 | 1 | +248 |
 | Casas Viejas | calor | 3 | 2 | 0 | +53 |
-| Casas Viejas | lluvia | 7 | 7 | 0 | +42 |
+| Casas Viejas | lluvia | 7 | 7 | 1 | +42 |
 | Casas Viejas | viento | 0 | 1 | 2 | — |
 | Chacayes Alpasión | calor | 2 | 0 | 0 | +70 |
 | Chacayes Alpasión | lluvia | 9 | 3 | 0 | +515 |
@@ -37,7 +37,7 @@ El viento medido es la velocidad media (el dato cada 5 minutos no trae ráfaga).
 | Dubois | lluvia | 7 | 5 | 1 | +434 |
 | Dubois | viento | 0 | 2 | 0 | — |
 | El Cepillo | calor | 3 | 1 | 0 | -26 |
-| El Cepillo | lluvia | 7 | 6 | 0 | +106 |
+| El Cepillo | lluvia | 7 | 6 | 1 | +106 |
 | El Cepillo | viento | 0 | 1 | 1 | — |
 | El Peral | calor | 2 | 1 | 1 | +79 |
 | El Peral | lluvia | 4 | 6 | 0 | +394 |
@@ -51,7 +51,7 @@ El viento medido es la velocidad media (el dato cada 5 minutos no trae ráfaga).
 | La Estacada | lluvia | 4 | 7 | 0 | +14 |
 | La Estacada | viento | 0 | 2 | 0 | — |
 | Pareditas | calor | 3 | 0 | 0 | +12 |
-| Pareditas | lluvia | 5 | 5 | 2 | +26 |
+| Pareditas | lluvia | 5 | 5 | 3 | +26 |
 | Pareditas | viento | 0 | 1 | 3 | — |
 | Tunuyán | calor | 7 | 0 | 1 | -64 |
 | Tunuyán | calor_extremo | 1 | 0 | 1 | -44 |
@@ -64,21 +64,21 @@ Por bloque de horas, el error con signo (+ = la app más caliente que lo medido)
 
 | Estación | 0–5 h | 6–11 h | 12–17 h | 18–23 h | Error sin signo | Horas |
 |---|---|---|---|---|---|---|
-| Agua Amarga | -0.6 | -1.8 | +0.9 | +1.0 | 1.8° | 371 |
-| Casas Viejas | -0.5 | -2.1 | +1.3 | +1.0 | 1.8° | 366 |
-| Chacayes Alpasión | -0.3 | -1.8 | +1.5 | +1.5 | 1.9° | 365 |
-| Chacayes El Carrizalejo | -0.3 | -1.6 | +2.5 | +1.9 | 2.2° | 354 |
-| Chacayes Piedra Negra | -0.4 | -2.1 | +0.9 | +1.0 | 1.7° | 362 |
-| Colonia Las Rosas | -1.1 | -3.9 | +0.7 | +1.9 | 2.7° | 353 |
-| Cordón del Plata | -0.7 | -2.0 | +1.0 | +1.3 | 2.0° | 367 |
-| Cruz Negra | -0.6 | -1.9 | +1.2 | +1.1 | 1.9° | 371 |
-| Dubois | -0.7 | -2.3 | +1.0 | +1.0 | 1.9° | 370 |
-| El Cepillo | -0.7 | -2.3 | +1.4 | +1.2 | 1.9° | 365 |
-| El Peral | -0.5 | -2.7 | +0.9 | +1.9 | 2.1° | 370 |
-| La Consulta | -0.3 | -1.9 | +1.2 | +1.2 | 1.8° | 365 |
-| La Estacada | -2.2 | -3.7 | -0.4 | -1.2 | 2.4° | 369 |
-| Pareditas | -0.8 | -2.0 | +1.5 | +1.2 | 1.8° | 367 |
-| Tunuyán | +0.2 | -2.5 | +0.5 | +1.4 | 2.1° | 373 |
+| Agua Amarga | -0.6 | -1.9 | +0.8 | +1.0 | 1.8° | 384 |
+| Casas Viejas | -0.5 | -2.1 | +1.2 | +1.0 | 1.8° | 379 |
+| Chacayes Alpasión | -0.4 | -1.8 | +1.5 | +1.5 | 1.8° | 379 |
+| Chacayes El Carrizalejo | -0.3 | -1.6 | +2.5 | +1.9 | 2.1° | 368 |
+| Chacayes Piedra Negra | -0.4 | -2.1 | +0.9 | +1.0 | 1.7° | 376 |
+| Colonia Las Rosas | -1.1 | -3.9 | +0.6 | +1.9 | 2.7° | 366 |
+| Cordón del Plata | -0.7 | -2.1 | +1.0 | +1.3 | 1.9° | 380 |
+| Cruz Negra | -0.6 | -2.0 | +1.2 | +1.1 | 1.9° | 384 |
+| Dubois | -0.7 | -2.4 | +1.0 | +1.0 | 1.9° | 383 |
+| El Cepillo | -0.7 | -2.3 | +1.4 | +1.2 | 1.9° | 379 |
+| El Peral | -0.5 | -2.7 | +0.8 | +1.9 | 2.1° | 383 |
+| La Consulta | -0.3 | -1.9 | +1.2 | +1.2 | 1.8° | 378 |
+| La Estacada | -2.1 | -3.7 | -0.4 | -1.2 | 2.4° | 382 |
+| Pareditas | -0.7 | -2.0 | +1.4 | +1.2 | 1.7° | 377 |
+| Tunuyán | +0.2 | -2.5 | +0.4 | +1.4 | 2.1° | 386 |
 
 ## Casos
 
@@ -437,3 +437,6 @@ Por bloque de horas, el error con signo (+ = la app más caliente que lo medido)
 | 2026-12-13 | El Cepillo | lluvia | 00–20 h | 17:45–17:45 | 1065 | acierto |
 | 2026-12-13 | Chacayes Piedra Negra | lluvia | 17–22 h | — | — | falsa alarma |
 | 2026-12-13 | Chacayes Alpasión | lluvia | 07–23 h | — | — | falsa alarma |
+| 2026-12-14 | Casas Viejas | lluvia | — | 11:08–11:08 | — | no avisado |
+| 2026-12-14 | Pareditas | lluvia | — | 10:18–10:18 | — | no avisado |
+| 2026-12-14 | El Cepillo | lluvia | — | 11:40–11:40 | — | no avisado |

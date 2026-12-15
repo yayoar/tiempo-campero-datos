@@ -1,6 +1,6 @@
-# Umbrales por estación — seguimiento (actualizado 2026-12-14 01:28)
+# Umbrales por estación — seguimiento (actualizado 2026-12-15 07:54)
 
-Días nuevos medidos desde el 25/11/2026: 19. Reglas de la app: 2026-11-16 (iguales a las del APK 0.35).
+Días nuevos medidos desde el 25/11/2026: 20. Reglas de la app: 2026-11-16 (iguales a las del APK 0.35).
 Efectividad = aciertos / (aciertos + falsas alarmas + no avisados). Confirmado: 10 casos o más, 5 puntos más de efectividad, no más no avisados y no más de un 5% de falsas alarmas extra (o 1 si son pocas). La app hoy no admite umbrales por estación: lo confirmado queda para un APK nuevo, y se decide con Yayo.
 
 ## Candidatos
