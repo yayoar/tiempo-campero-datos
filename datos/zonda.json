@@ -1,25 +1,7 @@
 {
- "actualizado": "2026-12-15T15:40:51Z",
+ "actualizado": "2026-12-16T09:38:49Z",
  "version": 1,
  "dias": {
-  "2026-12-14": {
-   "producto": "manana",
-   "generado": "2026-12-14T09:39:34Z",
-   "zonas": {
-    "norte": {
-     "nivel": 0,
-     "puntaje": null
-    },
-    "sur": {
-     "nivel": 0,
-     "puntaje": null
-    },
-    "valle": {
-     "nivel": 0,
-     "puntaje": null
-    }
-   }
-  },
   "2026-12-15": {
    "producto": "manana",
    "generado": "2026-12-15T15:40:51Z",
@@ -35,6 +17,24 @@
     "valle": {
      "nivel": 0,
      "puntaje": 0.113
+    }
+   }
+  },
+  "2026-12-16": {
+   "producto": "manana",
+   "generado": "2026-12-16T09:38:49Z",
+   "zonas": {
+    "norte": {
+     "nivel": 0,
+     "puntaje": 0.205
+    },
+    "sur": {
+     "nivel": 0,
+     "puntaje": 0.205
+    },
+    "valle": {
+     "nivel": 0,
+     "puntaje": 0.226
     }
    }
   }
