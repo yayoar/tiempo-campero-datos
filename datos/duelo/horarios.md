@@ -1,4 +1,4 @@
-# Horarios de los avisos contra el dato cada 5 minutos (actualizado 2026-12-15 07:54)
+# Horarios de los avisos contra el dato cada 5 minutos (actualizado 2026-12-16 03:40)
 
 Desde el 23/11/2026. Reglas de la app: 2026-11-16 (iguales a las del APK 0.35). Desfase: minutos entre el comienzo de la franja que mostraría la app y el momento en que la estación lo midió por primera vez (positivo = llegó después de lo avisado).
 El viento medido es la velocidad media (el dato cada 5 minutos no trae ráfaga).
@@ -64,21 +64,21 @@ Por bloque de horas, el error con signo (+ = la app más caliente que lo medido)
 
 | Estación | 0–5 h | 6–11 h | 12–17 h | 18–23 h | Error sin signo | Horas |
 |---|---|---|---|---|---|---|
-| Agua Amarga | -0.6 | -1.9 | +0.8 | +1.0 | 1.8° | 384 |
-| Casas Viejas | -0.5 | -2.1 | +1.2 | +1.0 | 1.8° | 379 |
-| Chacayes Alpasión | -0.4 | -1.8 | +1.5 | +1.5 | 1.8° | 379 |
-| Chacayes El Carrizalejo | -0.3 | -1.6 | +2.5 | +1.9 | 2.1° | 368 |
-| Chacayes Piedra Negra | -0.4 | -2.1 | +0.9 | +1.0 | 1.7° | 376 |
-| Colonia Las Rosas | -1.1 | -3.9 | +0.6 | +1.9 | 2.7° | 366 |
-| Cordón del Plata | -0.7 | -2.1 | +1.0 | +1.3 | 1.9° | 380 |
-| Cruz Negra | -0.6 | -2.0 | +1.2 | +1.1 | 1.9° | 384 |
-| Dubois | -0.7 | -2.4 | +1.0 | +1.0 | 1.9° | 383 |
-| El Cepillo | -0.7 | -2.3 | +1.4 | +1.2 | 1.9° | 379 |
-| El Peral | -0.5 | -2.7 | +0.8 | +1.9 | 2.1° | 383 |
-| La Consulta | -0.3 | -1.9 | +1.2 | +1.2 | 1.8° | 378 |
-| La Estacada | -2.1 | -3.7 | -0.4 | -1.2 | 2.4° | 382 |
-| Pareditas | -0.7 | -2.0 | +1.4 | +1.2 | 1.7° | 377 |
-| Tunuyán | +0.2 | -2.5 | +0.4 | +1.4 | 2.1° | 386 |
+| Agua Amarga | -0.6 | -2.0 | +0.8 | +1.0 | 1.8° | 394 |
+| Casas Viejas | -0.5 | -2.1 | +1.2 | +1.0 | 1.8° | 389 |
+| Chacayes Alpasión | -0.4 | -1.9 | +1.4 | +1.5 | 1.9° | 389 |
+| Chacayes El Carrizalejo | -0.3 | -1.8 | +2.4 | +1.9 | 2.2° | 378 |
+| Chacayes Piedra Negra | -0.3 | -2.2 | +0.9 | +1.0 | 1.8° | 386 |
+| Colonia Las Rosas | -1.1 | -3.9 | +0.6 | +1.9 | 2.7° | 376 |
+| Cordón del Plata | -0.7 | -2.2 | +1.0 | +1.3 | 2.0° | 390 |
+| Cruz Negra | -0.6 | -2.1 | +1.2 | +1.1 | 1.9° | 394 |
+| Dubois | -0.7 | -2.4 | +1.0 | +1.0 | 1.9° | 393 |
+| El Cepillo | -0.7 | -2.3 | +1.4 | +1.2 | 1.9° | 389 |
+| El Peral | -0.5 | -2.8 | +0.7 | +1.9 | 2.1° | 393 |
+| La Consulta | -0.3 | -1.9 | +1.2 | +1.2 | 1.8° | 388 |
+| La Estacada | -2.1 | -3.7 | -0.4 | -1.2 | 2.5° | 392 |
+| Pareditas | -0.7 | -2.0 | +1.4 | +1.2 | 1.7° | 387 |
+| Tunuyán | +0.2 | -2.6 | +0.4 | +1.4 | 2.1° | 396 |
 
 ## Casos
 
