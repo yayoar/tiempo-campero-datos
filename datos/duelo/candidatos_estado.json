@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-17 15:31",
+ "actualizado": "2026-12-18 15:12",
  "desde": "2026-11-25",
- "dias": 22,
+ "dias": 23,
  "reglas": "2026-11-16 (iguales a las del APK 0.35)",
  "candidatos": [
   {
@@ -273,9 +273,9 @@
    },
    "candidato_nuevos": {
     "aciertos": 4,
-    "falsas": 4,
+    "falsas": 5,
     "no_avisados": 1,
-    "efectividad": 0.444
+    "efectividad": 0.4
    },
    "estado": "faltan casos"
   },
@@ -369,9 +369,9 @@
    },
    "viento": {
     "aciertos": 2,
-    "falsas": 3,
+    "falsas": 4,
     "no_avisados": 1,
-    "efectividad": 0.333
+    "efectividad": 0.286
    }
   },
   "Chacayes Alpasión": {
@@ -500,8 +500,8 @@
    "viento": {
     "aciertos": 1,
     "falsas": 1,
-    "no_avisados": 0,
-    "efectividad": 0.5
+    "no_avisados": 1,
+    "efectividad": 0.333
    }
   },
   "Cruz Negra": {
@@ -520,8 +520,8 @@
    "calor": {
     "aciertos": 2,
     "falsas": 1,
-    "no_avisados": 1,
-    "efectividad": 0.5
+    "no_avisados": 2,
+    "efectividad": 0.4
    },
    "viento": {
     "aciertos": 0,
