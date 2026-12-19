@@ -1,4 +1,4 @@
-# Horarios de los avisos contra el dato cada 5 minutos (actualizado 2026-12-18 15:13)
+# Horarios de los avisos contra el dato cada 5 minutos (actualizado 2026-12-19 14:43)
 
 Desde el 23/11/2026. Reglas de la app: 2026-11-16 (iguales a las del APK 0.35). Desfase: minutos entre el comienzo de la franja que mostraría la app y el momento en que la estación lo midió por primera vez (positivo = llegó después de lo avisado).
 El viento medido es la velocidad media (el dato cada 5 minutos no trae ráfaga).
@@ -10,7 +10,7 @@ El viento medido es la velocidad media (el dato cada 5 minutos no trae ráfaga).
 | Agua Amarga | calor | 4 | 1 | 1 | +26 |
 | Agua Amarga | lluvia | 7 | 7 | 1 | +248 |
 | Casas Viejas | calor | 4 | 2 | 1 | +34 |
-| Casas Viejas | lluvia | 7 | 8 | 2 | +42 |
+| Casas Viejas | lluvia | 7 | 9 | 2 | +42 |
 | Casas Viejas | viento | 0 | 1 | 2 | — |
 | Chacayes Alpasión | calor | 2 | 0 | 1 | +70 |
 | Chacayes Alpasión | lluvia | 9 | 4 | 1 | +515 |
@@ -20,7 +20,7 @@ El viento medido es la velocidad media (el dato cada 5 minutos no trae ráfaga).
 | Chacayes Piedra Negra | calor | 4 | 1 | 3 | +10 |
 | Chacayes Piedra Negra | lluvia | 7 | 7 | 1 | +209 |
 | Chacayes Piedra Negra | viento | 0 | 0 | 1 | — |
-| Colonia Las Rosas | calor | 8 | 0 | 0 | -28 |
+| Colonia Las Rosas | calor | 9 | 0 | 0 | -27 |
 | Colonia Las Rosas | helada | 0 | 0 | 3 | — |
 | Colonia Las Rosas | lluvia | 5 | 6 | 0 | +79 |
 | Colonia Las Rosas | riesgo_helada | 0 | 0 | 3 | — |
@@ -29,33 +29,33 @@ El viento medido es la velocidad media (el dato cada 5 minutos no trae ráfaga).
 | Cordón del Plata | calor_extremo | 0 | 0 | 3 | — |
 | Cordón del Plata | lluvia | 6 | 5 | 1 | +154 |
 | Cordón del Plata | viento | 0 | 0 | 2 | — |
-| Cruz Negra | calor | 9 | 0 | 2 | -98 |
+| Cruz Negra | calor | 10 | 0 | 2 | -80 |
 | Cruz Negra | calor_extremo | 1 | 0 | 2 | +27 |
-| Cruz Negra | lluvia | 7 | 6 | 1 | +505 |
+| Cruz Negra | lluvia | 8 | 6 | 1 | +274 |
 | Cruz Negra | viento | 0 | 2 | 0 | — |
-| Dubois | calor | 7 | 0 | 1 | -31 |
-| Dubois | lluvia | 7 | 5 | 1 | +434 |
+| Dubois | calor | 7 | 1 | 1 | -31 |
+| Dubois | lluvia | 8 | 5 | 1 | +320 |
 | Dubois | viento | 0 | 2 | 1 | — |
 | El Cepillo | calor | 4 | 1 | 1 | -13 |
-| El Cepillo | lluvia | 7 | 7 | 1 | +106 |
+| El Cepillo | lluvia | 7 | 8 | 1 | +106 |
 | El Cepillo | viento | 0 | 1 | 1 | — |
 | El Peral | calor | 3 | 1 | 2 | +27 |
-| El Peral | lluvia | 4 | 6 | 0 | +394 |
+| El Peral | lluvia | 5 | 6 | 0 | +283 |
 | La Consulta | calor | 8 | 0 | 0 | +26 |
 | La Consulta | helada | 0 | 0 | 1 | — |
-| La Consulta | lluvia | 6 | 8 | 1 | +122 |
+| La Consulta | lluvia | 6 | 9 | 1 | +122 |
 | La Consulta | riesgo_helada | 0 | 0 | 1 | — |
 | La Consulta | viento | 0 | 1 | 0 | — |
-| La Estacada | calor | 9 | 0 | 0 | -59 |
+| La Estacada | calor | 10 | 0 | 0 | -50 |
 | La Estacada | calor_extremo | 0 | 1 | 1 | — |
-| La Estacada | lluvia | 4 | 7 | 1 | +14 |
+| La Estacada | lluvia | 4 | 7 | 2 | +14 |
 | La Estacada | viento | 0 | 2 | 0 | — |
 | Pareditas | calor | 3 | 0 | 1 | +12 |
-| Pareditas | lluvia | 5 | 5 | 3 | +26 |
+| Pareditas | lluvia | 5 | 6 | 3 | +26 |
 | Pareditas | viento | 0 | 1 | 3 | — |
-| Tunuyán | calor | 9 | 0 | 1 | -63 |
+| Tunuyán | calor | 10 | 0 | 1 | -37 |
 | Tunuyán | calor_extremo | 1 | 0 | 2 | -44 |
-| Tunuyán | lluvia | 4 | 6 | 0 | +360 |
+| Tunuyán | lluvia | 4 | 6 | 1 | +360 |
 | Tunuyán | viento | 0 | 2 | 0 | — |
 
 ## Temperatura hora por hora: error medio (pronóstico − medido, °C)
@@ -64,21 +64,21 @@ Por bloque de horas, el error con signo (+ = la app más caliente que lo medido)
 
 | Estación | 0–5 h | 6–11 h | 12–17 h | 18–23 h | Error sin signo | Horas |
 |---|---|---|---|---|---|---|
-| Agua Amarga | -0.5 | -2.1 | +0.8 | +1.1 | 1.8° | 440 |
-| Casas Viejas | -0.4 | -2.1 | +1.0 | +1.0 | 1.7° | 435 |
-| Chacayes Alpasión | -0.3 | -1.8 | +1.4 | +1.5 | 1.8° | 435 |
-| Chacayes El Carrizalejo | -0.2 | -1.8 | +2.3 | +2.0 | 2.1° | 424 |
-| Chacayes Piedra Negra | -0.2 | -2.2 | +0.9 | +1.1 | 1.8° | 432 |
-| Colonia Las Rosas | -1.0 | -4.0 | +0.8 | +1.9 | 2.7° | 422 |
-| Cordón del Plata | -0.5 | -2.3 | +1.0 | +1.4 | 2.0° | 436 |
-| Cruz Negra | -0.6 | -2.2 | +1.1 | +1.1 | 1.9° | 440 |
-| Dubois | -0.7 | -2.5 | +1.0 | +1.0 | 1.9° | 439 |
-| El Cepillo | -0.6 | -2.3 | +1.3 | +1.1 | 1.9° | 435 |
-| El Peral | -0.4 | -2.8 | +0.6 | +1.9 | 2.1° | 439 |
-| La Consulta | -0.2 | -2.0 | +1.0 | +1.1 | 1.7° | 434 |
-| La Estacada | -2.2 | -3.9 | -0.4 | -1.2 | 2.5° | 438 |
-| Pareditas | -0.6 | -2.1 | +1.4 | +1.2 | 1.7° | 414 |
-| Tunuyán | +0.3 | -2.7 | +0.4 | +1.4 | 2.1° | 442 |
+| Agua Amarga | -0.5 | -2.1 | +0.7 | +1.1 | 1.8° | 464 |
+| Casas Viejas | -0.5 | -2.2 | +0.9 | +0.8 | 1.7° | 459 |
+| Chacayes Alpasión | -0.2 | -1.8 | +1.3 | +1.4 | 1.8° | 459 |
+| Chacayes El Carrizalejo | -0.2 | -1.7 | +2.2 | +1.9 | 2.1° | 447 |
+| Chacayes Piedra Negra | -0.2 | -2.2 | +0.8 | +1.1 | 1.7° | 456 |
+| Colonia Las Rosas | -1.0 | -4.0 | +0.7 | +1.8 | 2.6° | 446 |
+| Cordón del Plata | -0.5 | -2.3 | +0.8 | +1.3 | 1.9° | 460 |
+| Cruz Negra | -0.6 | -2.1 | +1.0 | +1.0 | 1.8° | 464 |
+| Dubois | -0.7 | -2.5 | +0.9 | +1.0 | 1.9° | 463 |
+| El Cepillo | -0.6 | -2.4 | +1.2 | +0.9 | 1.9° | 459 |
+| El Peral | -0.4 | -2.8 | +0.6 | +1.8 | 2.0° | 463 |
+| La Consulta | -0.3 | -2.0 | +0.9 | +0.9 | 1.7° | 458 |
+| La Estacada | -2.1 | -3.8 | -0.5 | -1.3 | 2.5° | 462 |
+| Pareditas | -0.7 | -2.1 | +1.3 | +1.1 | 1.7° | 438 |
+| Tunuyán | +0.3 | -2.6 | +0.3 | +1.3 | 2.1° | 466 |
 
 ## Casos
 
@@ -489,3 +489,17 @@ Por bloque de horas, el error con signo (+ = la app más caliente que lo medido)
 | 2026-12-17 | Agua Amarga | calor | — | 15:43–18:29 | — | no avisado |
 | 2026-12-17 | Tunuyán | calor | 13–19 h | 12:53–18:34 | -7 | acierto |
 | 2026-12-17 | Pareditas | calor | — | 15:38–16:31 | — | no avisado |
+| 2026-12-18 | Pareditas | lluvia | 06–09 h | — | — | falsa alarma |
+| 2026-12-18 | El Cepillo | lluvia | 06–09 h | — | — | falsa alarma |
+| 2026-12-18 | El Peral | lluvia | 03–04 h | 06:02–06:59 | 182 | acierto |
+| 2026-12-18 | Dubois | lluvia | 08–09 h | 07:02–07:21 | -58 | acierto |
+| 2026-12-18 | Dubois | calor | 16–19 h | — | — | falsa alarma |
+| 2026-12-18 | La Consulta | lluvia | 02–06 h | — | — | falsa alarma |
+| 2026-12-18 | Casas Viejas | lluvia | 06–09 h | — | — | falsa alarma |
+| 2026-12-18 | Tunuyán | lluvia | — | 07:15–07:15 | — | no avisado |
+| 2026-12-18 | Tunuyán | calor | 16–19 h | 17:01–19:03 | 61 | acierto |
+| 2026-12-18 | Cruz Negra | lluvia | 08–09 h | 06:35–07:23 | -85 | acierto |
+| 2026-12-18 | Cruz Negra | calor | 16–19 h | 14:57–18:58 | -63 | acierto |
+| 2026-12-18 | La Estacada | lluvia | — | 07:03–07:24 | — | no avisado |
+| 2026-12-18 | La Estacada | calor | 16–20 h | 18:10–19:15 | 130 | acierto |
+| 2026-12-18 | Colonia Las Rosas | calor | 17–18 h | 18:06–18:30 | 66 | acierto |
