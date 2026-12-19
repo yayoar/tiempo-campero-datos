@@ -1,4 +1,4 @@
-# Duelo por estación — Valle de Uco (actualizado 19/12 20:04)
+# Duelo por estación — Valle de Uco (actualizado 19/12 20:08)
 
 Pronóstico de la mañana del día anterior contra lo medido en cada estación de Contingencias, hora por hora.
 Puesto: por error medio de temperatura (menos es mejor). Lluvia y fenómenos: efectividad = aciertos / (aciertos + falsas alarmas + no avisados);
