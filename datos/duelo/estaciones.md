@@ -1,4 +1,4 @@
-# Duelo por estación — Valle de Uco (actualizado 20/12 16:51)
+# Duelo por estación — Valle de Uco (actualizado 20/12 16:54)
 
 Pronóstico de la mañana del día anterior contra lo medido en cada estación de Contingencias, hora por hora.
 Puesto: por error medio de temperatura (menos es mejor). Lluvia y fenómenos: efectividad = aciertos / (aciertos + falsas alarmas + no avisados);
@@ -8,17 +8,17 @@ entre paréntesis, aciertos / falsas alarmas / no avisados.
 
 | Puesto | Pronóstico | Horas medidas | Error medio de temperatura | Lluvia hora a hora | Fenómenos del día |
 |---|---|---|---|---|---|
-| 1 | Reino Unido | 12772 | 2.0° | 12% (287/1906/140) | 34% (226/331/111) |
+| 1 | Reino Unido | 12773 | 2.0° | 12% (287/1906/140) | 34% (226/331/111) |
 | 2 | The Weather Channel | 1077 | 2.0° | 9% (10/90/14) | 38% (20/25/7) |
-| 3 | SMN (4 km) | 13853 | 2.1° | 12% (110/510/317) | 24% (142/220/222) |
-| 4 | MET Norway | 12772 | 2.1° | 14% (212/1099/215) | 16% (79/166/258) |
-| 5 | Canadá | 12412 | 2.1° | 9% (281/2577/138) | 15% (79/193/251) |
-| 6 | **Tiempo Campero** | 12772 | 2.1° | 17% (280/1264/147) | 36% (191/192/146) |
-| 7 | Centro Europeo | 12772 | 2.1° | 11% (286/2172/141) | 15% (77/170/260) |
-| 8 | Alemania | 12772 | 2.2° | 12% (239/1514/188) | 32% (175/217/162) |
-| 9 | Estados Unidos | 12772 | 2.6° | 8% (320/3667/107) | 18% (104/231/233) |
-| 10 | Francia | 12772 | 2.7° | 11% (227/1551/200) | 23% (120/195/217) |
-| 11 | Japón | 12772 | 3.4° | 12% (176/1001/251) | 18% (83/127/254) |
+| 3 | SMN (4 km) | 13854 | 2.1° | 12% (110/510/317) | 24% (142/220/222) |
+| 4 | MET Norway | 12773 | 2.1° | 14% (212/1099/215) | 16% (79/166/258) |
+| 5 | Canadá | 12413 | 2.1° | 9% (281/2577/138) | 15% (79/193/251) |
+| 6 | **Tiempo Campero** | 12773 | 2.1° | 17% (280/1264/147) | 36% (191/192/146) |
+| 7 | Centro Europeo | 12773 | 2.1° | 11% (286/2173/141) | 15% (77/170/260) |
+| 8 | Alemania | 12773 | 2.2° | 12% (239/1514/188) | 32% (175/217/162) |
+| 9 | Estados Unidos | 12773 | 2.6° | 8% (320/3667/107) | 18% (104/231/233) |
+| 10 | Francia | 12773 | 2.7° | 11% (227/1551/200) | 23% (120/195/217) |
+| 11 | Japón | 12773 | 3.4° | 12% (176/1001/251) | 18% (83/127/254) |
 
 ## El Peral
 
@@ -201,16 +201,16 @@ entre paréntesis, aciertos / falsas alarmas / no avisados.
 | Puesto | Pronóstico | Horas medidas | Error medio de temperatura | Lluvia hora a hora | Fenómenos del día |
 |---|---|---|---|---|---|
 | 1 | The Weather Channel | 72 | 1.7° | 25% (2/5/1) | 50% (2/1/1) |
-| 2 | Reino Unido | 847 | 1.8° | 8% (14/148/6) | 33% (14/25/3) |
-| 3 | Canadá | 823 | 1.9° | 6% (12/181/8) | 13% (4/13/13) |
-| 4 | **Tiempo Campero** | 847 | 1.9° | 8% (11/116/9) | 37% (11/13/6) |
-| 5 | MET Norway | 847 | 2.0° | 11% (9/61/11) | 18% (5/11/12) |
-| 6 | SMN (4 km) | 919 | 2.0° | 15% (8/32/12) | 19% (6/12/14) |
-| 7 | Centro Europeo | 847 | 2.1° | 4% (12/253/8) | 15% (5/17/12) |
-| 8 | Alemania | 847 | 2.1° | 4% (5/118/15) | 31% (11/19/6) |
-| 9 | Francia | 847 | 2.5° | 8% (7/72/13) | 19% (5/10/12) |
-| 10 | Estados Unidos | 847 | 2.8° | 6% (15/228/5) | 17% (6/18/11) |
-| 11 | Japón | 847 | 3.5° | 6% (6/74/14) | 15% (4/10/13) |
+| 2 | Reino Unido | 848 | 1.8° | 8% (14/148/6) | 33% (14/25/3) |
+| 3 | Canadá | 824 | 1.9° | 6% (12/181/8) | 13% (4/13/13) |
+| 4 | **Tiempo Campero** | 848 | 1.9° | 8% (11/116/9) | 37% (11/13/6) |
+| 5 | MET Norway | 848 | 2.0° | 11% (9/61/11) | 18% (5/11/12) |
+| 6 | SMN (4 km) | 920 | 2.0° | 15% (8/32/12) | 19% (6/12/14) |
+| 7 | Centro Europeo | 848 | 2.1° | 4% (12/254/8) | 15% (5/17/12) |
+| 8 | Alemania | 848 | 2.1° | 4% (5/118/15) | 31% (11/19/6) |
+| 9 | Francia | 848 | 2.5° | 8% (7/72/13) | 19% (5/10/12) |
+| 10 | Estados Unidos | 848 | 2.8° | 6% (15/228/5) | 17% (6/18/11) |
+| 11 | Japón | 848 | 3.5° | 6% (6/74/14) | 15% (4/10/13) |
 
 ## El Cepillo
 
