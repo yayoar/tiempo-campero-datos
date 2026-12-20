@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-19 14:43",
+ "actualizado": "2026-12-20 14:51",
  "desde": "2026-11-25",
- "dias": 24,
+ "dias": 25,
  "reglas": "2026-11-16 (iguales a las del APK 0.35)",
  "candidatos": [
   {
@@ -144,15 +144,15 @@
    "casos_nuevos": 9,
    "actual_nuevos": {
     "aciertos": 6,
-    "falsas": 3,
+    "falsas": 4,
     "no_avisados": 3,
-    "efectividad": 0.5
+    "efectividad": 0.462
    },
    "candidato_nuevos": {
     "aciertos": 7,
-    "falsas": 3,
+    "falsas": 4,
     "no_avisados": 2,
-    "efectividad": 0.583
+    "efectividad": 0.538
    },
    "estado": "faltan casos"
   },
@@ -267,9 +267,9 @@
    "casos_nuevos": 5,
    "actual_nuevos": {
     "aciertos": 4,
-    "falsas": 6,
+    "falsas": 7,
     "no_avisados": 1,
-    "efectividad": 0.364
+    "efectividad": 0.333
    },
    "candidato_nuevos": {
     "aciertos": 4,
@@ -435,9 +435,9 @@
    },
    "lluvia": {
     "aciertos": 6,
-    "falsas": 3,
+    "falsas": 4,
     "no_avisados": 3,
-    "efectividad": 0.5
+    "efectividad": 0.462
    },
    "calor": {
     "aciertos": 0,
@@ -564,10 +564,10 @@
     "efectividad": null
    },
    "lluvia": {
-    "aciertos": 8,
+    "aciertos": 9,
     "falsas": 2,
     "no_avisados": 0,
-    "efectividad": 0.8
+    "efectividad": 0.818
    },
    "calor": {
     "aciertos": 0,
@@ -617,9 +617,9 @@
    },
    "lluvia": {
     "aciertos": 4,
-    "falsas": 6,
+    "falsas": 7,
     "no_avisados": 1,
-    "efectividad": 0.364
+    "efectividad": 0.333
    },
    "calor": {
     "aciertos": 0,
