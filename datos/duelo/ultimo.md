@@ -1,11 +1,10 @@
-# Duelo en tu casa — actualizado 20/12 23:55
+# Duelo en tu casa — actualizado 21/12 01:06
 
-- **Tiempo Campero**: 39 días medidos; acertó si llovía o no 32 de 39; error medio mínima 1.5°, máxima 1.4°.
+- **Tiempo Campero**: 40 días medidos; acertó si llovía o no 33 de 40; error medio mínima 1.5°, máxima 1.4°.
 - **The Weather Channel**: 6 días medidos; acertó si llovía o no 5 de 6; error medio mínima 3.7°, máxima 3.0°.
 
 | Día | Fuente | ¿Llueve? | mm | Horas de lluvia | Mín | Máx |
 |---|---|---|---|---|---|---|
-| 07/12 | Tiempo Campero | no (llovió: no) | 9.2 (medido 0.2) | 20-24 h (medidas 23 h) | 13.9 (13.1) | 32.9 (34.7) |
 | 08/12 | Tiempo Campero | sí (llovió: sí) | 17.7 (medido 2.8) | 0-2 h, 17-23 h (medidas 14-16 h, 21 h, 23 h) | 13.9 (12.7) | 27.8 (28.9) |
 | 09/12 | Tiempo Campero | no (llovió: no) | 2.6 (medido 0.8) | — (medidas 0-2 h) | 11.5 (13.0) | 29.1 (30.3) |
 | 09/12 | The Weather Channel | sí (llovió: no) | 4.3 (medido 0.8) | 0-3 h, 21-24 h (medidas 0-2 h) | 14.4 (13.0) | 26.1 (30.3) |
@@ -19,14 +18,15 @@
 | 17/12 | Tiempo Campero | no (llovió: no) | 1.6 (medido 0) | — (medidas —) | 14.4 (15.6) | 32.7 (34.4) |
 | 18/12 | Tiempo Campero | sí (llovió: no) | 6.2 (medido 0.2) | — (medidas 7 h) | 14.3 (13.8) | 28.0 (30.8) |
 | 19/12 | Tiempo Campero | no (llovió: no) | 2.6 (medido 0) | — (medidas —) | 13.7 (12.9) | 29.9 (30.7) |
+| 20/12 | Tiempo Campero | no (llovió: no) | 0.9 (medido 0) | — (medidas —) | 14.6 (15.1) | 31.2 (30.8) |
 
 ## Lo que viene
 
 | Día | Fuente | ¿Llueve? | mm | Horas | Mín | Máx | Tormenta |
 |---|---|---|---|---|---|---|---|
-| 20/12 | Tiempo Campero | Llueve | 2.3 | 3 h | 14.5 | 30.9 | 1 |
-| 21/12 | Tiempo Campero | no | 0.2 | — | 14.0 | 36.0 | 1 |
-| 22/12 | Tiempo Campero | no | 2.0 | — | 15.5 | 32.6 |  |
-| 23/12 | Tiempo Campero | no | 0.0 | — | 14.0 | 34.3 |  |
-| 24/12 | Tiempo Campero | no | 0.0 | — | 12.3 | 31.8 |  |
-| 25/12 | Tiempo Campero | no | 0.0 | — | 10.6 | 35.9 |  |
+| 21/12 | Tiempo Campero | no | 0.1 | — | 14.2 | 36.0 | 1 |
+| 22/12 | Tiempo Campero | Posible lluvia | 2.6 | — | 16.1 | 33.3 | 1 |
+| 23/12 | Tiempo Campero | no | 0.0 | — | 14.2 | 33.7 |  |
+| 24/12 | Tiempo Campero | no | 0.0 | — | 12.1 | 31.7 |  |
+| 25/12 | Tiempo Campero | no | 0.0 | — | 10.6 | 35.8 |  |
+| 26/12 | Tiempo Campero | no | 0.0 | — | 8.4 | 30.6 |  |
