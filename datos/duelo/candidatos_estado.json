@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-20 14:51",
+ "actualizado": "2026-12-21 18:45",
  "desde": "2026-11-25",
- "dias": 25,
+ "dias": 26,
  "reglas": "2026-11-16 (iguales a las del APK 0.35)",
  "candidatos": [
   {
@@ -394,10 +394,10 @@
     "efectividad": null
    },
    "viento": {
-    "aciertos": 0,
+    "aciertos": 1,
     "falsas": 0,
     "no_avisados": 1,
-    "efectividad": 0.0
+    "efectividad": 0.5
    }
   },
   "Chacayes El Carrizalejo": {
@@ -420,10 +420,10 @@
     "efectividad": null
    },
    "viento": {
-    "aciertos": 0,
+    "aciertos": 1,
     "falsas": 0,
     "no_avisados": 1,
-    "efectividad": 0.0
+    "efectividad": 0.5
    }
   },
   "Chacayes Piedra Negra": {
