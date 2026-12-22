@@ -1,11 +1,10 @@
-# Duelo en tu casa — actualizado 21/12 23:20
+# Duelo en tu casa — actualizado 22/12 00:18
 
-- **Tiempo Campero**: 40 días medidos; acertó si llovía o no 33 de 40; error medio mínima 1.5°, máxima 1.4°.
+- **Tiempo Campero**: 41 días medidos; acertó si llovía o no 34 de 41; error medio mínima 1.5°, máxima 1.4°.
 - **The Weather Channel**: 6 días medidos; acertó si llovía o no 5 de 6; error medio mínima 3.7°, máxima 3.0°.
 
 | Día | Fuente | ¿Llueve? | mm | Horas de lluvia | Mín | Máx |
 |---|---|---|---|---|---|---|
-| 08/12 | Tiempo Campero | sí (llovió: sí) | 17.7 (medido 2.8) | 0-2 h, 17-23 h (medidas 14-16 h, 21 h, 23 h) | 13.9 (12.7) | 27.8 (28.9) |
 | 09/12 | Tiempo Campero | no (llovió: no) | 2.6 (medido 0.8) | — (medidas 0-2 h) | 11.5 (13.0) | 29.1 (30.3) |
 | 09/12 | The Weather Channel | sí (llovió: no) | 4.3 (medido 0.8) | 0-3 h, 21-24 h (medidas 0-2 h) | 14.4 (13.0) | 26.1 (30.3) |
 | 10/12 | Tiempo Campero | sí (llovió: no) | 20.5 (medido 0.8) | 5 h, 7-11 h, 12-24 h (medidas 5 h, 7 h) | 14.1 (12.6) | 23.3 (24.0) |
@@ -19,14 +18,15 @@
 | 18/12 | Tiempo Campero | sí (llovió: no) | 6.2 (medido 0.2) | — (medidas 7 h) | 14.3 (13.8) | 28.0 (30.8) |
 | 19/12 | Tiempo Campero | no (llovió: no) | 2.6 (medido 0) | — (medidas —) | 13.7 (12.9) | 29.9 (30.7) |
 | 20/12 | Tiempo Campero | no (llovió: no) | 0.9 (medido 0) | — (medidas —) | 14.6 (15.1) | 31.2 (30.8) |
+| 21/12 | Tiempo Campero | no (llovió: no) | 0.2 (medido 0) | — (medidas —) | 14.2 (16.1) | 35.7 (36.8) |
 
 ## Lo que viene
 
 | Día | Fuente | ¿Llueve? | mm | Horas | Mín | Máx | Tormenta |
 |---|---|---|---|---|---|---|---|
-| 21/12 | Tiempo Campero | no | 0.1 | — | 14.2 | 35.2 |  |
 | 22/12 | Tiempo Campero | no | 1.9 | — | 15.3 | 32.7 | 1 |
 | 23/12 | Tiempo Campero | no | 0.1 | — | 13.8 | 33.5 |  |
 | 24/12 | Tiempo Campero | no | 0.0 | — | 11.2 | 31.2 |  |
 | 25/12 | Tiempo Campero | no | 0.0 | — | 11.2 | 34.4 |  |
 | 26/12 | Tiempo Campero | no | 0.0 | — | 8.6 | 31.0 |  |
+| 27/12 | Tiempo Campero | no | 0.1 | — | 11.2 | 34.1 |  |
