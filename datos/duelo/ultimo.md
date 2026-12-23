@@ -1,11 +1,10 @@
-# Duelo en tu casa — actualizado 22/12 23:48
+# Duelo en tu casa — actualizado 23/12 00:47
 
-- **Tiempo Campero**: 41 días medidos; acertó si llovía o no 34 de 41; error medio mínima 1.5°, máxima 1.4°.
+- **Tiempo Campero**: 42 días medidos; acertó si llovía o no 35 de 42; error medio mínima 1.5°, máxima 1.4°.
 - **The Weather Channel**: 6 días medidos; acertó si llovía o no 5 de 6; error medio mínima 3.7°, máxima 3.0°.
 
 | Día | Fuente | ¿Llueve? | mm | Horas de lluvia | Mín | Máx |
 |---|---|---|---|---|---|---|
-| 09/12 | Tiempo Campero | no (llovió: no) | 2.6 (medido 0.8) | — (medidas 0-2 h) | 11.5 (13.0) | 29.1 (30.3) |
 | 09/12 | The Weather Channel | sí (llovió: no) | 4.3 (medido 0.8) | 0-3 h, 21-24 h (medidas 0-2 h) | 14.4 (13.0) | 26.1 (30.3) |
 | 10/12 | Tiempo Campero | sí (llovió: no) | 20.5 (medido 0.8) | 5 h, 7-11 h, 12-24 h (medidas 5 h, 7 h) | 14.1 (12.6) | 23.3 (24.0) |
 | 11/12 | Tiempo Campero | sí (llovió: no) | 7.6 (medido 0) | 0-3 h, 4 h, 7 h, 9-12 h, 19-22 h (medidas —) | 13.1 (12.4) | 22.9 (26.9) |
@@ -19,14 +18,15 @@
 | 19/12 | Tiempo Campero | no (llovió: no) | 2.6 (medido 0) | — (medidas —) | 13.7 (12.9) | 29.9 (30.7) |
 | 20/12 | Tiempo Campero | no (llovió: no) | 0.9 (medido 0) | — (medidas —) | 14.6 (15.1) | 31.2 (30.8) |
 | 21/12 | Tiempo Campero | no (llovió: no) | 0.2 (medido 0) | — (medidas —) | 14.2 (16.1) | 35.7 (36.8) |
+| 22/12 | Tiempo Campero | no (llovió: no) | 2.2 (medido 0) | — (medidas —) | 14.4 (16.7) | 32.8 (34.0) |
 
 ## Lo que viene
 
 | Día | Fuente | ¿Llueve? | mm | Horas | Mín | Máx | Tormenta |
 |---|---|---|---|---|---|---|---|
-| 22/12 | Tiempo Campero | Posible lluvia | 2.9 | — | 15.3 | 32.6 | 1 |
 | 23/12 | Tiempo Campero | no | 0.1 | — | 14.3 | 34.5 |  |
 | 24/12 | Tiempo Campero | no | 0.0 | — | 13.1 | 31.5 |  |
 | 25/12 | Tiempo Campero | no | 0.0 | — | 12.5 | 35.1 |  |
 | 26/12 | Tiempo Campero | no | 0.0 | — | 8.1 | 30.5 |  |
 | 27/12 | Tiempo Campero | no | 0.0 | — | 9.6 | 33.8 |  |
+| 28/12 | Tiempo Campero | no | 0.0 | — | 13.5 | 35.8 |  |
