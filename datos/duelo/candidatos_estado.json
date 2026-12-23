@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-22 16:58",
+ "actualizado": "2026-12-23 16:39",
  "desde": "2026-11-25",
- "dias": 27,
+ "dias": 28,
  "reglas": "2026-11-16 (iguales a las del APK 0.35)",
  "candidatos": [
   {
@@ -100,20 +100,20 @@
      "efectividad": 0.676
     }
    },
-   "casos_nuevos": 9,
+   "casos_nuevos": 10,
    "actual_nuevos": {
     "aciertos": 6,
     "falsas": 4,
-    "no_avisados": 3,
-    "efectividad": 0.462
+    "no_avisados": 4,
+    "efectividad": 0.429
    },
    "candidato_nuevos": {
     "aciertos": 7,
     "falsas": 4,
-    "no_avisados": 2,
-    "efectividad": 0.538
+    "no_avisados": 3,
+    "efectividad": 0.5
    },
-   "estado": "faltan casos"
+   "estado": "confirmado"
   },
   {
    "fenomeno": "lluvia",
@@ -141,20 +141,20 @@
      "efectividad": 0.641
     }
    },
-   "casos_nuevos": 9,
+   "casos_nuevos": 10,
    "actual_nuevos": {
     "aciertos": 6,
     "falsas": 4,
-    "no_avisados": 3,
-    "efectividad": 0.462
+    "no_avisados": 4,
+    "efectividad": 0.429
    },
    "candidato_nuevos": {
     "aciertos": 7,
     "falsas": 4,
-    "no_avisados": 2,
-    "efectividad": 0.538
+    "no_avisados": 3,
+    "efectividad": 0.5
    },
-   "estado": "faltan casos"
+   "estado": "confirmado"
   },
   {
    "fenomeno": "lluvia",
@@ -305,18 +305,18 @@
      "efectividad": 0.686
     }
    },
-   "casos_nuevos": 8,
+   "casos_nuevos": 9,
    "actual_nuevos": {
     "aciertos": 7,
     "falsas": 1,
-    "no_avisados": 1,
-    "efectividad": 0.778
+    "no_avisados": 2,
+    "efectividad": 0.7
    },
    "candidato_nuevos": {
     "aciertos": 8,
     "falsas": 4,
-    "no_avisados": 0,
-    "efectividad": 0.667
+    "no_avisados": 1,
+    "efectividad": 0.615
    },
    "estado": "faltan casos"
   }
@@ -358,8 +358,8 @@
    "lluvia": {
     "aciertos": 7,
     "falsas": 3,
-    "no_avisados": 1,
-    "efectividad": 0.636
+    "no_avisados": 2,
+    "efectividad": 0.583
    },
    "calor": {
     "aciertos": 0,
@@ -369,9 +369,9 @@
    },
    "viento": {
     "aciertos": 2,
-    "falsas": 5,
+    "falsas": 6,
     "no_avisados": 1,
-    "efectividad": 0.25
+    "efectividad": 0.222
    }
   },
   "Chacayes Alpasión": {
@@ -384,8 +384,8 @@
    "lluvia": {
     "aciertos": 6,
     "falsas": 4,
-    "no_avisados": 3,
-    "efectividad": 0.462
+    "no_avisados": 4,
+    "efectividad": 0.429
    },
    "calor": {
     "aciertos": 0,
@@ -395,9 +395,9 @@
    },
    "viento": {
     "aciertos": 1,
-    "falsas": 1,
+    "falsas": 2,
     "no_avisados": 1,
-    "efectividad": 0.333
+    "efectividad": 0.25
    }
   },
   "Chacayes El Carrizalejo": {
@@ -410,8 +410,8 @@
    "lluvia": {
     "aciertos": 5,
     "falsas": 3,
-    "no_avisados": 3,
-    "efectividad": 0.455
+    "no_avisados": 4,
+    "efectividad": 0.417
    },
    "calor": {
     "aciertos": 0,
@@ -421,9 +421,9 @@
    },
    "viento": {
     "aciertos": 1,
-    "falsas": 1,
+    "falsas": 2,
     "no_avisados": 1,
-    "efectividad": 0.333
+    "efectividad": 0.25
    }
   },
   "Chacayes Piedra Negra": {
@@ -436,8 +436,8 @@
    "lluvia": {
     "aciertos": 6,
     "falsas": 4,
-    "no_avisados": 3,
-    "efectividad": 0.462
+    "no_avisados": 4,
+    "efectividad": 0.429
    },
    "calor": {
     "aciertos": 0,
@@ -462,8 +462,8 @@
    "lluvia": {
     "aciertos": 2,
     "falsas": 7,
-    "no_avisados": 2,
-    "efectividad": 0.182
+    "no_avisados": 3,
+    "efectividad": 0.167
    },
    "calor": {
     "aciertos": 1,
@@ -520,8 +520,8 @@
    "calor": {
     "aciertos": 3,
     "falsas": 1,
-    "no_avisados": 2,
-    "efectividad": 0.5
+    "no_avisados": 3,
+    "efectividad": 0.429
    },
    "viento": {
     "aciertos": 0,
@@ -566,8 +566,8 @@
    "lluvia": {
     "aciertos": 9,
     "falsas": 2,
-    "no_avisados": 0,
-    "efectividad": 0.818
+    "no_avisados": 1,
+    "efectividad": 0.75
    },
    "calor": {
     "aciertos": 0,
@@ -670,8 +670,8 @@
    "lluvia": {
     "aciertos": 7,
     "falsas": 1,
-    "no_avisados": 1,
-    "efectividad": 0.778
+    "no_avisados": 2,
+    "efectividad": 0.7
    },
    "calor": {
     "aciertos": 0,
@@ -681,9 +681,9 @@
    },
    "viento": {
     "aciertos": 2,
-    "falsas": 5,
+    "falsas": 6,
     "no_avisados": 1,
-    "efectividad": 0.25
+    "efectividad": 0.222
    }
   },
   "Tunuyán": {
