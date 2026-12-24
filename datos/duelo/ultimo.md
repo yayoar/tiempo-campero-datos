@@ -1,11 +1,10 @@
-# Duelo en tu casa — actualizado 23/12 23:45
+# Duelo en tu casa — actualizado 24/12 00:45
 
-- **Tiempo Campero**: 42 días medidos; acertó si llovía o no 35 de 42; error medio mínima 1.5°, máxima 1.4°.
+- **Tiempo Campero**: 43 días medidos; acertó si llovía o no 36 de 43; error medio mínima 1.5°, máxima 1.5°.
 - **The Weather Channel**: 6 días medidos; acertó si llovía o no 5 de 6; error medio mínima 3.7°, máxima 3.0°.
 
 | Día | Fuente | ¿Llueve? | mm | Horas de lluvia | Mín | Máx |
 |---|---|---|---|---|---|---|
-| 09/12 | The Weather Channel | sí (llovió: no) | 4.3 (medido 0.8) | 0-3 h, 21-24 h (medidas 0-2 h) | 14.4 (13.0) | 26.1 (30.3) |
 | 10/12 | Tiempo Campero | sí (llovió: no) | 20.5 (medido 0.8) | 5 h, 7-11 h, 12-24 h (medidas 5 h, 7 h) | 14.1 (12.6) | 23.3 (24.0) |
 | 11/12 | Tiempo Campero | sí (llovió: no) | 7.6 (medido 0) | 0-3 h, 4 h, 7 h, 9-12 h, 19-22 h (medidas —) | 13.1 (12.4) | 22.9 (26.9) |
 | 12/12 | Tiempo Campero | sí (llovió: sí) | 5.3 (medido 3.2) | 0-5 h (medidas 23 h) | 11.5 (12.6) | 26.7 (29.0) |
@@ -19,14 +18,15 @@
 | 20/12 | Tiempo Campero | no (llovió: no) | 0.9 (medido 0) | — (medidas —) | 14.6 (15.1) | 31.2 (30.8) |
 | 21/12 | Tiempo Campero | no (llovió: no) | 0.2 (medido 0) | — (medidas —) | 14.2 (16.1) | 35.7 (36.8) |
 | 22/12 | Tiempo Campero | no (llovió: no) | 2.2 (medido 0) | — (medidas —) | 14.4 (16.7) | 32.8 (34.0) |
+| 23/12 | Tiempo Campero | no (llovió: no) | 0.2 (medido 0.5) | — (medidas 10 h) | 14.5 (15.1) | 33.2 (29.3) |
 
 ## Lo que viene
 
 | Día | Fuente | ¿Llueve? | mm | Horas | Mín | Máx | Tormenta |
 |---|---|---|---|---|---|---|---|
-| 23/12 | Tiempo Campero | no | 0.1 | — | 14.2 | 34.0 |  |
 | 24/12 | Tiempo Campero | no | 0.0 | — | 13.5 | 31.2 |  |
 | 25/12 | Tiempo Campero | no | 0.0 | — | 10.7 | 35.3 |  |
 | 26/12 | Tiempo Campero | no | 0.0 | — | 7.7 | 30.9 |  |
 | 27/12 | Tiempo Campero | no | 0.0 | — | 9.5 | 33.6 |  |
 | 28/12 | Tiempo Campero | no | 0.0 | — | 11.8 | 36.8 |  |
+| 29/12 | Tiempo Campero | no | 0.4 | — | 15.2 | 35.8 |  |
