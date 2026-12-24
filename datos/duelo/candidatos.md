@@ -1,6 +1,6 @@
-# Umbrales por estación — seguimiento (actualizado 2026-12-23 16:39)
+# Umbrales por estación — seguimiento (actualizado 2026-12-24 16:36)
 
-Días nuevos medidos desde el 25/11/2026: 28. Reglas de la app: 2026-11-16 (iguales a las del APK 0.35).
+Días nuevos medidos desde el 25/11/2026: 29. Reglas de la app: 2026-11-16 (iguales a las del APK 0.35).
 Efectividad = aciertos / (aciertos + falsas alarmas + no avisados). Confirmado: 10 casos o más, 5 puntos más de efectividad, no más no avisados y no más de un 5% de falsas alarmas extra (o 1 si son pocas). La app hoy no admite umbrales por estación: lo confirmado queda para un APK nuevo, y se decide con Yayo.
 
 ## Candidatos
@@ -20,18 +20,18 @@ Efectividad = aciertos / (aciertos + falsas alarmas + no avisados). Confirmado: 
 
 | Estación | Helada | Lluvia | Calor | Viento fuerte |
 |---|---|---|---|---|
-| Agua Amarga | — | 60% (6/3/1) | — | 0% (0/3/0) |
-| Casas Viejas | — | 58% (7/3/2) | — | 22% (2/6/1) |
-| Chacayes Alpasión | — | 43% (6/4/4) | — | 25% (1/2/1) |
-| Chacayes El Carrizalejo | — | 42% (5/3/4) | — | 25% (1/2/1) |
-| Chacayes Piedra Negra | — | 43% (6/4/4) | 0% (0/1/0) | 0% (0/1/2) |
-| Colonia Las Rosas | — | 17% (2/7/3) | 33% (1/2/0) | 0% (0/3/0) |
-| Cordón del Plata | — | 40% (4/5/1) | 0% (0/1/3) | 25% (1/2/1) |
-| Cruz Negra | — | 55% (6/5/0) | 43% (3/1/3) | 0% (0/3/0) |
-| Dubois | — | 42% (5/6/1) | 0% (0/1/1) | 33% (1/2/0) |
-| El Cepillo | — | 75% (9/2/1) | — | 0% (0/5/0) |
-| El Peral | — | 44% (4/5/0) | — | 0% (0/1/0) |
-| La Consulta | — | 33% (4/7/1) | 0% (0/1/0) | 0% (0/4/0) |
-| La Estacada | — | 42% (5/6/1) | 33% (1/0/2) | 25% (1/3/0) |
-| Pareditas | — | 70% (7/1/2) | — | 22% (2/6/1) |
-| Tunuyán | — | 27% (3/8/0) | 50% (2/0/2) | 0% (0/3/1) |
+| Agua Amarga | — | 60% (6/3/1) | — | 0% (0/4/0) |
+| Casas Viejas | — | 58% (7/3/2) | — | 20% (2/7/1) |
+| Chacayes Alpasión | — | 43% (6/4/4) | — | 20% (1/3/1) |
+| Chacayes El Carrizalejo | — | 42% (5/3/4) | — | 20% (1/3/1) |
+| Chacayes Piedra Negra | — | 43% (6/4/4) | 0% (0/1/0) | 0% (0/2/2) |
+| Colonia Las Rosas | — | 17% (2/7/3) | 33% (1/2/0) | 0% (0/4/0) |
+| Cordón del Plata | — | 40% (4/5/1) | 0% (0/1/3) | 20% (1/3/1) |
+| Cruz Negra | — | 55% (6/5/0) | 43% (3/1/3) | 0% (0/4/0) |
+| Dubois | — | 42% (5/6/1) | 0% (0/1/1) | 25% (1/3/0) |
+| El Cepillo | — | 69% (9/2/2) | — | 0% (0/6/0) |
+| El Peral | — | 44% (4/5/0) | — | 0% (0/2/0) |
+| La Consulta | — | 33% (4/7/1) | 0% (0/1/0) | 0% (0/5/0) |
+| La Estacada | — | 42% (5/6/1) | 33% (1/0/2) | 20% (1/4/0) |
+| Pareditas | — | 70% (7/1/2) | — | 20% (2/7/1) |
+| Tunuyán | — | 27% (3/8/0) | 50% (2/0/2) | 0% (0/4/1) |
