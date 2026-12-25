@@ -1,6 +1,6 @@
-# Umbrales por estación — seguimiento (actualizado 2026-12-24 16:36)
+# Umbrales por estación — seguimiento (actualizado 2026-12-25 16:23)
 
-Días nuevos medidos desde el 25/11/2026: 29. Reglas de la app: 2026-11-16 (iguales a las del APK 0.35).
+Días nuevos medidos desde el 25/11/2026: 30. Reglas de la app: 2026-11-16 (iguales a las del APK 0.35).
 Efectividad = aciertos / (aciertos + falsas alarmas + no avisados). Confirmado: 10 casos o más, 5 puntos más de efectividad, no más no avisados y no más de un 5% de falsas alarmas extra (o 1 si son pocas). La app hoy no admite umbrales por estación: lo confirmado queda para un APK nuevo, y se decide con Yayo.
 
 ## Candidatos
@@ -33,5 +33,5 @@ Efectividad = aciertos / (aciertos + falsas alarmas + no avisados). Confirmado: 
 | El Peral | — | 44% (4/5/0) | — | 0% (0/2/0) |
 | La Consulta | — | 33% (4/7/1) | 0% (0/1/0) | 0% (0/5/0) |
 | La Estacada | — | 42% (5/6/1) | 33% (1/0/2) | 20% (1/4/0) |
-| Pareditas | — | 70% (7/1/2) | — | 20% (2/7/1) |
+| Pareditas | — | 70% (7/1/2) | — | 18% (2/8/1) |
 | Tunuyán | — | 27% (3/8/0) | 50% (2/0/2) | 0% (0/4/1) |

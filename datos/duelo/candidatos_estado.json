@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-24 16:36",
+ "actualizado": "2026-12-25 16:23",
  "desde": "2026-11-25",
- "dias": 29,
+ "dias": 30,
  "reglas": "2026-11-16 (iguales a las del APK 0.35)",
  "candidatos": [
   {
@@ -681,9 +681,9 @@
    },
    "viento": {
     "aciertos": 2,
-    "falsas": 7,
+    "falsas": 8,
     "no_avisados": 1,
-    "efectividad": 0.2
+    "efectividad": 0.182
    }
   },
   "Tunuyán": {

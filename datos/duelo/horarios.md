@@ -1,4 +1,4 @@
-# Horarios de los avisos contra el dato cada 5 minutos (actualizado 2026-12-24 16:36)
+# Horarios de los avisos contra el dato cada 5 minutos (actualizado 2026-12-25 16:23)
 
 Desde el 23/11/2026. Reglas de la app: 2026-11-16 (iguales a las del APK 0.35). Desfase: minutos entre el comienzo de la franja que mostraría la app y el momento en que la estación lo midió por primera vez (positivo = llegó después de lo avisado).
 El viento medido es la velocidad media (el dato cada 5 minutos no trae ráfaga).
@@ -74,21 +74,21 @@ Por bloque de horas, el error con signo (+ = la app más caliente que lo medido)
 
 | Estación | 0–5 h | 6–11 h | 12–17 h | 18–23 h | Error sin signo | Horas |
 |---|---|---|---|---|---|---|
-| Agua Amarga | -0.6 | -2.0 | +1.0 | +1.4 | 1.9° | 556 |
-| Casas Viejas | -0.7 | -2.1 | +1.3 | +1.0 | 1.9° | 551 |
-| Chacayes Alpasión | -0.4 | -1.6 | +1.8 | +1.6 | 2.0° | 551 |
-| Chacayes El Carrizalejo | -0.2 | -1.5 | +2.6 | +2.2 | 2.2° | 505 |
-| Chacayes Piedra Negra | -0.4 | -2.0 | +1.4 | +1.4 | 1.9° | 548 |
-| Colonia Las Rosas | -1.1 | -4.0 | +1.0 | +2.1 | 2.7° | 538 |
-| Cordón del Plata | -0.6 | -2.3 | +1.1 | +1.7 | 2.0° | 552 |
-| Cruz Negra | -0.8 | -2.1 | +0.9 | +1.4 | 2.0° | 556 |
-| Dubois | -0.8 | -2.6 | +1.0 | +1.4 | 2.0° | 555 |
-| El Cepillo | -0.9 | -2.3 | +1.6 | +1.1 | 2.1° | 551 |
-| El Peral | -0.4 | -2.7 | +0.7 | +2.3 | 2.2° | 555 |
-| La Consulta | -0.5 | -1.9 | +1.3 | +1.3 | 1.9° | 550 |
-| La Estacada | -2.2 | -3.9 | -0.4 | -0.9 | 2.5° | 554 |
-| Pareditas | -0.8 | -2.0 | +1.7 | +1.2 | 1.9° | 522 |
-| Tunuyán | +0.3 | -2.6 | +0.5 | +1.7 | 2.2° | 558 |
+| Agua Amarga | -0.6 | -2.0 | +1.0 | +1.4 | 1.9° | 566 |
+| Casas Viejas | -0.6 | -2.1 | +1.2 | +1.0 | 1.9° | 561 |
+| Chacayes Alpasión | -0.4 | -1.6 | +1.7 | +1.6 | 1.9° | 561 |
+| Chacayes El Carrizalejo | -0.1 | -1.5 | +2.6 | +2.2 | 2.2° | 515 |
+| Chacayes Piedra Negra | -0.4 | -2.0 | +1.4 | +1.4 | 1.9° | 558 |
+| Colonia Las Rosas | -1.1 | -4.1 | +1.0 | +2.1 | 2.7° | 549 |
+| Cordón del Plata | -0.6 | -2.4 | +1.1 | +1.7 | 2.0° | 562 |
+| Cruz Negra | -0.8 | -2.1 | +0.9 | +1.4 | 2.0° | 567 |
+| Dubois | -0.9 | -2.6 | +1.0 | +1.4 | 2.0° | 565 |
+| El Cepillo | -0.8 | -2.3 | +1.6 | +1.1 | 2.1° | 561 |
+| El Peral | -0.4 | -2.8 | +0.7 | +2.3 | 2.2° | 565 |
+| La Consulta | -0.5 | -1.9 | +1.3 | +1.3 | 1.9° | 560 |
+| La Estacada | -2.3 | -4.0 | -0.4 | -0.8 | 2.5° | 565 |
+| Pareditas | -0.8 | -2.1 | +1.7 | +1.2 | 1.9° | 532 |
+| Tunuyán | +0.2 | -2.7 | +0.5 | +1.7 | 2.2° | 569 |
 
 ## Casos
 
@@ -614,3 +614,12 @@ Por bloque de horas, el error con signo (+ = la app más caliente que lo medido)
 | 2026-12-23 | Chacayes Piedra Negra | calor | 14–19 h | — | — | falsa alarma |
 | 2026-12-23 | Chacayes Alpasión | viento | 15–23 h | 19:28–19:28 | 268 | acierto |
 | 2026-12-23 | Chacayes Alpasión | calor | 15–16 h | — | — | falsa alarma |
+| 2026-12-24 | Tunuyán | calor | 15–20 h | — | — | sin dato |
+| 2026-12-24 | Colonia Las Rosas | calor | 15–20 h | — | — | sin dato |
+| 2026-12-24 | La Estacada | calor | 16–20 h | — | — | sin dato |
+| 2026-12-24 | Cruz Negra | calor | 17–19 h | — | — | sin dato |
+| 2026-12-24 | Casas Viejas | calor | 17–19 h | — | — | sin dato |
+| 2026-12-24 | Dubois | calor | 17–19 h | — | — | sin dato |
+| 2026-12-24 | El Cepillo | calor | 17–19 h | — | — | sin dato |
+| 2026-12-24 | Cordón del Plata | calor | 17–18 h | — | — | sin dato |
+| 2026-12-24 | La Consulta | calor | 15–20 h | — | — | sin dato |
