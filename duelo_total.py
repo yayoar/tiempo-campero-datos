@@ -355,11 +355,33 @@ def remedir_zonda():
         print("zonda vuelto a medir:", os.path.basename(ruta), cambios, "cambios")
     open(marca, "w", encoding="utf8").write(REGLA_ZONDA + "\n")
 
+def completar_036(reg):
+    """26/12/2026: agrega una sola vez "Tiempo Campero 0.36" a los días ya medidos, usando lo que pasó de verdad
+    (ya guardado en el registro) y los pronósticos guardados de la víspera. No vuelve a medir el radar."""
+    if not os.path.exists(reg): return
+    filas = list(csv.DictReader(open(reg, encoding="utf8")))
+    if not filas: return
+    cab = list(filas[0].keys()); paso = {(r["dia"], r["depto"], r["fenomeno"]): r["paso"] for r in filas}
+    faltan = sorted({r["dia"] for r in filas} - {r["dia"] for r in filas if r["fuente"] == "Tiempo Campero 0.36"})
+    nuevas = []
+    for d in faltan:
+        for depto, av in fuentes(dt.date.fromisoformat(d)).get("Tiempo Campero 0.36", {}).items():
+            for fen, v in av.items():
+                if (d, depto, fen) in paso:
+                    r = {c: "" for c in cab}
+                    r.update(dia=d, depto=depto, fuente="Tiempo Campero 0.36", fenomeno=fen, aviso=int(bool(v)), paso=paso[(d, depto, fen)])
+                    nuevas.append(r)
+    if nuevas:
+        with open(reg, "a", encoding="utf8", newline="") as f: csv.DictWriter(f, fieldnames=cab).writerows(nuevas)
+    print("duelo total: renglones 0.36 completados", len(nuevas), flush=True)
+
 def main():
     hoy = dt.datetime.now(AR).date(); carpeta = os.path.join(DATOS, "duelo"); os.makedirs(carpeta, exist_ok=True)
     try: remedir_zonda()
     except Exception as e: print("remedir_zonda falló:", e)
     reg = os.path.join(carpeta, "total_registro.csv")
+    try: completar_036(reg)
+    except Exception as e: print("completar_036 falló:", e)
     hechos = {r["dia"] for r in csv.DictReader(open(reg, encoding="utf8"))} if os.path.exists(reg) else set()
     nuevas = []
     # 25/12/2026: se mira 15 días para atrás (antes 5), así un corte de unos días se recupera solo al arreglarse.
