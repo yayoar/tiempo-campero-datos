@@ -42,3 +42,12 @@ jobs:
             # 22/11/2026: entre corrida y corrida, el último dato de cada estación cada ~5 minutos (se sube en la corrida siguiente)
             for k in $(seq 11); do sleep 300; python colector.py --inst || true; done
           done
+      # 25/12/2026 (Yayo): si una comparación deja de sumar días, este paso falla y GitHub avisa por mail.
+      - name: Controlar que las comparaciones se sigan actualizando
+        if: always()
+        run: |
+          rc=0; python vigilar_duelos.py || rc=$?
+          git add -A datos/duelo
+          git commit -q -m "Control de duelos $(date -u +%Y-%m-%dT%H:%MZ)" || true
+          for i in 1 2 3; do git pull --rebase --autostash -q && git push -q && break; sleep 15; done
+          exit $rc
