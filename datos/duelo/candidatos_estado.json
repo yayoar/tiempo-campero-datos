@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-25 16:23",
+ "actualizado": "2026-12-26 15:13",
  "desde": "2026-11-25",
- "dias": 30,
+ "dias": 31,
  "reglas": "2026-11-16 (iguales a las del APK 0.35)",
  "candidatos": [
   {
@@ -343,7 +343,7 @@
    },
    "viento": {
     "aciertos": 0,
-    "falsas": 4,
+    "falsas": 5,
     "no_avisados": 0,
     "efectividad": 0.0
    }
@@ -369,9 +369,9 @@
    },
    "viento": {
     "aciertos": 2,
-    "falsas": 7,
+    "falsas": 8,
     "no_avisados": 1,
-    "efectividad": 0.2
+    "efectividad": 0.182
    }
   },
   "Chacayes Alpasión": {
@@ -395,9 +395,9 @@
    },
    "viento": {
     "aciertos": 1,
-    "falsas": 3,
+    "falsas": 4,
     "no_avisados": 1,
-    "efectividad": 0.2
+    "efectividad": 0.167
    }
   },
   "Chacayes El Carrizalejo": {
@@ -421,9 +421,9 @@
    },
    "viento": {
     "aciertos": 1,
-    "falsas": 3,
+    "falsas": 4,
     "no_avisados": 1,
-    "efectividad": 0.2
+    "efectividad": 0.167
    }
   },
   "Chacayes Piedra Negra": {
@@ -447,7 +447,7 @@
    },
    "viento": {
     "aciertos": 0,
-    "falsas": 2,
+    "falsas": 3,
     "no_avisados": 2,
     "efectividad": 0.0
    }
@@ -467,13 +467,13 @@
    },
    "calor": {
     "aciertos": 1,
-    "falsas": 2,
+    "falsas": 3,
     "no_avisados": 0,
-    "efectividad": 0.333
+    "efectividad": 0.25
    },
    "viento": {
     "aciertos": 0,
-    "falsas": 4,
+    "falsas": 5,
     "no_avisados": 0,
     "efectividad": 0.0
    }
@@ -493,15 +493,15 @@
    },
    "calor": {
     "aciertos": 0,
-    "falsas": 1,
+    "falsas": 2,
     "no_avisados": 3,
     "efectividad": 0.0
    },
    "viento": {
     "aciertos": 1,
-    "falsas": 3,
+    "falsas": 4,
     "no_avisados": 1,
-    "efectividad": 0.2
+    "efectividad": 0.167
    }
   },
   "Cruz Negra": {
@@ -518,14 +518,14 @@
     "efectividad": 0.545
    },
    "calor": {
-    "aciertos": 3,
+    "aciertos": 4,
     "falsas": 1,
     "no_avisados": 3,
-    "efectividad": 0.429
+    "efectividad": 0.5
    },
    "viento": {
     "aciertos": 0,
-    "falsas": 4,
+    "falsas": 5,
     "no_avisados": 0,
     "efectividad": 0.0
    }
@@ -545,15 +545,15 @@
    },
    "calor": {
     "aciertos": 0,
-    "falsas": 1,
+    "falsas": 2,
     "no_avisados": 1,
     "efectividad": 0.0
    },
    "viento": {
     "aciertos": 1,
-    "falsas": 3,
+    "falsas": 4,
     "no_avisados": 0,
-    "efectividad": 0.25
+    "efectividad": 0.2
    }
   },
   "El Cepillo": {
@@ -571,13 +571,13 @@
    },
    "calor": {
     "aciertos": 0,
-    "falsas": 0,
+    "falsas": 1,
     "no_avisados": 0,
-    "efectividad": null
+    "efectividad": 0.0
    },
    "viento": {
     "aciertos": 0,
-    "falsas": 6,
+    "falsas": 7,
     "no_avisados": 0,
     "efectividad": 0.0
    }
@@ -603,7 +603,7 @@
    },
    "viento": {
     "aciertos": 0,
-    "falsas": 2,
+    "falsas": 3,
     "no_avisados": 0,
     "efectividad": 0.0
    }
@@ -623,13 +623,13 @@
    },
    "calor": {
     "aciertos": 0,
-    "falsas": 1,
+    "falsas": 2,
     "no_avisados": 0,
     "efectividad": 0.0
    },
    "viento": {
     "aciertos": 0,
-    "falsas": 5,
+    "falsas": 6,
     "no_avisados": 0,
     "efectividad": 0.0
    }
@@ -648,16 +648,16 @@
     "efectividad": 0.417
    },
    "calor": {
-    "aciertos": 1,
+    "aciertos": 2,
     "falsas": 0,
     "no_avisados": 2,
-    "efectividad": 0.333
+    "efectividad": 0.5
    },
    "viento": {
     "aciertos": 1,
-    "falsas": 4,
+    "falsas": 5,
     "no_avisados": 0,
-    "efectividad": 0.2
+    "efectividad": 0.167
    }
   },
   "Pareditas": {
@@ -681,9 +681,9 @@
    },
    "viento": {
     "aciertos": 2,
-    "falsas": 8,
+    "falsas": 9,
     "no_avisados": 1,
-    "efectividad": 0.182
+    "efectividad": 0.167
    }
   },
   "Tunuyán": {
@@ -701,13 +701,13 @@
    },
    "calor": {
     "aciertos": 2,
-    "falsas": 0,
+    "falsas": 1,
     "no_avisados": 2,
-    "efectividad": 0.5
+    "efectividad": 0.4
    },
    "viento": {
     "aciertos": 0,
-    "falsas": 4,
+    "falsas": 5,
     "no_avisados": 1,
     "efectividad": 0.0
    }
