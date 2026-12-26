@@ -277,7 +277,8 @@ def main():
     reg = os.path.join(CARPETA, "diario.csv")
     hechos = {r["dia"] for r in csv.DictReader(open(reg, encoding="utf8"))} if os.path.exists(reg) else set()
     filas = []
-    for k in range(1, 6):
+    # 25/12/2026: 15 días para atrás (antes 5), así un corte de unos días se recupera solo al arreglarse.
+    for k in range(1, 16):
         d = hoy - dt.timedelta(days=k)
         if d.isoformat() in hechos: continue
         try: filas += diario(d)

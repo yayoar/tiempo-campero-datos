@@ -66,6 +66,26 @@ def avisos(d):
                 zonda=d.get("hr", 100) <= 20 and d.get("raf", 0) >= 40, viento_fuerte=d.get("raf", 0) >= 60,
                 nieve=d.get("nieve", any(c in (71, 73, 75, 77, 85, 86) for c in cod)))
 
+# Reglas de la 0.36 (ver la función fuentes). En el Valle la app usa su modelo corregido con estaciones; acá se deja el
+# promedio sin la corrección de calor de 1,7°, que la app aplica solo fuera del Valle.
+VALLE_036 = {"Tupungato", "Tunuyán", "San Carlos"}
+_AYU = None
+def ayudante_036(dia, depto):
+    """Nivel de zonda del ayudante (producto 'noche' de la víspera) para el departamento; None si no corrió."""
+    global _AYU
+    if _AYU is None:
+        _AYU = {}
+        ruta = os.path.join(DATOS, "zonda_registro.csv")
+        if os.path.exists(ruta):
+            for r in csv.DictReader(open(ruta, encoding="utf8")):
+                if r.get("producto") == "noche": _AYU[r["fecha"]] = r
+    r = _AYU.get(dia.isoformat())
+    if not r: return None
+    zona = "valle" if depto in VALLE_036 else "sur" if depto in ("San Rafael", "General Alvear", "Malargüe") else "norte"
+    try: nivel = int(float(r.get(f"{zona}_nivel") or 0))
+    except ValueError: return None
+    return max(nivel - 1, 0) if depto in ("San Martín", "Junín", "Rivadavia", "Santa Rosa", "La Paz") else nivel
+
 def fuentes(dia):
     """{fuente: {depto: avisos}}"""
     out = {}
@@ -99,6 +119,17 @@ def fuentes(dia):
                      viento_fuerte=rafs[0] >= 60,
                      nieve=sorted((sum(1 for x in v["cod"] if x in (71, 73, 75, 77, 85, 86)) > 0 for v in p.values()), reverse=True)[2])
             out.setdefault("Tiempo Campero", {})[n] = a
+            # 26/12/2026 (Yayo): también se miden las reglas de la 0.36, para saber si la versión a publicar mejora.
+            b = dict(a)
+            b["tormenta"] = any(x >= 95 for x in p.get("ukmo_seamless", {}).get("cod", [])) or a["tormenta"]
+            b["granizo"] = sum(any(x in (96, 99) for x in v["cod"]) for v in p.values()) >= 3
+            prom = sum(PESOS[m] * v["tmax"] for m, v in p.items()) / pt
+            if n not in VALLE_036 and prom >= 30: prom += 1.7
+            b["calor"] = prom >= 35
+            b["zonda"] = (ayudante_036(dia, n) or 0) >= 1
+            med = sorted(rafs)[len(rafs) // 2] if len(rafs) % 2 else (sorted(rafs)[len(rafs) // 2 - 1] + sorted(rafs)[len(rafs) // 2]) / 2
+            b["viento_fuerte"] = (rafs[1] if len(rafs) >= 3 and rafs[0] - med > 20 else rafs[0]) >= 60
+            out.setdefault("Tiempo Campero 0.36", {})[n] = b
     tw = snap("twc", dia)
     if tw:
         for n, *_ in DEPTOS:
@@ -241,6 +272,14 @@ def radar_dia(dia):
     Eco fijo = píxel con 30 dBZ o más en más de la mitad de las imágenes del día o de los días vecinos.
     Además se exige que el valor aparezca en 2 imágenes o más (descarta píxeles sueltos)."""
     import numpy as np
+    def norma(a):
+        # 16/12/2026: Contingencias pasó el radar al doble de resolución (1400x1000 en vez de 700x500; se guarda desde la
+        # fila 200, así que llega 1200x1000). Se lleva a la grilla vieja (máximo de cada 2x2 y desde la fila 200 vieja),
+        # que es la que usan los departamentos y el mapa de ecos fijos. Se comprobó que los ecos fijos coinciden sin
+        # corrimiento. Si algún día cambia de nuevo, se avisa en vez de romper el duelo.
+        if a.shape == (500, 500): return a
+        if a.shape == (1200, 1000): return a.reshape(600, 2, 500, 2).max(axis=(1, 3))[100:]
+        raise ValueError(f"radar con tamaño desconocido {a.shape}: revisar la georreferencia")
     # Mapa de ecos fijos: necesita al menos 14 días de radar archivado; hasta entonces no se usa el radar como árbitro
     # (con 3 días los cerros y la ciudad aparecían como "tormenta" casi todo el tiempo).
     todos = sorted(glob.glob(os.path.join(DATOS, "radar", "*", "*", "*.npz")))
@@ -251,7 +290,7 @@ def radar_dia(dia):
         for f in todos[-30:]:
             z = np.load(f)
             for key in z.files[::5]:
-                b = (z[key] >= 30).astype(np.float32); acum = b if acum is None else acum + b; n += 1
+                b = (norma(z[key]) >= 30).astype(np.float32); acum = b if acum is None else acum + b; n += 1
         np.save(mapa, acum / n > .1)       # eco de 30 dBZ en más del 10% de las imágenes de un mes = fijo
     fijo_mes = np.load(mapa)
     zs = []; fijos = []
@@ -263,8 +302,9 @@ def radar_dia(dia):
             z = np.load(f)
             for key in z.files:
                 t = dt.datetime.strptime(dd.strftime("%Y%m%d") + key[1:], "%Y%m%d%H%M%S").replace(tzinfo=dt.timezone.utc).astimezone(AR)
-                if t.date() == dia: zs.append(z[key])
-                if abs((t.date() - dia).days) <= 1: fijos.append(z[key] >= 30)
+                im = norma(z[key])
+                if t.date() == dia: zs.append(im)
+                if abs((t.date() - dia).days) <= 1: fijos.append(im >= 30)
     if len(zs) < 300: return {}               # menos de 10 h de radar
     fijo = (np.mean(fijos, axis=0) > .5) | fijo_mes
     Z = np.stack(zs); Z[:, fijo] = 0
@@ -322,7 +362,8 @@ def main():
     reg = os.path.join(carpeta, "total_registro.csv")
     hechos = {r["dia"] for r in csv.DictReader(open(reg, encoding="utf8"))} if os.path.exists(reg) else set()
     nuevas = []
-    for k in range(1, 6):
+    # 25/12/2026: se mira 15 días para atrás (antes 5), así un corte de unos días se recupera solo al arreglarse.
+    for k in range(1, 16):
         dia = hoy - dt.timedelta(days=k)
         if dia.isoformat() in hechos: continue
         V = verdad(dia)
