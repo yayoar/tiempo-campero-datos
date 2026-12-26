@@ -1,4 +1,4 @@
-# Duelo en tu casa — actualizado 26/12 15:20
+# Duelo en tu casa — actualizado 26/12 16:29
 
 - **Tiempo Campero**: 45 días medidos; acertó si llovía o no 38 de 45; error medio mínima 1.5°, máxima 1.4°.
 - **The Weather Channel**: 6 días medidos; acertó si llovía o no 5 de 6; error medio mínima 3.7°, máxima 3.0°.
@@ -24,9 +24,9 @@
 
 | Día | Fuente | ¿Llueve? | mm | Horas | Mín | Máx | Tormenta |
 |---|---|---|---|---|---|---|---|
-| 26/12 | Tiempo Campero | no | 0.0 | — | 10.1 | 30.0 |  |
-| 27/12 | Tiempo Campero | no | 0.0 | — | 9.2 | 33.8 |  |
-| 28/12 | Tiempo Campero | no | 0.0 | — | 12.6 | 36.4 |  |
-| 29/12 | Tiempo Campero | no | 0.1 | — | 14.6 | 36.1 |  |
-| 30/12 | Tiempo Campero | no | 0.3 | — | 13.6 | 29.7 |  |
-| 31/12 | Tiempo Campero | no | 0.0 | — | 6.1 | 31.7 |  |
+| 26/12 | Tiempo Campero | no | 0.0 | — | 10.0 | 30.0 |  |
+| 27/12 | Tiempo Campero | no | 0.0 | — | 8.9 | 33.7 |  |
+| 28/12 | Tiempo Campero | no | 0.0 | — | 12.3 | 36.2 |  |
+| 29/12 | Tiempo Campero | no | 0.1 | — | 14.5 | 36.0 |  |
+| 30/12 | Tiempo Campero | no | 0.5 | — | 13.2 | 28.4 |  |
+| 31/12 | Tiempo Campero | no | 0.0 | — | 5.4 | 31.3 |  |
