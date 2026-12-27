@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-26 15:13",
+ "actualizado": "2026-12-27 15:31",
  "desde": "2026-11-25",
- "dias": 31,
+ "dias": 32,
  "reglas": "2026-11-16 (iguales a las del APK 0.35)",
  "candidatos": [
   {
@@ -369,9 +369,9 @@
    },
    "viento": {
     "aciertos": 2,
-    "falsas": 8,
+    "falsas": 9,
     "no_avisados": 1,
-    "efectividad": 0.182
+    "efectividad": 0.167
    }
   },
   "Chacayes Alpasión": {
@@ -525,7 +525,7 @@
    },
    "viento": {
     "aciertos": 0,
-    "falsas": 5,
+    "falsas": 6,
     "no_avisados": 0,
     "efectividad": 0.0
    }
@@ -551,9 +551,9 @@
    },
    "viento": {
     "aciertos": 1,
-    "falsas": 4,
+    "falsas": 5,
     "no_avisados": 0,
-    "efectividad": 0.2
+    "efectividad": 0.167
    }
   },
   "El Cepillo": {
@@ -603,7 +603,7 @@
    },
    "viento": {
     "aciertos": 0,
-    "falsas": 3,
+    "falsas": 4,
     "no_avisados": 0,
     "efectividad": 0.0
    }
@@ -655,9 +655,9 @@
    },
    "viento": {
     "aciertos": 1,
-    "falsas": 5,
+    "falsas": 6,
     "no_avisados": 0,
-    "efectividad": 0.167
+    "efectividad": 0.143
    }
   },
   "Pareditas": {
@@ -681,9 +681,9 @@
    },
    "viento": {
     "aciertos": 2,
-    "falsas": 9,
+    "falsas": 10,
     "no_avisados": 1,
-    "efectividad": 0.167
+    "efectividad": 0.154
    }
   },
   "Tunuyán": {
@@ -707,7 +707,7 @@
    },
    "viento": {
     "aciertos": 0,
-    "falsas": 5,
+    "falsas": 6,
     "no_avisados": 1,
     "efectividad": 0.0
    }

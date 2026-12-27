@@ -1,4 +1,4 @@
-# Horarios de los avisos contra el dato cada 5 minutos (actualizado 2026-12-26 15:13)
+# Horarios de los avisos contra el dato cada 5 minutos (actualizado 2026-12-27 15:31)
 
 Desde el 23/11/2026. Reglas de la app: 2026-11-16 (iguales a las del APK 0.35). Desfase: minutos entre el comienzo de la franja que mostraría la app y el momento en que la estación lo midió por primera vez (positivo = llegó después de lo avisado).
 El viento medido es la velocidad media (el dato cada 5 minutos no trae ráfaga).
@@ -13,7 +13,7 @@ El viento medido es la velocidad media (el dato cada 5 minutos no trae ráfaga).
 | Casas Viejas | calor | 6 | 4 | 1 | +48 |
 | Casas Viejas | calor_extremo | 0 | 1 | 0 | — |
 | Casas Viejas | lluvia | 7 | 9 | 4 | +42 |
-| Casas Viejas | viento | 2 | 2 | 2 | +4 |
+| Casas Viejas | viento | 2 | 3 | 2 | +4 |
 | Chacayes Alpasión | calor | 4 | 1 | 1 | +70 |
 | Chacayes Alpasión | lluvia | 9 | 4 | 2 | +515 |
 | Chacayes Alpasión | viento | 3 | 1 | 1 | +40 |
@@ -38,11 +38,11 @@ El viento medido es la velocidad media (el dato cada 5 minutos no trae ráfaga).
 | Cruz Negra | helada | 0 | 0 | 1 | — |
 | Cruz Negra | lluvia | 8 | 6 | 1 | +274 |
 | Cruz Negra | riesgo_helada | 0 | 0 | 1 | — |
-| Cruz Negra | viento | 0 | 4 | 0 | — |
+| Cruz Negra | viento | 0 | 5 | 0 | — |
 | Dubois | calor | 11 | 2 | 1 | +4 |
 | Dubois | calor_extremo | 0 | 1 | 0 | — |
 | Dubois | lluvia | 8 | 5 | 1 | +320 |
-| Dubois | viento | 1 | 3 | 1 | +75 |
+| Dubois | viento | 1 | 4 | 1 | +75 |
 | El Cepillo | calor | 6 | 3 | 1 | -1 |
 | El Cepillo | calor_extremo | 0 | 1 | 0 | — |
 | El Cepillo | lluvia | 7 | 9 | 3 | +106 |
@@ -59,10 +59,10 @@ El viento medido es la velocidad media (el dato cada 5 minutos no trae ráfaga).
 | La Estacada | calor | 13 | 2 | 0 | -13 |
 | La Estacada | calor_extremo | 2 | 1 | 1 | -18 |
 | La Estacada | lluvia | 4 | 8 | 2 | +14 |
-| La Estacada | viento | 1 | 3 | 0 | +117 |
+| La Estacada | viento | 1 | 4 | 0 | +117 |
 | Pareditas | calor | 6 | 1 | 1 | +76 |
 | Pareditas | lluvia | 5 | 6 | 4 | +26 |
-| Pareditas | viento | 1 | 3 | 3 | -197 |
+| Pareditas | viento | 1 | 4 | 3 | -197 |
 | Tunuyán | calor | 14 | 1 | 1 | -9 |
 | Tunuyán | calor_extremo | 2 | 1 | 2 | -64 |
 | Tunuyán | lluvia | 4 | 6 | 2 | +360 |
@@ -74,21 +74,21 @@ Por bloque de horas, el error con signo (+ = la app más caliente que lo medido)
 
 | Estación | 0–5 h | 6–11 h | 12–17 h | 18–23 h | Error sin signo | Horas |
 |---|---|---|---|---|---|---|
-| Agua Amarga | -0.6 | -2.1 | +1.0 | +1.3 | 1.9° | 585 |
-| Casas Viejas | -0.5 | -2.1 | +1.3 | +0.9 | 1.9° | 580 |
-| Chacayes Alpasión | -0.4 | -1.7 | +1.7 | +1.5 | 1.9° | 580 |
-| Chacayes El Carrizalejo | -0.2 | -1.6 | +2.6 | +2.1 | 2.2° | 534 |
-| Chacayes Piedra Negra | -0.4 | -2.1 | +1.4 | +1.3 | 1.9° | 577 |
-| Colonia Las Rosas | -1.0 | -4.1 | +1.0 | +2.0 | 2.7° | 568 |
-| Cordón del Plata | -0.5 | -2.4 | +1.2 | +1.7 | 2.0° | 581 |
-| Cruz Negra | -0.8 | -2.1 | +0.9 | +1.3 | 2.0° | 586 |
-| Dubois | -0.9 | -2.6 | +1.0 | +1.4 | 2.0° | 584 |
-| El Cepillo | -0.7 | -2.2 | +1.7 | +1.1 | 2.0° | 580 |
-| El Peral | -0.4 | -2.8 | +0.8 | +2.2 | 2.1° | 584 |
-| La Consulta | -0.4 | -1.9 | +1.3 | +1.3 | 1.9° | 579 |
-| La Estacada | -2.2 | -3.9 | -0.4 | -0.9 | 2.5° | 584 |
-| Pareditas | -0.7 | -2.1 | +1.8 | +1.1 | 1.9° | 551 |
-| Tunuyán | +0.3 | -2.7 | +0.5 | +1.7 | 2.2° | 588 |
+| Agua Amarga | -0.6 | -2.1 | +1.0 | +1.4 | 1.9° | 604 |
+| Casas Viejas | -0.5 | -2.1 | +1.3 | +1.1 | 1.9° | 599 |
+| Chacayes Alpasión | -0.4 | -1.7 | +1.7 | +1.5 | 1.9° | 599 |
+| Chacayes El Carrizalejo | -0.1 | -1.7 | +2.5 | +2.1 | 2.2° | 553 |
+| Chacayes Piedra Negra | -0.4 | -2.1 | +1.4 | +1.3 | 1.9° | 596 |
+| Colonia Las Rosas | -1.0 | -4.1 | +1.0 | +2.2 | 2.7° | 587 |
+| Cordón del Plata | -0.5 | -2.4 | +1.2 | +1.8 | 2.1° | 600 |
+| Cruz Negra | -0.8 | -2.2 | +1.0 | +1.4 | 2.0° | 605 |
+| Dubois | -0.9 | -2.6 | +1.1 | +1.5 | 2.0° | 603 |
+| El Cepillo | -0.7 | -2.2 | +1.7 | +1.2 | 2.1° | 599 |
+| El Peral | -0.4 | -2.8 | +0.8 | +2.3 | 2.2° | 603 |
+| La Consulta | -0.4 | -1.9 | +1.4 | +1.4 | 1.9° | 598 |
+| La Estacada | -2.2 | -3.9 | -0.3 | -0.8 | 2.5° | 603 |
+| Pareditas | -0.7 | -2.1 | +1.8 | +1.2 | 1.9° | 568 |
+| Tunuyán | +0.3 | -2.7 | +0.6 | +1.8 | 2.2° | 607 |
 
 ## Casos
 
@@ -656,3 +656,8 @@ Por bloque de horas, el error con signo (+ = la app más caliente que lo medido)
 | 2026-12-25 | La Estacada | viento | 14–21 h | 15:57–18:15 | 117 | acierto |
 | 2026-12-25 | La Estacada | calor | 12–20 h | 14:49–20:15 | 169 | acierto |
 | 2026-12-25 | La Estacada | calor_extremo | 16–17 h | 15:21–17:32 | -39 | acierto |
+| 2026-12-26 | Dubois | viento | 13–14 h | — | — | falsa alarma |
+| 2026-12-26 | Casas Viejas | viento | 14–19 h | — | — | falsa alarma |
+| 2026-12-26 | Pareditas | viento | 14–19 h | — | — | falsa alarma |
+| 2026-12-26 | Cruz Negra | viento | 13–16 h | — | — | falsa alarma |
+| 2026-12-26 | La Estacada | viento | 13–14 h | — | — | falsa alarma |
