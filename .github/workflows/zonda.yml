@@ -35,6 +35,10 @@ jobs:
     timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
+        with:
+          # 27/12/2026: bajar lo último de main y no la copia de cuando se programó la corrida. Si dos corridas
+          # se encolan, la segunda ve que el aviso ya está hecho y no intenta guardarlo de nuevo (falló el 26/12).
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
