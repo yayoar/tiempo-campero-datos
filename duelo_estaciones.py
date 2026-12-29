@@ -86,7 +86,7 @@ def reglas_tc(p, est, dia, smn=None):
                 lluvia_intensa=mediana([v["pp"] for v in p.values()]) >= 20,
                 tormenta=sum(any(x >= 95 for x in v["cod"]) for v in p.values()) >= 2,
                 granizo=sum(any(x in (96, 99) for x in v["cod"]) for v in p.values()) >= 2,
-                zonda=zon, viento_fuerte=rafs[0] >= 60,
+                zonda=zon, viento_fuerte=rafs[1] >= T.VIENTO_FUERTE,
                 nieve=sorted((sum(1 for x in v["cod"] if x in (71, 73, 75, 77, 85, 86)) > 0 for v in p.values()), reverse=True)[2],
                 _tmin=tn, _tmax=tx)
 
@@ -275,6 +275,8 @@ def main():
     json.dump(sorted(h for h in hechas if h.split("|")[1] >= corte), open(hechas_r, "w"))
     # --- día por día: días completos de la última semana
     reg = os.path.join(CARPETA, "diario.csv")
+    try: T.remedir_viento(reg, diario)
+    except Exception as e: print("remedir_viento por estación falló:", e, flush=True)
     hechos = {r["dia"] for r in csv.DictReader(open(reg, encoding="utf8"))} if os.path.exists(reg) else set()
     filas = []
     # 25/12/2026: 15 días para atrás (antes 5), así un corte de unos días se recupera solo al arreglarse.

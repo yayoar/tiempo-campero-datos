@@ -4,7 +4,7 @@ Para cada día nuevo (desde "desde" en datos/duelo/candidatos.json) y cada estac
   - lo que habría mostrado la app en el punto de la estación, con el pronóstico guardado por el colector
     (el más cercano a las 8 h del día anterior, igual que duelo.py), con la regla actual y con el candidato;
   - lo que pasó, con las mismas reglas del duelo (helada <= 0°, lluvia >= 1 mm, calor >= 35°,
-    viento fuerte = ráfaga >= 15 m/s sin zonda).
+    viento fuerte = ráfaga >= 40 km/h sin zonda; hasta el 29/12/2026 era 54).
 Cómo decide la app (leído en Combinador.kt y Pantallas.kt, APK 0.35b):
   helada: mínima del Valle <= riesgo_helada; llueve: al menos ceil(fraccion * n) modelos con lluvia >= lluvia_aviso_mm;
   calor: máxima del Valle >= calor_extremo; viento fuerte: segunda ráfaga más alta entre modelos >= rafaga_fuerte.
@@ -46,7 +46,7 @@ def verdad_dia(dia):
               if None not in (a, b, cc) and b <= 45 and b <= cc * 5 + 6]
         zon = e in conf
         out[e] = dict(helada=min(tn) <= 0, lluvia=sum(pp) >= 1, calor=max(tx) >= 35,
-                      viento=(not zon) and max(ok, default=0) >= 15)
+                      viento=(not zon) and max(ok, default=0) * 3.6 >= T.VIENTO_FUERTE)
     return out
 
 

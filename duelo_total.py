@@ -8,7 +8,7 @@ anterior (D-1, el pronóstico guardado más cercano a las 8) y se compara con lo
 Árbitros (lo medido):
   * estaciones de Contingencias a 10 km o menos del punto de cada departamento: helada (mínima <= 0), calor (máxima >= 35),
     lluvia (1 mm o más en el día), lluvia intensa (10 mm en una hora o 25 mm en el día), zonda (ver abajo),
-    viento fuerte (ráfaga >= 54 km/h sin zonda), nieve (1 mm o más con máxima <= 3);
+    viento fuerte (ráfaga >= 40 km/h sin zonda; hasta el 29/12/2026 era 54), nieve (1 mm o más con máxima <= 3);
   * zonda (regla del 22/11/2026, decidida con Yayo): una "hora de zonda" en una estación es una hora con humedad <= 15%,
     ráfaga >= 36 km/h y viento del oeste al norte (225° a 360°, y 0°). En el Valle de Uco el zonda se mide con las
     15 estaciones juntas: hay zonda si 3 estaciones distintas o más tienen al menos una hora de zonda dentro de una
@@ -33,6 +33,10 @@ APP7 = ["gem_seamless", "icon_seamless", "ukmo_seamless", "ecmwf_ifs025", "meteo
 PESOS = dict(zip(APP7, [3, 2, 2, 1, 1, .5, .5]))
 FEN = ["helada", "calor", "lluvia", "lluvia_intensa", "tormenta", "granizo", "zonda", "viento_fuerte", "nieve"]
 DEPTOS = [(n, la, lo) for n, _, la, lo in C.DEPTOS]
+# 29/12/2026 (Yayo: "todo lo que sea de más de 40, lo decimos como ráfaga fuerte"): el viento fuerte es desde 40 km/h, lo
+# medido y lo pronosticado. Antes era 54 medido (15 m/s) contra 60 pronosticado. En Tiempo Campero cuenta el aviso
+# "ráfagas fuertes" que muestra la app: la segunda ráfaga más alta entre los modelos.
+VIENTO_FUERTE = 40.0
 
 def km(a, b, c, d): return math.hypot((a - c) * 111, (b - d) * 93)
 
@@ -63,7 +67,7 @@ def avisos(d):
     return dict(helada=d["tmin"] <= 0, calor=d["tmax"] >= 35, lluvia=d["pp"] >= 1,
                 lluvia_intensa=d["pp"] >= 25 or d.get("pph", 0) >= 10,
                 tormenta=d.get("tormenta", any(c >= 95 for c in cod)), granizo=d.get("granizo", any(c in (96, 99) for c in cod)),
-                zonda=d.get("hr", 100) <= 20 and d.get("raf", 0) >= 40, viento_fuerte=d.get("raf", 0) >= 60,
+                zonda=d.get("hr", 100) <= 20 and d.get("raf", 0) >= 40, viento_fuerte=d.get("raf", 0) >= VIENTO_FUERTE,
                 nieve=d.get("nieve", any(c in (71, 73, 75, 77, 85, 86) for c in cod)))
 
 # Reglas de la 0.36 (ver la función fuentes). En el Valle la app usa su modelo corregido con estaciones; acá se deja el
@@ -116,7 +120,7 @@ def fuentes(dia):
                      tormenta=sum(any(x >= 95 for x in v["cod"]) for v in p.values()) >= 2,
                      granizo=sum(any(x in (96, 99) for x in v["cod"]) for v in p.values()) >= 2,
                      zonda=min(v["hr"] for v in p.values()) <= 25 and rafs[1] >= 40,
-                     viento_fuerte=rafs[0] >= 60,
+                     viento_fuerte=rafs[1] >= VIENTO_FUERTE,
                      nieve=sorted((sum(1 for x in v["cod"] if x in (71, 73, 75, 77, 85, 86)) > 0 for v in p.values()), reverse=True)[2])
             out.setdefault("Tiempo Campero", {})[n] = a
             # 26/12/2026 (Yayo): también se miden las reglas de la 0.36, para saber si la versión a publicar mejora.
@@ -127,8 +131,6 @@ def fuentes(dia):
             if n not in VALLE_036 and prom >= 30: prom += 1.7
             b["calor"] = prom >= 35
             b["zonda"] = (ayudante_036(dia, n) or 0) >= 1
-            med = sorted(rafs)[len(rafs) // 2] if len(rafs) % 2 else (sorted(rafs)[len(rafs) // 2 - 1] + sorted(rafs)[len(rafs) // 2]) / 2
-            b["viento_fuerte"] = (rafs[1] if len(rafs) >= 3 and rafs[0] - med > 20 else rafs[0]) >= 60
             out.setdefault("Tiempo Campero 0.36", {})[n] = b
     tw = snap("twc", dia)
     if tw:
@@ -255,7 +257,7 @@ def verdad(dia, cerca=None):
                 zon = (e in conf) if e in VALLE else len(_horas_zonda(h, num)) >= 2
                 return dict(helada=tmin <= 0, calor=tmax >= 35, lluvia=sum(pp) >= 1,
                             lluvia_intensa=sum(pp) >= 25 or max(pp or [0]) >= 10, zonda=zon,
-                            viento_fuerte=(not zon) and max((b for _, b, _ in ok), default=0) >= 15,
+                            viento_fuerte=(not zon) and max((b for _, b, _ in ok), default=0) * 3.6 >= VIENTO_FUERTE,
                             nieve=sum(pp) >= 1 and tmax <= 3)
             us = [una(e, h) for e, h in hs]
             v = {k: any(u[k] for u in us) if k in ("lluvia", "lluvia_intensa", "zonda", "viento_fuerte", "nieve") else
@@ -375,6 +377,38 @@ def completar_036(reg):
         with open(reg, "a", encoding="utf8", newline="") as f: csv.DictWriter(f, fieldnames=cab).writerows(nuevas)
     print("duelo total: renglones 0.36 completados", len(nuevas), flush=True)
 
+REGLA_VIENTO = "2026-12-29 (40 km/h, medido y pronosticado)"
+
+def filas_dia(dia, V=None):
+    """[día, depto, fuente, fenómeno, avisó, pasó] de todas las fuentes en un día."""
+    V = verdad(dia) if V is None else V
+    return [[dia.isoformat(), n, fu, f, int(bool(a[f])), int(bool(V[n][f]))]
+            for fu, por in (fuentes(dia) if V else {}).items() for n, a in por.items() for f in FEN if n in V and f in V[n] and f in a]
+
+def remedir_viento(reg, medir):
+    """Una sola vez por cambio de regla: vuelve a medir el viento fuerte de los días ya registrados, lo avisado y lo que
+    pasó, con los pronósticos y las estaciones guardados. Los demás fenómenos no se tocan. La cuenta vieja (54 medido y
+    60 pronosticado) queda en el historial de GitHub. medir(dia) devuelve las filas del día."""
+    marca = os.path.join(os.path.dirname(reg), "regla_viento.txt")
+    if os.path.exists(marca) and open(marca, encoding="utf8").read().strip() == REGLA_VIENTO: return
+    global radar_dia
+    if os.path.exists(reg):
+        R = list(csv.reader(open(reg, encoding="utf8"))); cab, R = R[0], R[1:]
+        radar = radar_dia; radar_dia = lambda dia: {}      # el viento no usa el radar, y leerlo es lo más lento
+        try: V = {d: {(r[1], r[2]): r for r in medir(dt.date.fromisoformat(d)) if r[3] == "viento_fuerte"} for d in sorted({r[0] for r in R})}
+        finally: radar_dia = radar
+        sin = {r[0] for r in R if r[3] == "viento_fuerte"} - {d for d, x in V.items() if x}
+        if sin: raise ValueError(f"días sin volver a medir: {sorted(sin)}")
+        S = []
+        for r in R:
+            if r[3] != "viento_fuerte": S.append(r); continue
+            n = V[r[0]].get((r[1], r[2]))
+            if n: S.append(n)
+        with open(reg + ".nuevo", "w", encoding="utf8", newline="") as fh: w = csv.writer(fh); w.writerow(cab); w.writerows(S)
+        os.replace(reg + ".nuevo", reg)
+        print("viento fuerte vuelto a medir:", os.path.basename(reg), len(R) - len(S), "renglones sin dato", flush=True)
+    open(marca, "w", encoding="utf8").write(REGLA_VIENTO + "\n")
+
 def main():
     hoy = dt.datetime.now(AR).date(); carpeta = os.path.join(DATOS, "duelo"); os.makedirs(carpeta, exist_ok=True)
     try: remedir_zonda()
@@ -382,6 +416,8 @@ def main():
     reg = os.path.join(carpeta, "total_registro.csv")
     try: completar_036(reg)
     except Exception as e: print("completar_036 falló:", e)
+    try: remedir_viento(reg, filas_dia)
+    except Exception as e: print("remedir_viento falló:", e)
     hechos = {r["dia"] for r in csv.DictReader(open(reg, encoding="utf8"))} if os.path.exists(reg) else set()
     nuevas = []
     # 25/12/2026: se mira 15 días para atrás (antes 5), así un corte de unos días se recupera solo al arreglarse.
@@ -390,11 +426,7 @@ def main():
         if dia.isoformat() in hechos: continue
         V = verdad(dia)
         if not V: continue
-        for fu, por in fuentes(dia).items():
-            for n, a in por.items():
-                for f in FEN:
-                    if n in V and f in V[n] and f in a:
-                        nuevas.append([dia.isoformat(), n, fu, f, int(bool(a[f])), int(bool(V[n][f]))])
+        nuevas += filas_dia(dia, V)
     if nuevas:
         nuevo = not os.path.exists(reg)
         with open(reg, "a", encoding="utf8", newline="") as fh:
@@ -413,7 +445,7 @@ def main():
             elif a: x[1] += 1
             elif p: x[2] += 1
         casos = max((x[0] + x[2] for x in t.values()), default=0)
-        lin.append(f"## {f.replace('_', ' ').capitalize()} — {casos} casos medidos")
+        lin.append(f"## {f.replace('_', ' ').capitalize()} — {casos} casos medidos" + (f" (ráfagas de {VIENTO_FUERTE:.0f} km/h o más)" if f == "viento_fuerte" else ""))
         if not casos: lin += ["Todavía no pasó en los días medidos.", ""]; continue
         orden = sorted(t.items(), key=lambda kv: -(kv[1][0] / max(sum(kv[1]), 1)))
         for fu, (a, fa, na) in orden:
