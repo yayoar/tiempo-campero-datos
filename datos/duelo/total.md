@@ -1,4 +1,4 @@
-# Duelo de todas las fuentes — 53 días medidos (actualizado 29/12 16:59)
+# Duelo de todas las fuentes — 53 días medidos (actualizado 29/12 17:57)
 
 Efectividad = aciertos / (aciertos + falsas alarmas + no avisados). Entre paréntesis: aciertos / falsas alarmas / no avisados.
 
@@ -149,26 +149,26 @@ Efectividad = aciertos / (aciertos + falsas alarmas + no avisados). Entre parén
 - MET Norway: 0% (0 / 0 / 13)
 - Open-Meteo ensamble_gfs: 0% (0 / 0 / 0)
 
-## Viento fuerte — 19 casos medidos
-- Open-Meteo knmi: 12% (6 / 36 / 10)
-- Open-Meteo dmi: 12% (6 / 36 / 10)
-- Open-Meteo metno: 12% (6 / 36 / 10)
-- Open-Meteo icon: 5% (2 / 24 / 14)
-- SMN (WRF): 4% (1 / 5 / 18)
-- Open-Meteo cma_grapes_global: 3% (2 / 45 / 14)
-- Tiempo Campero: 3% (2 / 48 / 14)
-- Tiempo Campero 0.36: 2% (1 / 28 / 15)
-- Open-Meteo gem: 0% (0 / 3 / 16)
-- Open-Meteo ukmo: 0% (0 / 13 / 16)
-- Open-Meteo ecmwf_ifs025: 0% (0 / 12 / 16)
-- Open-Meteo meteofrance: 0% (0 / 14 / 16)
-- Open-Meteo gfs: 0% (0 / 15 / 16)
-- Open-Meteo jma: 0% (0 / 0 / 16)
-- Open-Meteo ecmwf_aifs025_single: 0% (0 / 0 / 16)
-- Open-Meteo ukmo_global_deterministic_10km: 0% (0 / 12 / 16)
-- The Weather Channel: 0% (0 / 0 / 0)
-- MET Norway: 0% (0 / 0 / 16)
-- Open-Meteo ensamble_gfs: 0% (0 / 0 / 1)
+## Viento fuerte — 135 casos medidos (ráfagas de 40 km/h o más)
+- Open-Meteo knmi: 38% (95 / 130 / 25)
+- Open-Meteo dmi: 38% (95 / 130 / 25)
+- Open-Meteo metno: 38% (95 / 130 / 25)
+- The Weather Channel: 38% (3 / 2 / 3)
+- Tiempo Campero: 32% (78 / 122 / 42)
+- Tiempo Campero 0.36: 32% (78 / 122 / 42)
+- Open-Meteo cma_grapes_global: 32% (93 / 174 / 24)
+- Open-Meteo icon: 32% (69 / 97 / 51)
+- Open-Meteo ecmwf_ifs025: 32% (64 / 83 / 56)
+- Open-Meteo gfs: 27% (75 / 157 / 45)
+- Open-Meteo meteofrance: 25% (44 / 58 / 76)
+- Open-Meteo ukmo_global_deterministic_10km: 24% (40 / 45 / 80)
+- Open-Meteo ukmo: 24% (40 / 46 / 80)
+- Open-Meteo gem: 22% (30 / 18 / 89)
+- SMN (WRF): 13% (21 / 28 / 114)
+- Open-Meteo jma: 0% (0 / 0 / 120)
+- Open-Meteo ecmwf_aifs025_single: 0% (0 / 0 / 120)
+- MET Norway: 0% (0 / 0 / 120)
+- Open-Meteo ensamble_gfs: 0% (0 / 0 / 3)
 
 ## Nieve — 0 casos medidos
 Todavía no pasó en los días medidos.
