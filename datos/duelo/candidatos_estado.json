@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-29 17:52",
+ "actualizado": "2026-12-30 17:20",
  "desde": "2026-11-25",
- "dias": 34,
+ "dias": 35,
  "reglas": "2026-11-16 (iguales a las del APK 0.35)",
  "candidatos": [
   {
@@ -344,7 +344,7 @@
    "viento": {
     "aciertos": 0,
     "falsas": 5,
-    "no_avisados": 0,
+    "no_avisados": 5,
     "efectividad": 0.0
    }
   },
@@ -368,10 +368,10 @@
     "efectividad": null
    },
    "viento": {
-    "aciertos": 2,
-    "falsas": 11,
-    "no_avisados": 1,
-    "efectividad": 0.143
+    "aciertos": 9,
+    "falsas": 4,
+    "no_avisados": 6,
+    "efectividad": 0.474
    }
   },
   "Chacayes Alpasión": {
@@ -422,8 +422,8 @@
    "viento": {
     "aciertos": 1,
     "falsas": 4,
-    "no_avisados": 1,
-    "efectividad": 0.167
+    "no_avisados": 2,
+    "efectividad": 0.143
    }
   },
   "Chacayes Piedra Negra": {
@@ -448,7 +448,7 @@
    "viento": {
     "aciertos": 0,
     "falsas": 3,
-    "no_avisados": 2,
+    "no_avisados": 8,
     "efectividad": 0.0
    }
   },
@@ -467,14 +467,14 @@
    },
    "calor": {
     "aciertos": 2,
-    "falsas": 3,
+    "falsas": 4,
     "no_avisados": 0,
-    "efectividad": 0.4
+    "efectividad": 0.333
    },
    "viento": {
     "aciertos": 0,
     "falsas": 5,
-    "no_avisados": 0,
+    "no_avisados": 2,
     "efectividad": 0.0
    }
   },
@@ -493,15 +493,15 @@
    },
    "calor": {
     "aciertos": 1,
-    "falsas": 2,
+    "falsas": 3,
     "no_avisados": 3,
-    "efectividad": 0.167
+    "efectividad": 0.143
    },
    "viento": {
     "aciertos": 1,
     "falsas": 4,
-    "no_avisados": 1,
-    "efectividad": 0.167
+    "no_avisados": 4,
+    "efectividad": 0.111
    }
   },
   "Cruz Negra": {
@@ -518,16 +518,16 @@
     "efectividad": 0.545
    },
    "calor": {
-    "aciertos": 5,
+    "aciertos": 6,
     "falsas": 1,
     "no_avisados": 3,
-    "efectividad": 0.556
+    "efectividad": 0.6
    },
    "viento": {
-    "aciertos": 0,
-    "falsas": 8,
-    "no_avisados": 0,
-    "efectividad": 0.0
+    "aciertos": 2,
+    "falsas": 6,
+    "no_avisados": 1,
+    "efectividad": 0.222
    }
   },
   "Dubois": {
@@ -545,15 +545,15 @@
    },
    "calor": {
     "aciertos": 1,
-    "falsas": 2,
+    "falsas": 3,
     "no_avisados": 1,
-    "efectividad": 0.25
+    "efectividad": 0.2
    },
    "viento": {
-    "aciertos": 2,
-    "falsas": 5,
-    "no_avisados": 0,
-    "efectividad": 0.286
+    "aciertos": 4,
+    "falsas": 3,
+    "no_avisados": 8,
+    "efectividad": 0.267
    }
   },
   "El Cepillo": {
@@ -576,10 +576,10 @@
     "efectividad": 0.0
    },
    "viento": {
-    "aciertos": 0,
-    "falsas": 8,
-    "no_avisados": 0,
-    "efectividad": 0.0
+    "aciertos": 4,
+    "falsas": 4,
+    "no_avisados": 4,
+    "efectividad": 0.333
    }
   },
   "El Peral": {
@@ -604,7 +604,7 @@
    "viento": {
     "aciertos": 0,
     "falsas": 4,
-    "no_avisados": 0,
+    "no_avisados": 4,
     "efectividad": 0.0
    }
   },
@@ -628,10 +628,10 @@
     "efectividad": 0.0
    },
    "viento": {
-    "aciertos": 0,
-    "falsas": 6,
-    "no_avisados": 0,
-    "efectividad": 0.0
+    "aciertos": 1,
+    "falsas": 5,
+    "no_avisados": 2,
+    "efectividad": 0.125
    }
   },
   "La Estacada": {
@@ -654,10 +654,10 @@
     "efectividad": 0.6
    },
    "viento": {
-    "aciertos": 1,
-    "falsas": 7,
-    "no_avisados": 0,
-    "efectividad": 0.125
+    "aciertos": 3,
+    "falsas": 5,
+    "no_avisados": 4,
+    "efectividad": 0.25
    }
   },
   "Pareditas": {
@@ -680,10 +680,10 @@
     "efectividad": null
    },
    "viento": {
-    "aciertos": 2,
-    "falsas": 12,
-    "no_avisados": 1,
-    "efectividad": 0.133
+    "aciertos": 6,
+    "falsas": 8,
+    "no_avisados": 6,
+    "efectividad": 0.3
    }
   },
   "Tunuyán": {
@@ -701,15 +701,15 @@
    },
    "calor": {
     "aciertos": 3,
-    "falsas": 1,
+    "falsas": 2,
     "no_avisados": 2,
-    "efectividad": 0.5
+    "efectividad": 0.429
    },
    "viento": {
-    "aciertos": 0,
-    "falsas": 6,
-    "no_avisados": 1,
-    "efectividad": 0.0
+    "aciertos": 1,
+    "falsas": 5,
+    "no_avisados": 2,
+    "efectividad": 0.125
    }
   }
  }
