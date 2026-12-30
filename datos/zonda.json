@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T17:01:56Z",
+ "actualizado": "2026-12-30T02:06:41Z",
  "version": 1,
  "dias": {
   "2026-12-28": {
@@ -40,24 +40,21 @@
   },
   "2026-12-30": {
    "producto": "noche",
-   "generado": "2026-12-29T17:01:56Z",
+   "generado": "2026-12-30T02:06:41Z",
    "zonas": {
     "norte": {
      "nivel": 0,
-     "puntaje": 0.362
+     "puntaje": 0.179
     },
     "sur": {
      "nivel": 0,
-     "puntaje": 0.29
+     "puntaje": 0.189
     },
     "valle": {
      "nivel": 0,
-     "puntaje": 0.324
+     "puntaje": 0.241
     }
-   },
-   "faltan_corridas_smn": [
-    "18"
-   ]
+   }
   }
  }
 }
