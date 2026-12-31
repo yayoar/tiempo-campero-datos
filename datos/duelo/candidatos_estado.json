@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-30 17:20",
+ "actualizado": "2026-12-31 17:37",
  "desde": "2026-11-25",
- "dias": 35,
+ "dias": 36,
  "reglas": "2026-11-16 (iguales a las del APK 0.35)",
  "candidatos": [
   {
@@ -344,7 +344,7 @@
    "viento": {
     "aciertos": 0,
     "falsas": 5,
-    "no_avisados": 5,
+    "no_avisados": 6,
     "efectividad": 0.0
    }
   },
@@ -369,9 +369,9 @@
    },
    "viento": {
     "aciertos": 9,
-    "falsas": 4,
+    "falsas": 5,
     "no_avisados": 6,
-    "efectividad": 0.474
+    "efectividad": 0.45
    }
   },
   "Chacayes Alpasión": {
@@ -525,9 +525,9 @@
    },
    "viento": {
     "aciertos": 2,
-    "falsas": 6,
+    "falsas": 7,
     "no_avisados": 1,
-    "efectividad": 0.222
+    "efectividad": 0.2
    }
   },
   "Dubois": {
@@ -577,9 +577,9 @@
    },
    "viento": {
     "aciertos": 4,
-    "falsas": 4,
+    "falsas": 5,
     "no_avisados": 4,
-    "efectividad": 0.333
+    "efectividad": 0.308
    }
   },
   "El Peral": {
@@ -629,9 +629,9 @@
    },
    "viento": {
     "aciertos": 1,
-    "falsas": 5,
+    "falsas": 6,
     "no_avisados": 2,
-    "efectividad": 0.125
+    "efectividad": 0.111
    }
   },
   "La Estacada": {
@@ -681,9 +681,9 @@
    },
    "viento": {
     "aciertos": 6,
-    "falsas": 8,
+    "falsas": 9,
     "no_avisados": 6,
-    "efectividad": 0.3
+    "efectividad": 0.286
    }
   },
   "Tunuyán": {
