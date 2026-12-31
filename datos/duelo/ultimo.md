@@ -1,4 +1,4 @@
-# Duelo en tu casa — actualizado 31/12 18:33
+# Duelo en tu casa — actualizado 31/12 19:30
 
 - **Tiempo Campero**: 50 días medidos; acertó si llovía o no 43 de 50; error medio mínima 1.6°, máxima 1.4°.
 - **The Weather Channel**: 6 días medidos; acertó si llovía o no 5 de 6; error medio mínima 3.7°, máxima 3.0°.
