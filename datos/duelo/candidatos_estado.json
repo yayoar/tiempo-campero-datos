@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-31 17:37",
+ "actualizado": "2027-01-01 17:56",
  "desde": "2026-11-25",
- "dias": 36,
+ "dias": 37,
  "reglas": "2026-11-16 (iguales a las del APK 0.35)",
  "candidatos": [
   {
@@ -369,9 +369,9 @@
    },
    "viento": {
     "aciertos": 9,
-    "falsas": 5,
+    "falsas": 6,
     "no_avisados": 6,
-    "efectividad": 0.45
+    "efectividad": 0.429
    }
   },
   "Chacayes Alpasión": {
@@ -681,9 +681,9 @@
    },
    "viento": {
     "aciertos": 6,
-    "falsas": 9,
+    "falsas": 10,
     "no_avisados": 6,
-    "efectividad": 0.286
+    "efectividad": 0.273
    }
   },
   "Tunuyán": {

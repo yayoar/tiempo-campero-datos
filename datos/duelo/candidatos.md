@@ -1,6 +1,6 @@
-# Umbrales por estación — seguimiento (actualizado 2026-12-31 17:37)
+# Umbrales por estación — seguimiento (actualizado 2027-01-01 17:56)
 
-Días nuevos medidos desde el 25/11/2026: 36. Reglas de la app: 2026-11-16 (iguales a las del APK 0.35).
+Días nuevos medidos desde el 25/11/2026: 37. Reglas de la app: 2026-11-16 (iguales a las del APK 0.35).
 Efectividad = aciertos / (aciertos + falsas alarmas + no avisados). Confirmado: 10 casos o más, 5 puntos más de efectividad, no más no avisados y no más de un 5% de falsas alarmas extra (o 1 si son pocas). La app hoy no admite umbrales por estación: lo confirmado queda para un APK nuevo, y se decide con Yayo.
 
 ## Candidatos
@@ -21,7 +21,7 @@ Efectividad = aciertos / (aciertos + falsas alarmas + no avisados). Confirmado: 
 | Estación | Helada | Lluvia | Calor | Viento fuerte |
 |---|---|---|---|---|
 | Agua Amarga | — | 60% (6/3/1) | — | 0% (0/5/6) |
-| Casas Viejas | — | 58% (7/3/2) | — | 45% (9/5/6) |
+| Casas Viejas | — | 58% (7/3/2) | — | 43% (9/6/6) |
 | Chacayes Alpasión | — | 43% (6/4/4) | — | 17% (1/4/1) |
 | Chacayes El Carrizalejo | — | 42% (5/3/4) | — | 14% (1/4/2) |
 | Chacayes Piedra Negra | — | 43% (6/4/4) | 0% (0/2/0) | 0% (0/3/8) |
@@ -33,5 +33,5 @@ Efectividad = aciertos / (aciertos + falsas alarmas + no avisados). Confirmado: 
 | El Peral | — | 44% (4/5/0) | — | 0% (0/4/4) |
 | La Consulta | — | 33% (4/7/1) | 0% (0/3/0) | 11% (1/6/2) |
 | La Estacada | — | 42% (5/6/1) | 60% (3/0/2) | 25% (3/5/4) |
-| Pareditas | — | 70% (7/1/2) | — | 29% (6/9/6) |
+| Pareditas | — | 70% (7/1/2) | — | 27% (6/10/6) |
 | Tunuyán | — | 27% (3/8/0) | 43% (3/2/2) | 12% (1/5/2) |
