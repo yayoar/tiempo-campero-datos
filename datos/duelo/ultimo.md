@@ -1,4 +1,4 @@
-# Duelo en tu casa — actualizado 02/01 15:22
+# Duelo en tu casa — actualizado 02/01 16:32
 
 - **Tiempo Campero**: 52 días medidos; acertó si llovía o no 45 de 52; error medio mínima 1.6°, máxima 1.4°.
 - **The Weather Channel**: 6 días medidos; acertó si llovía o no 5 de 6; error medio mínima 3.7°, máxima 3.0°.
@@ -24,9 +24,9 @@
 
 | Día | Fuente | ¿Llueve? | mm | Horas | Mín | Máx | Tormenta |
 |---|---|---|---|---|---|---|---|
-| 02/01 | Tiempo Campero | Posible lluvia | 3.1 | — | 16.2 | 33.8 | 1 |
-| 03/01 | Tiempo Campero | Llueve | 8.3 | 17 h, 22-24 h | 14.0 | 33.2 | 3 |
-| 04/01 | Tiempo Campero | Posible lluvia | 3.7 | — | 15.1 | 32.2 | 1 |
-| 05/01 | Tiempo Campero | no | 2.0 | — | 14.9 | 34.5 | 1 |
-| 06/01 | Tiempo Campero | Llueve | 12.6 | 0 h, 4-7 h, 17-24 h | 16.5 | 32.3 | 2 |
-| 07/01 | Tiempo Campero | Llueve | 8.7 | 0-5 h, 13-22 h | 15.9 | 28.6 | 2 |
+| 02/01 | Tiempo Campero | Posible lluvia | 3.7 | — | 15.8 | 33.3 | 1 |
+| 03/01 | Tiempo Campero | Llueve | 9.2 | 17 h, 21-24 h | 13.9 | 33.9 | 3 |
+| 04/01 | Tiempo Campero | Posible lluvia | 4.8 | — | 15.2 | 31.5 | 1 |
+| 05/01 | Tiempo Campero | Posible lluvia | 3.2 | — | 15.6 | 33.8 | 1 |
+| 06/01 | Tiempo Campero | Posible lluvia | 14.8 | 0-4 h, 18-24 h | 16.4 | 31.7 | 1 |
+| 07/01 | Tiempo Campero | Llueve | 9.8 | 0-7 h | 14.4 | 30.5 | 2 |
