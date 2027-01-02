@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T17:12:46Z",
+ "actualizado": "2027-01-02T02:09:00Z",
  "version": 1,
  "dias": {
   "2026-12-31": {
@@ -40,7 +40,7 @@
   },
   "2027-01-02": {
    "producto": "noche",
-   "generado": "2027-01-01T17:12:46Z",
+   "generado": "2027-01-02T02:09:00Z",
    "zonas": {
     "norte": {
      "nivel": 0,
