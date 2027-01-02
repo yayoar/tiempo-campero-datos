@@ -1,6 +1,6 @@
-# Umbrales por estación — seguimiento (actualizado 2027-01-01 17:56)
+# Umbrales por estación — seguimiento (actualizado 2027-01-02 16:00)
 
-Días nuevos medidos desde el 25/11/2026: 37. Reglas de la app: 2026-11-16 (iguales a las del APK 0.35).
+Días nuevos medidos desde el 25/11/2026: 38. Reglas de la app: 2026-11-16 (iguales a las del APK 0.35).
 Efectividad = aciertos / (aciertos + falsas alarmas + no avisados). Confirmado: 10 casos o más, 5 puntos más de efectividad, no más no avisados y no más de un 5% de falsas alarmas extra (o 1 si son pocas). La app hoy no admite umbrales por estación: lo confirmado queda para un APK nuevo, y se decide con Yayo.
 
 ## Candidatos
@@ -21,17 +21,17 @@ Efectividad = aciertos / (aciertos + falsas alarmas + no avisados). Confirmado: 
 | Estación | Helada | Lluvia | Calor | Viento fuerte |
 |---|---|---|---|---|
 | Agua Amarga | — | 60% (6/3/1) | — | 0% (0/5/6) |
-| Casas Viejas | — | 58% (7/3/2) | — | 43% (9/6/6) |
+| Casas Viejas | — | 58% (7/3/2) | — | 41% (9/6/7) |
 | Chacayes Alpasión | — | 43% (6/4/4) | — | 17% (1/4/1) |
-| Chacayes El Carrizalejo | — | 42% (5/3/4) | — | 14% (1/4/2) |
+| Chacayes El Carrizalejo | — | 42% (5/3/4) | — | 12% (1/4/3) |
 | Chacayes Piedra Negra | — | 43% (6/4/4) | 0% (0/2/0) | 0% (0/3/8) |
-| Colonia Las Rosas | — | 17% (2/7/3) | 33% (2/4/0) | 0% (0/5/2) |
+| Colonia Las Rosas | — | 17% (2/7/3) | 33% (2/4/0) | 0% (0/6/2) |
 | Cordón del Plata | — | 40% (4/5/1) | 14% (1/3/3) | 11% (1/4/4) |
-| Cruz Negra | — | 55% (6/5/0) | 60% (6/1/3) | 20% (2/7/1) |
-| Dubois | — | 42% (5/6/1) | 20% (1/3/1) | 27% (4/3/8) |
-| El Cepillo | — | 69% (9/2/2) | 0% (0/1/0) | 31% (4/5/4) |
+| Cruz Negra | — | 55% (6/5/0) | 60% (6/1/3) | 27% (3/7/1) |
+| Dubois | — | 42% (5/6/1) | 20% (1/3/1) | 31% (5/3/8) |
+| El Cepillo | — | 69% (9/2/2) | 0% (0/1/0) | 29% (4/6/4) |
 | El Peral | — | 44% (4/5/0) | — | 0% (0/4/4) |
-| La Consulta | — | 33% (4/7/1) | 0% (0/3/0) | 11% (1/6/2) |
-| La Estacada | — | 42% (5/6/1) | 60% (3/0/2) | 25% (3/5/4) |
+| La Consulta | — | 33% (4/7/1) | 0% (0/3/0) | 10% (1/7/2) |
+| La Estacada | — | 42% (5/6/1) | 60% (3/0/2) | 23% (3/6/4) |
 | Pareditas | — | 70% (7/1/2) | — | 27% (6/10/6) |
-| Tunuyán | — | 27% (3/8/0) | 43% (3/2/2) | 12% (1/5/2) |
+| Tunuyán | — | 27% (3/8/0) | 43% (3/2/2) | 11% (1/6/2) |

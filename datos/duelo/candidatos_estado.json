@@ -1,7 +1,7 @@
 {
- "actualizado": "2027-01-01 17:56",
+ "actualizado": "2027-01-02 16:00",
  "desde": "2026-11-25",
- "dias": 37,
+ "dias": 38,
  "reglas": "2026-11-16 (iguales a las del APK 0.35)",
  "candidatos": [
   {
@@ -370,8 +370,8 @@
    "viento": {
     "aciertos": 9,
     "falsas": 6,
-    "no_avisados": 6,
-    "efectividad": 0.429
+    "no_avisados": 7,
+    "efectividad": 0.409
    }
   },
   "Chacayes Alpasión": {
@@ -422,8 +422,8 @@
    "viento": {
     "aciertos": 1,
     "falsas": 4,
-    "no_avisados": 2,
-    "efectividad": 0.143
+    "no_avisados": 3,
+    "efectividad": 0.125
    }
   },
   "Chacayes Piedra Negra": {
@@ -473,7 +473,7 @@
    },
    "viento": {
     "aciertos": 0,
-    "falsas": 5,
+    "falsas": 6,
     "no_avisados": 2,
     "efectividad": 0.0
    }
@@ -524,10 +524,10 @@
     "efectividad": 0.6
    },
    "viento": {
-    "aciertos": 2,
+    "aciertos": 3,
     "falsas": 7,
     "no_avisados": 1,
-    "efectividad": 0.2
+    "efectividad": 0.273
    }
   },
   "Dubois": {
@@ -550,10 +550,10 @@
     "efectividad": 0.2
    },
    "viento": {
-    "aciertos": 4,
+    "aciertos": 5,
     "falsas": 3,
     "no_avisados": 8,
-    "efectividad": 0.267
+    "efectividad": 0.312
    }
   },
   "El Cepillo": {
@@ -577,9 +577,9 @@
    },
    "viento": {
     "aciertos": 4,
-    "falsas": 5,
+    "falsas": 6,
     "no_avisados": 4,
-    "efectividad": 0.308
+    "efectividad": 0.286
    }
   },
   "El Peral": {
@@ -629,9 +629,9 @@
    },
    "viento": {
     "aciertos": 1,
-    "falsas": 6,
+    "falsas": 7,
     "no_avisados": 2,
-    "efectividad": 0.111
+    "efectividad": 0.1
    }
   },
   "La Estacada": {
@@ -655,9 +655,9 @@
    },
    "viento": {
     "aciertos": 3,
-    "falsas": 5,
+    "falsas": 6,
     "no_avisados": 4,
-    "efectividad": 0.25
+    "efectividad": 0.231
    }
   },
   "Pareditas": {
@@ -707,9 +707,9 @@
    },
    "viento": {
     "aciertos": 1,
-    "falsas": 5,
+    "falsas": 6,
     "no_avisados": 2,
-    "efectividad": 0.125
+    "efectividad": 0.111
    }
   }
  }
